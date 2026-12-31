@@ -1,0 +1,102 @@
+diff --git a/asm/field/field_hooks.s b/asm/field/field_hooks.s
+index a4015827..febd27dc 100644
+--- a/asm/field/field_hooks.s
++++ b/asm/field/field_hooks.s
+@@ -13,3 +13,32 @@ mov r2, r0 // move result to where it's expected to be
+ 
+ ldr r0, =0x02204E66 | 1
+ bx r0
++
++
++// 021F4A90, just before the model of a map block is read
++// r4 = land data id, r5 = map matrix, r7 = destination of the land data
++// [sp] = map loader, [sp, #0x18] = index of the block in the matrix
++.global MapModel_SetDestination_hook
++MapModel_SetDestination_hook:
++mov r0, #1
++lsl r0, #8
++ldr r0, [r5, r0]
++mov r1, r4
++mov r2, r7
++ldr r3, =0x021F49FC | 1 // reads the land data header and sets the default destination
++blx r3
++
++mov r0, #0xC4 // matrix width
++ldr r0, [r5, r0]
++mov r1, #0xC8 // matrix height
++ldr r1, [r5, r1]
++ldr r2, [sp, #0x18]
++ldr r3, [sp]
++ldr r5, =0x854 // destination of the model
++add r3, r5
++bl MapModel_SetDestination
++
++ldr r1, =0x021F4A9E | 1
++bx r1
++
++.pool
+diff --git a/hooks b/hooks
+index 6c760351..84874e6c 100644
+--- a/hooks
++++ b/hooks
+@@ -318,6 +318,9 @@ arm9 IsPlayerOnIce 0205B828 1
+ 
+ #endif
+ 
++# map models larger than 0xF000
++0001 MapModel_SetDestination_hook 021F4A90 0
++
+ 
+ #ifdef IMPLEMENT_TRANSPARENT_TEXTBOXES
+ 
+diff --git a/src/field/map_model_buffers.c b/src/field/map_model_buffers.c
+new file mode 100644
+index 00000000..53e65152
+--- /dev/null
++++ b/src/field/map_model_buffers.c
+@@ -0,0 +1,45 @@
++#include "types.h"
++
++/**
++ * The field keeps the models of the 4 loaded map blocks in one fixed area of
++ * 4 * 0xF000 bytes. A model larger than 0xF000 overwrites the next block's model,
++ * or whatever comes after the area.
++ *
++ * Small matrices never use all 4 slots and the 5x5 matrix has its only large block at an
++ * even column and row, so the same area can be divided differently for them.
++ */
++#define MAP_MODEL_AREA       0x02209B70
++#define MAP_MODEL_AREA_SIZE  (4 * 0xF000)
++#define MAP_MODEL_LARGE      0x10000
++#define MAP_MODEL_SMALL      0xEA00
++
++/**
++ *  @brief pick where the model of a map block is going to be loaded
++ *
++ *  @param width matrix width in blocks
++ *  @param height matrix height in blocks
++ *  @param block index of the block in the matrix
++ *  @param modelDest where the engine keeps the destination; its default is slot * 0xF000
++ */
++void MapModel_SetDestination(u32 width, u32 height, u32 block, u32 *modelDest)
++{
++    u32 offset;
++
++    if (width * height <= 2) {
++        // one or two blocks: half of the area for each
++        offset = block * (MAP_MODEL_AREA_SIZE / 2);
++    } else if (width == 5 && height == 5) {
++        // at most 2x2 neighbouring blocks are loaded, so parity never repeats
++        u32 parity = 0;
++        while (block >= 5) {
++            block -= 5;
++            parity ^= 2;
++        }
++        parity |= block & 1;
++        offset = parity == 0 ? 0 : MAP_MODEL_LARGE + (parity - 1) * MAP_MODEL_SMALL;
++    } else {
++        return;
++    }
++
++    *modelDest = MAP_MODEL_AREA + offset;
++}
