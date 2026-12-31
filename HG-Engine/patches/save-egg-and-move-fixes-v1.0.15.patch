@@ -1,0 +1,139 @@
+diff --git a/include/types.h b/include/types.h
+index 06ca6176..6ab40f8d 100644
+--- a/include/types.h
++++ b/include/types.h
+@@ -137,6 +137,7 @@ void LONG_CALL ArcUtil_PalSet(u32 fileIdx, u32 dataIdx, u8 palType, u32 offs, u3
+ 
+ void *LONG_CALL AllocAndReadWholeNarcMemberByIdPair(int narcID, int fileID, int heapID);
+ void LONG_CALL ReadWholeNarcMemberByIdPair(void *data, int narcID, int fileID);
++u32 LONG_CALL GetNarcMemberSizeByIdPair(int narcID, int fileID);
+ void *LONG_CALL AllocAndReadFromNarcMemberByIdPair(int narcID, int fileID, int heapID, int ofs, int size);
+ void LONG_CALL ReadFromNarcMemberByIdPair(void *data, int narcID, int fileID, int ofs, int size);
+ 
+diff --git a/rom.ld b/rom.ld
+index 17a3600c..2203ba50 100644
+--- a/rom.ld
++++ b/rom.ld
+@@ -49,6 +49,7 @@ AllocAndReadFromNarcMemberByIdPair = 0x0200757C | 1;
+ NARC_New = 0x02007688 | 1;
+ NARC_Delete = 0x0200770C | 1;
+ ReadFromNarcMemberByIdPair = 0x02007560 | 1;
++GetNarcMemberSizeByIdPair = 0x020075BC | 1;
+ /*sqrt = 0x0200048A | 1;*/
+ 
+ /*Pokemon*/
+diff --git a/src/battle/battle_start.c b/src/battle/battle_start.c
+index 9db8a9af..510a792f 100644
+--- a/src/battle/battle_start.c
++++ b/src/battle/battle_start.c
+@@ -140,12 +140,13 @@ void ServerWazaBefore(void *bw, struct BattleStruct *sp)
+     // #ifdef DEBUG_BEFORE_MOVE_LOGIC
+     //     debug_printf("In BattleController_BeforeMove landing pad\n");
+     // #endif
+-    u32 ovyId, offset;
++    u32 ovyId = OVERLAY_BATTLECONTROLLER_BEFOREMOVE;
++    u32 offset;
+ 
+     void (*internalFunc)(void *bw, struct BattleStruct *sp);
+ 
+-    // if wb_seq_no == BEFORE_MOVE_START_FLAG_UNLOAD before func is called, it is the first call
+-    if (sp->wb_seq_no == BEFORE_MOVE_START_FLAG_UNLOAD) {
++    // the region may have been reused since the previous call
++    if (!IsOverlayLoaded(ovyId)) {
+         if (IsOverlayLoaded(OVERLAY_WIFI)) { // we are taking overlay 0's place
+             ServerWazaBefore_restoreOverlay = TRUE;
+             UnloadOverlayByID(OVERLAY_WIFI);
+@@ -157,16 +158,23 @@ void ServerWazaBefore(void *bw, struct BattleStruct *sp)
+         // #ifdef DEBUG_BEFORE_MOVE_LOGIC
+         //         debug_printf("Load OVERLAY_BATTLECONTROLLER_BEFOREMOVE\n");
+         // #endif
+-        ovyId = OVERLAY_BATTLECONTROLLER_BEFOREMOVE;
+-
+         // offset = 0x023C0400 | 1;
+-        HandleLoadOverlay(ovyId, 2);
++
++        // if we can't load it then we should return early
++        if (!HandleLoadOverlay(ovyId, 2)) {
++            return;
++        }
+     }
+ 
+     offset = 0x021E5900 | 1;
+     internalFunc = (void (*)(void *bw, struct BattleStruct *sp))(offset);
+     internalFunc(bw, sp);
+ 
++    // release overlay when done but preserve scripts returning here
++    if (sp->server_seq_no != CONTROLLER_COMMAND_23 && !(sp->server_seq_no == CONTROLLER_COMMAND_RUN_SCRIPT && sp->next_server_seq_no == CONTROLLER_COMMAND_23)) {
++        sp->wb_seq_no = BEFORE_MOVE_START_FLAG_UNLOAD;
++    }
++
+     // if wb_seq_no == BEFORE_MOVE_START_FLAG_UNLOAD after the func is called, it is the last call
+     if (sp->wb_seq_no == BEFORE_MOVE_START_FLAG_UNLOAD) {
+         // needs to unload regardless of if it took OVERLAY_POKEDEX space
+diff --git a/src/pokemon.c b/src/pokemon.c
+index cd53f5e2..e3c6f26b 100644
+--- a/src/pokemon.c
++++ b/src/pokemon.c
+@@ -24,6 +24,12 @@
+ #include "sound.h"
+ 
+ extern u32 word_to_store_form_at;
++
++// egg graphics in ARC_OTHER_MON_PIC
++#define OTHER_MON_PIC_EGG_CHAR 0x84
++#define OTHER_MON_PIC_EGG_PAL  0xE6
++#define EGG_PIC_HEIGHT         24
++
+ struct OVERWORLD_TAG *LONG_CALL ObjectEvent_GetGraphicsInfo(u32 spriteId);
+ // [preevo] = {species, form}, [postevo] = {species, form},
+ u16 ALIGN4 gEvolutionSceneOverride[2][2];
+@@ -211,10 +217,30 @@ void LONG_CALL GetMonSpriteCharAndPlttNarcIdsEx(MON_PIC *picdata, u16 species, u
+     // The battle animation/position hooks resolve their species immediately
+     // after this call, using the same form as the image we are loading.
+     word_to_store_form_at = form;
++
++    if (species == SPECIES_EGG || species == SPECIES_BAD_EGG) {
++        // eggs are not in ARC_MON_PIC: slots 494/495 hold another species or nothing.
++        // the originals are still in otherpoke. form 1 is the Manaphy egg
++        u32 eggForm = (species == SPECIES_EGG && form == 1) ? 1 : 0;
++
++        word_to_store_form_at = eggForm;
++        picdata->arc_no = ARC_OTHER_MON_PIC;
++        picdata->index_chr = OTHER_MON_PIC_EGG_CHAR + eggForm;
++        picdata->index_pal = OTHER_MON_PIC_EGG_PAL + eggForm;
++        picdata->strike_mons = SPECIES_NONE;
++        picdata->form_no = FALSE;
++        picdata->personal_rnd = 0;
++        return;
++    }
++
+     species = PokeOtherFormMonsNoGet(species, form);
+ 
+     picdata->arc_no = ARC_MON_PIC;
+     picdata->index_chr = species * 6 + whichFacing + (gender == MON_FEMALE ? 0 : 1);
++    // species with a single gender's picture have an empty member for the other one
++    if (GetNarcMemberSizeByIdPair(picdata->arc_no, picdata->index_chr) == 0) {
++        picdata->index_chr ^= 1;
++    }
+     picdata->index_pal = species * 6 + 4 + shiny;
+     picdata->strike_mons = SPECIES_NONE;
+     picdata->form_no = FALSE;
+@@ -230,6 +256,9 @@ u8 LONG_CALL GetMonPicHeightBySpeciesGenderForm(u16 species, u8 gender, u8 which
+ {
+     u8 ret;
+     (void)pid;
++    if (species == SPECIES_EGG || species == SPECIES_BAD_EGG) {
++        return EGG_PIC_HEIGHT; // members 494/495 are empty and would leave ret uninitialized
++    }
+     species = PokeOtherFormMonsNoGet(species, form);
+     ReadWholeNarcMemberByIdPair(&ret, ARC_MON_PIC_HEIGHT, species * 4 + whichFacing + (gender != MON_FEMALE ? 1 : 0));
+     return ret;
+@@ -1193,7 +1222,7 @@ u16 LONG_CALL get_mon_ow_tag(u16 species, u32 form, u32 isFemale)
+         ret += GetSpeciesBasedOnForm(species, form);
+     }
+ 
+-    if (form != 0 && ObjectEvent_GetGraphicsInfo(ret) == NULL) {
++    if (form != 0 && IsOverlayLoaded(OVERLAY_FIELD) && ObjectEvent_GetGraphicsInfo(ret) == NULL) {
+         return get_mon_ow_tag(species, 0, isFemale);
+     }
+ 
