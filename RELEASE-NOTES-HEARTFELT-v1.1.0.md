@@ -11,7 +11,7 @@ The [rival route](Docs/Preview-v1.1.0/Rivals.csv) covers **100 encounters in fiv
 <details>
 <summary>Story milestones, gifts and late-game spoilers</summary>
 
-- Complete the first round to meet Steven in Granite Cave. Leave a party slot open for Treecko, Torchic or Mudkip at level 5.
+- After your first 19 rival encounters, meet Steven in Granite Cave. He studies the mural before introducing the Hoenn starters. Leave a party slot open for Treecko, Torchic or Mudkip at level 5.
 - The Route 34 Day Care battle leads into a later meeting with Lyra or Ethan in Goldenrod Tunnel during the Radio Tower takeover. A win there earns the Fashion Case.
 - Yuki, Wakaba and Hana join the Kimono Girl challenge with teams built around Glaceon, Leafeon and Sylveon.
 - On Route 26, take a seat in the Rest House for three paired battles. Four more pairs await inside Victory Road. Complete all 11 fourth-round battles before the final checkpoint.
@@ -22,6 +22,8 @@ The [rival route](Docs/Preview-v1.1.0/Rivals.csv) covers **100 encounters in fiv
 </details>
 
 ## Where to catch Pokémon
+
+Use **Show areas** in the offline Pokédex to check regular times, radio and Headbutt [by location](Docs/Preview-v1.1.0/Habitats.csv). The two Route 16 tree groups now highlight the correct sections of the route.
 
 The [wild comparison](Docs/Preview-v1.1.0/Encounter-changes.csv) lists 325 changed slots across grass, fishing, Rock Smash and Headbutt. These include level changes and repeated slots at different times of day.
 
@@ -45,6 +47,8 @@ Find Gym rematches at the Saffron Fighting Dojo. The second League run after 16 
 
 ## Training, shops and field changes
 
+- The Pokémon Center helper offers **Level Cap**, **Rewards**, **Rare Candies** and **Cancel**. For Nuzlockes or other challenges, confirm **Rare Candies** to refill your Bag to 999. You can return for another refill.
+- Hop’s team at the Route 29–46 gate now peaks at level 5. Silver’s Cherrygrove starter is level 5, and Barry’s Route 31 team spans levels 6–7.
 - Check the updated [Pokédex](Docs/Preview-v1.1.0/Pokedex.csv) for level moves, machine compatibility, tutor moves and hidden abilities. Impidimp now evolves into Morgrem at level 26.
 - Plan purchases around the [new prices](Docs/Preview-v1.1.0/Marts.csv). A Poké Ball costs 100 and a Potion costs 150. The [pickup guide](Docs/Preview-v1.1.0/Pickups.csv) includes the Lucky Egg on Route 29.
 - The candidate includes updated overworld and cave models, Seafoam B3F ladder work, Gym TM ownership checks, Egg display changes and battle cursor changes. [Testing notes](Docs/Preview-v1.1.0/Testing.md) distinguish earlier tests from checks on this build.

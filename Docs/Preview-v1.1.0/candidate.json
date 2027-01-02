@@ -4,21 +4,21 @@
   "baseline": "v1.0.15",
   "engineBase": "0592ef5f3c7d36dcbfc4d63e5b2d000549ef4dc8",
   "engineLocalChanges": true,
-  "build": "20270102T110216Z-350e7e",
-  "world": "af78b297713b5758adf32e4cbb02cb4106b240a25c05b0553c0c151614b061ad",
+  "build": "20270102T123837Z-02285d",
+  "world": "dbfc92fc69e9e7dc7edf414063146210948040a22ab54d5259cd8dc3a2722129",
   "cleanUS": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
   "localOnly": {
     "Heartfelt-Gold-Zoomed-Out": {
-      "sha256": "5d58f2484c69aab9bf93a7a4506e2e0a823c2455e323907c07bcde92552a1203",
-      "bytes": 213619680
+      "sha256": "4b57935faa0f6c7fb61fc40bd586b3ca5297998fc519d568d032b1426a885f38",
+      "bytes": 213634528
     },
     "Heartfelt-Gold-Zoomed-In": {
-      "sha256": "b9f76bc1d4885248b9f8db084a0afeb269cbc7bee79c568909031efd4ab2e7d6",
-      "bytes": 213619680
+      "sha256": "9fb07205d252917aa7f26f9ee22b1f515d92731441550d4b4b52a988c2b859f7",
+      "bytes": 213634528
     }
   },
   "sources": {
-    "HG-Engine/preview-v1.1.0/data/Trainers.c": "4f87478c1ddf290741463dc78cfc0a69969c3124cd3245d38b70f03218ce6e3a",
+    "HG-Engine/preview-v1.1.0/data/Trainers.c": "9a69478dd524f72c67798e9e975ccce7cc1ec4fad7661a1c69f6d943e56db74f",
     "HG-Engine/preview-v1.1.0/data/Encounters.c": "4be385c5f9b27dc24fb4f20e445076003818d20f455ee02ba98d4ee337cafd11",
     "HG-Engine/data/BabyMons.c": "226911d66743f60a41eafa99e11fe50c92c08571c51ae35b7c7a8a675f55a140",
     "HG-Engine/preview-v1.1.0/data/BaseExperienceTable.c": "97ec8389614b732c0e5351cc5ec1ee0bee7605afd19d83f8b1d87d7889000422",
@@ -45,7 +45,11 @@
     "HG-Engine/data/FormToSpeciesMapping.c": "f38526f10e15a3d900d22d36dea04fb4135c27f6914cfbcd2fadd16149387504",
     "HG-Engine/data/MachineMoves.c": "4274b3fec0f15f0a7880f16724180d2f2d2337018c0e849600ea787e5823e682",
     "HG-Engine/include/constants/encounter_tables.h": "6e692394996d9d1ba6d20840dfda3af7422285195b9636ab16d76b8cd42faff5",
-    "HG-Engine/src/field/move_tutor.c": "14fe3ecd5126291267ed5dc3c2099f2aecc095c4c30935a7008bb459a7a4a956"
+    "HG-Engine/src/field/move_tutor.c": "14fe3ecd5126291267ed5dc3c2099f2aecc095c4c30935a7008bb459a7a4a956",
+    "HG-Engine/preview-v1.1.0/scripts/generate_pokedex_area.py": "5ad6d95385a8b67cfde9f1589fced92826587fd6bfcba0865019340abc74a4c7",
+    "HG-Engine/preview-v1.1.0/include/constants/species.h": "2b0a3e0e36263f202e2f35c5e4fdf03f9c3721d87a3ae0af06020a4996f05213",
+    "HG-Engine/preview-v1.1.0/data/generated/PokedexAreaLists.inc": "725c17566c9b56a76be0743a40d22540449945b743c95dd140de82ff98d0a6bc",
+    "HG-Engine/include/constants/pokedex.h": "7e72c34c8e0b2b7624623460527eb7723c6b788601410c0528c29615125cba7d"
   },
   "files": {
     "Area-index.csv": "982443a50fe583f2c71d4fd4f00c4fb931a7d5c83338e81105d4f5ea1606998c",
@@ -55,11 +59,12 @@
     "Marts.csv": "15db994092d37871d98c051ee7bee2e6d0848a76794a7745df09be821982a738",
     "Pickups.csv": "d5a5479922fb2646d8272335439b1ef702a1e8ac98d194eac74933a899ca04b6",
     "Pokedex.csv": "59edc1a88da88a71228819fa72dbec76f717317f574196ff88c284f87873b337",
-    "Rivals.csv": "58066e95ad26adb3a29bc9e67ef7376679f1eccbb6234f46cc7031a8a474b047",
+    "Rivals.csv": "deeae9ba0b9bdeae31adefd2ef94af49d1e44afd9027693aabe30f9e1bfc7929",
     "Static-encounters.csv": "a65b39978eeae83c0e82df9e6abf55b6a899703b83b2c832500ac16eeedfc0cf",
-    "Trainer-changes.csv": "0dd864899e2acf5c32ef9a6e9804ff8dc0c652e62032166e85d2b588050d4f04",
-    "Trainers.csv": "6e745807e8c3cdcefc4d8b16e3f84e9b0a642de3791fbd7722df110bb6e200b4",
+    "Story.csv": "34a3fcfc020a5785c976d85dc137990bd938ae85fef95d69f1c0e65f4f8e2b16",
+    "Trainer-changes.csv": "5bb2e664e391970bfe20b4de579031a3bb2d2901406764a4e99fe5e94bda5eda",
+    "Trainers.csv": "b52bf4266cce47b21769d46365306a85080ec4f7ed0005d3f6e733d03fc68bd6",
     "Wild.csv": "dbcf104b2d2cb29930c95e7264094599b3b968c243742e1e03f824fd69279f2e",
-    "Story.csv": "ca02793da2164289660dcf991e0e059addefb1d9082ab56fe48261b38f3e7f6e"
+    "Habitats.csv": "bf1f7b26d6cfe55b2221b7198a4509c54d9a82772d0e162c9d469d9382db7041"
   }
 }

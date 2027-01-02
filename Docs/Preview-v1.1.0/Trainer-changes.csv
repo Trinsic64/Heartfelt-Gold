@@ -1,11 +1,11 @@
 ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 1,Silver,Azalea,"Togepi 18, Ralts 18, Rhyhorn 18, Grovyle 20","Flaaffy 20, Galarian Corsola 21, Magby 20, Togetic 21, Stantler 20, Bayleef 22","Species, Level, Item, Moves"
-2,Silver,,Torchic 5,Cyndaquil 7,"Species, Level, Moves"
-3,Silver,,Mudkip 5,Totodile 7,"Species, Level, Moves"
+2,Silver,,Torchic 5,Cyndaquil 5,"Species, Moves"
+3,Silver,,Mudkip 5,Totodile 5,"Species, Moves"
 4,Wade,Route 31,"Ledyba 7, Rellor 7, Surskit 7, Dewpider 7, Metapod 9","Dewpider 8, Ledyba 8, Surskit 8, Blipbug 8","Species, Level, Item, Moves"
 5,Victoria,Goldenrod City › Goldenrod Gym,"Herdier 22, Pidgeotto 22, Watchog 22, Aipom 22","Smeargle 26, Loudred 24, Diggersby 24, Spinda 26, Chansey 25","Species, Level, Item, Moves"
 6,Keith,Route 34,"Machop 20, Galarian Farfetch’d 20, Larvesta 20, Hisuian Growlithe 20, Growlithe 20","Machop 24, Hisuian Growlithe 24, Deino 24","Species, Level, Item, Moves"
-7,Irwin,Route 35,"Electrike 25, Grotle 24, Venonat 26, Blitzle 25","Snover 28, Koffing 28, Vanillite 27, Meowth 27","Species, Level, Item, Moves"
+7,Irwin,Route 35,"Electrike 25, Grotle 24, Venonat 26, Blitzle 25","Snover 28, Vanillite 27, Koffing 28, Meowth 27","Species, Level, Item, Moves"
 8,Joey,Route 30,"Rattata 4, Alolan Rattata 4, Bidoof 4, Bunnelby 4","Rattata 4, Alolan Rattata 4, Sentret 4","Species, Level, Item, Moves"
 9,Elaine,Route 40,"Gastrodon (East Sea) 32, Marshtomp 34, Quagsire 33, Araquanid 32","Araquanid 35, Gastrodon (East Sea) 35, Quagsire 36","Species, Level, Item, Moves"
 10,Amy & Mimi,Azalea Town › Azalea Gym,"Dottler 19, Snom 19, Cutiefly 18, Combee 19, Illumise 19, Volbeat 19","Charjabug 20, Dottler 20, Karrablast 19, Shelmet 19, Illumise 19, Volbeat 19","Species, Level, Item, Moves"
@@ -257,7 +257,7 @@ ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 262,Mickey,Mt. Mortar › Mount Mortar 1F Back,"Shuppet 36, Porygon2 34, Greedent 35, Sandslash 34","Porygon2 39, Greedent 39, Sandslash 39, Banette 40","Species, Level, Item, Moves"
 263,Silver,Burned Tower 1F,"Magby 26, Togetic 26, Kirlia 26, Rhyhorn 26, Grovyle 28","Flaaffy 27, Galarian Corsola 28, Magby 27, Togetic 28, Stantler 27, Bayleef 29","Species, Level, Item, Moves"
 264,Silver,Victory Road › Victory Road 3F,"Togekiss 48, Magmortar 48, Rhyperior 48, Kingambit 48, Gallade 48, Sceptile 50","Ampharos 59, Cursola 59, Magmortar 59, Togekiss 59, Wyrdeer 59, Meganium 60","Species, Level, Item, Moves"
-265,Silver,,Treecko 5,Chikorita 7,"Species, Level, Moves"
+265,Silver,,Treecko 5,Chikorita 5,"Species, Moves"
 266,Silver,Azalea,"Ralts 18, Gastly 18, Teddiursa 18, Combusken 20","Aipom 20, Skiploom 21, Horsea 21, Teddiursa 21, Scyther 21, Quilava 22","Species, Level, Item, Moves"
 267,Silver,Burned Tower 1F,"Teddiursa 26, Kirlia 26, Haunter 26, Spheal 26, Combusken 28","Aipom 27, Skiploom 25, Seadra 27, Teddiursa 28, Scyther 27, Quilava 29","Species, Level, Item, Moves"
 268,Silver,Victory Road › Victory Road 3F,"Gardevoir 48, Ursaluna (Bloodmoon) 48, Walrein 48, Gengar 48, Archaludon 48, Blaziken 50","Ambipom 58, Jumpluff 59, Kingdra 58, Ursaluna 59, Scizor 58, Hisuian Typhlosion 60","Species, Level, Item, Moves"
@@ -439,9 +439,9 @@ ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 492,Alex,Route 13,"Vanilluxe 77, Cetitan 76, Emboar 76, Oranguru 76, Sudowoodo 80, Banette 76","Vanilluxe 79, Cetitan 78, Emboar 78, Oranguru 78, Sudowoodo 82, Banette 78",Level
 493,Edith,Ecruteak City › Ecruteak Gym,"Yamask 28, Galarian Corsola 29, Drifloon 27, Sandygast 28, Sableye 28","Yamask 30, Galarian Corsola 31, Drifblim 29, Sandygast 30, Sableye 30","Species, Level, Item, Moves"
 494,Georgina,Ecruteak City › Ecruteak Gym,"Hisuian Zorua 29, Pumpkaboo 29, Frillish 29, Dreepy 29, Litwick 29","Pumpkaboo 29, Dreepy 29, Litwick 30, Gimmighoul 30","Species, Level, Item, Moves"
-495,Boy,Cherrygrove,Treecko 5,Chikorita 7,"Species, Level, Moves"
-496,Boy,Cherrygrove,Torchic 5,Cyndaquil 7,"Species, Level, Moves"
-497,Boy,Cherrygrove,Mudkip 5,Totodile 7,"Species, Level, Moves"
+495,Boy,Cherrygrove,Treecko 5,Chikorita 5,"Species, Moves"
+496,Boy,Cherrygrove,Torchic 5,Cyndaquil 5,"Species, Moves"
+497,Boy,Cherrygrove,Mudkip 5,Totodile 5,"Species, Moves"
 498,Eusine,Cianwood City,"Hypno 32, Haunter 32, Electrode 32, Carbink 32, Victreebel 34","Haunter 33, Excadrill 33, Carbink 33, Hypno 33, Orbeetle 33, Victreebel 35","Species, Level, Item, Moves"
 499,Grunt,Team Rocket HQ › Team Rocket Headquarters B2F,"Malamar 37, Coalossal 37, Venusaur 36","Malamar 40, Coalossal 40, Absol 41","Species, Level, Item, Moves"
 500,Kobe,Dragon’s Den,"Grumpig 43, Dracozolt 43, Poltegeist 43, Rhydon 43, Cursola 43, Tatsugiri 43","Grumpig 55, Dracozolt 55, Poltegeist 55, Rhyperior 55, Cursola 55, Tatsugiri 55","Species, Level, Item, Moves"
@@ -623,7 +623,7 @@ ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 777,Lyra,Route 34,,"Flaaffy 21, Galarian Corsola 22, Magby 21, Togetic 22, Stantler 21, Bayleef 23",New record
 778,Lyra,Goldenrod Tunnel,,"Ampharos 44, Cursola 45, Magmortar 45, Togekiss 45, Wyrdeer 44, Meganium 46",New record
 779,Lyra,Vermilion Gym,,"Ampharos 66, Cursola 67, Magmortar 66, Togekiss 67, Wyrdeer 66, Meganium 68",New record
-780,Ethan,Route 31 Violet gate,,"Hoppip 6, Horsea 7, Teddiursa 6, Cyndaquil 8",New record
+780,Ethan,Route 31 Violet gate,,"Hoppip 7, Horsea 7, Teddiursa 7, Cyndaquil 8",New record
 781,Ethan,Route 34,,"Aipom 21, Skiploom 22, Horsea 21, Teddiursa 22, Scyther 21, Quilava 23",New record
 782,Ethan,Goldenrod Tunnel,,"Ambipom 44, Jumpluff 45, Kingdra 45, Ursaluna 45, Scizor 44, Hisuian Typhlosion 46",New record
 783,Ethan,Vermilion Gym,,"Ambipom 66, Jumpluff 67, Kingdra 66, Ursaluna 67, Scizor 66, Hisuian Typhlosion 68",New record
@@ -647,7 +647,7 @@ ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 801,Lucas,Olivine Lighthouse 3F,,"Hippopotas 32, Snover 33, Magneton 32, Skorupi 33, Staravia 32, Monferno 34",New record
 802,Lucas,Route 43 Mahogany gate,,"Hippowdon 39, Abomasnow 40, Magnezone 39, Drapion 40, Staraptor 41, Infernape 41",New record
 803,Lucas,Route 8,,"Hippowdon 73, Abomasnow 74, Magnezone 73, Drapion 74, Staraptor 73, Infernape 75",New record
-804,Barry,Route 31,,"Shinx 5, Buizel 5, Duskull 6, Turtwig 7",New record
+804,Barry,Route 31,,"Shinx 6, Buizel 6, Duskull 6, Turtwig 7",New record
 805,Barry,Azalea Ilex Forest gate,,"Luxio 20, Duskull 21, Buizel 21, Ralts 19, Gligar 20, Grotle 22",New record
 806,Barry,Cliff Edge Gate,,"Luxray 36, Dusknoir 36, Floatzel 36, Gallade 36, Gliscor 36, Torterra 37",New record
 807,Barry,Lavender Radio Station,,"Luxray 73, Dusknoir 74, Floatzel 73, Gallade 74, Gliscor 73, Torterra 75",New record
@@ -695,11 +695,11 @@ ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
 849,Victor,Route 36 National Park gate,,"Dottler 25, Applin 26, Drednaw 25, Impidimp 25, Falinks 25, Raboot 27",New record
 850,Victor,Ice Path 1F,,"Orbeetle 45, Flapple 46, Drednaw 45, Grimmsnarl 46, Falinks 45, Cinderace 47",New record
 851,Victor,Route 18,,"Orbeetle 79, Flapple 80, Drednaw 79, Grimmsnarl 80, Falinks 79, Cinderace 81",New record
-852,Hop,Route 29 Route 46 gate,,"Rookidee 4, Sobble 6",New record
+852,Hop,Route 29 Route 46 gate,,"Rookidee 4, Sobble 5",New record
 853,Hop,Ilex Forest,,"Corvsquire 20, Applin 19, Yamper 20, Sizzlipede 21, Scyther 20, Drizzile 22",New record
 854,Hop,Cianwood,,"Corviknite 34, Appletun 34, Boltund 34, Centskorch 34, Kleavor 33, Inteleon 35",New record
 855,Hop,Fuchsia Gym,,"Corviknite 80, Appletun 81, Boltund 80, Centskorch 81, Kleavor 80, Inteleon 82",New record
-856,Lyra,Route 31 Violet gate,,"Hoppip 6, Horsea 7, Teddiursa 6, Cyndaquil 8",New record
+856,Lyra,Route 31 Violet gate,,"Hoppip 7, Horsea 7, Teddiursa 7, Cyndaquil 8",New record
 857,Lyra,Route 31 Violet gate,,"Elekid 6, Zubat 7, Porygon 6, Oddish 7, Totodile 8",New record
 858,Lyra,Route 34,,"Aipom 21, Skiploom 22, Horsea 21, Teddiursa 22, Scyther 21, Quilava 23",New record
 859,Lyra,Route 34,,"Elekid 22, Golbat 23, Porygon 22, Houndour 23, Gloom 22, Croconaw 23",New record

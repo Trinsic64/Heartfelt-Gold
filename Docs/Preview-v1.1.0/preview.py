@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import re
+import runpy
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -21,6 +22,56 @@ def read(path):
 def check(value, label):
     if not value:
         raise ValueError(label)
+
+
+def habitats(pokedex):
+    engine = ROOT / "HG-Engine"
+    build = engine / "preview-v1.1.0"
+    generator = runpy.run_path(str(build / "scripts/generate_pokedex_area.py"))
+    canonical, maximum = generator["parse_species"](
+        build / "include/constants/species.h", engine / "data/FormToSpeciesMapping.c")
+    lists = generator["build_encounter_lists"](
+        build / "data/Encounters.c", engine / "include/constants/encounter_tables.h",
+        canonical, maximum)
+    tree_lists = [[set() for _ in range(8)] for _ in lists]
+    generator["add_headbutt_lists"](tree_lists, build / "data/Headbutt.c", canonical)
+    radio = [groups[6] | groups[7] for groups in lists]
+    for groups, trees in zip(lists, tree_lists):
+        groups[6].update(trees[6])
+        groups[7].update(trees[7])
+    # The two Route 16 tree groups use the same markers as their map headers.
+    trees = generator["HEADBUTT_AREA_BY_FIELD"]
+    check(trees["route16"][1] == "DEX_ROUTE_16_2" and
+          trees["route16422"][1] == "DEX_ROUTE_16", "Route 16 tree markers")
+    order = generator["parse_dex_area_order"](engine / "include/constants/pokedex.h")
+    generated = generator["render"](lists, order)
+    check(generated.encode() == read(build / "data/generated/PokedexAreaLists.inc"),
+          "Engine habitat lists are stale")
+
+    # The Pokédex puts alternate forms on the same map as their base species.
+    base = {}
+    for row in pokedex:
+        species = canonical.get("SPECIES_" + row[-1])
+        if species:
+            base.setdefault(species, row)
+    names = {"DEX_ROUTE_2": "Route 2 (south)", "DEX_ROUTE_2_2": "Route 2 (north)",
+             "DEX_ROUTE_16_2": "Route 16 (new grass)", "DEX_CINNABAR_CITY": "Cinnabar Island",
+             "DEX_DIGLETTS_CAVE": "Diglett’s Cave", "DEX_DRAGONS_DEN": "Dragon’s Den"}
+    result = [["Dex", "Pokémon", "Area", "Regular times", "Special", "Species"]]
+    for species, groups in enumerate(lists[1:], 1):
+        for area in sorted(set.union(*groups)):
+            mon = base[species]
+            label = names.get(area, area[4:].replace("_", " ").title().replace(" Of ", " of ").replace("Mt ", "Mt. "))
+            times = [t for i, t in enumerate(("Morning", "Day", "Night"))
+                     if area in groups[i] or area in groups[i + 3]]
+            methods = []
+            if area in radio[species]:
+                methods.append("Radio")
+            if area in tree_lists[species][6] or area in tree_lists[species][7]:
+                methods.append("Headbutt")
+            special = ", ".join(methods)
+            result.append([mon[0], mon[1], label, ", ".join(times), special, mon[-1]])
+    return result
 
 
 def tables():
@@ -63,6 +114,7 @@ def tables():
             totals[tuple(row[:4])] += int(row[8].rstrip("%"))
     check(set(totals.values()) == {100}, "Slot probabilities")
     check(all(r[-1] in dex for r in data["Trainers"][1:]), "Trainer species")
+    check(data["Habitats"] == habitats(data["Pokedex"][1:]), "Pokédex areas")
     return data
 
 
@@ -101,7 +153,7 @@ def main():
         check(sorted(archive.namelist()) == sorted(files), "ZIP inventory")
         for name, value in files.items():
             check(archive.read(name) == value, "Outdated ZIP entry " + name)
-    print("Verified candidate hashes, teams, rounds, bonuses, wild slots and offline guide.")
+    print("Verified candidate hashes, teams, rounds, bonuses, wild slots, habitats and offline guide.")
 
 
 if __name__ == "__main__":

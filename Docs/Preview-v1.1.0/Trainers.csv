@@ -5,8 +5,8 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 1,Silver,Rival · Round 2,Azalea,4,Togetic,21,Eviolite,Serene Grace,Timid,"Tri Attack, Ancient Power, Water Pulse, Nasty Plot","Hyper Potion, Super Potion",0/0/152/96/18/244,31/31/31/31/31/31,TOGETIC
 1,Silver,Rival · Round 2,Azalea,5,Stantler,20,Assault Vest,Intimidate,Jolly,"Headbutt, Psyshield Bash, Trailblaze, Bulldoze","Hyper Potion, Super Potion",0/236/38/0/0/236,31/31/31/31/31/31,STANTLER
 1,Silver,Rival · Round 2,Azalea,6,Bayleef,22,Leftovers,Overgrow,Jolly,"Trailblaze, Stomping Tantrum, Knock Off, Swords Dance","Hyper Potion, Super Potion",20/109/164/0/165/52,31/31/31/31/31/31,BAYLEEF
-2,Silver,Placement unverified,,1,Cyndaquil,7,Sitrus Berry,Blaze,Hardy,"Ember, Defense Curl, Mud Slap, Quick Attack",Potion,6/115/0/137/0/252,31/31/31/31/31/31,CYNDAQUIL
-3,Silver,Placement unverified,,1,Totodile,7,Sitrus Berry,Sheer Force,Adamant,"Scratch, Leer, Aqua Jet, Metal Claw",Potion,107/111/48/0/144/100,31/31/31/31/31/31,TOTODILE
+2,Silver,Placement unverified,,1,Cyndaquil,5,Sitrus Berry,Blaze,Hardy,"Ember, Defense Curl, Mud Slap, Quick Attack",Potion,6/115/0/137/0/252,31/31/31/31/31/31,CYNDAQUIL
+3,Silver,Placement unverified,,1,Totodile,5,Sitrus Berry,Sheer Force,Adamant,"Scratch, Leer, Aqua Jet, Metal Claw",Potion,107/111/48/0/144/100,31/31/31/31/31/31,TOTODILE
 4,Wade,Main / special battle,Route 31,1,Dewpider,8,Salac Berry,Water Bubble,Modest,"Bubble, Infestation, Hidden Power, Sticky Web",Potion,0/0/241/140/12/117,31/31/31/30/30/31,DEWPIDER
 4,Wade,Main / special battle,Route 31,2,Ledyba,8,Leftovers,Early Bird,Modest,"Hidden Power, Air Cutter, Rest, Struggle Bug",Potion,0/0/252/100/33/125,31/31/31/30/30/31,LEDYBA
 4,Wade,Main / special battle,Route 31,3,Surskit,8,Sitrus Berry,Rain Dish,Modest,"Chilling Water, Struggle Bug, Icy Wind, Rain Dance",Potion,0/0/183/191/0/136,31/31/31/31/31/31,SURSKIT
@@ -20,8 +20,8 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 6,Keith,Main / special battle,Route 34,2,Hisuian Growlithe,24,Eviolite,Rock Head,Adamant,"Take Down, Double Kick, Flame Charge, Head Smash","Hyper Potion, Super Potion",0/196/76/0/39/199,31/31/31/31/31/31,GROWLITHE_HISUIAN
 6,Keith,Main / special battle,Route 34,3,Deino,24,Zoom Lens,Hustle,Adamant,"Bite, Dragon Tail, Headbutt, Fire Fang","Hyper Potion, Super Potion",44/252/16/0/0/198,31/31/31/31/31/31,DEINO
 7,Irwin,Main / special battle,Route 35,1,Snover,28,Eviolite,Snow Warning,Modest,"Shadow Ball, Giga Drain, Blizzard, Chilling Water",,0/0/122/159/42/187,31/31/31/31/31/31,SNOVER
-7,Irwin,Main / special battle,Route 35,2,Koffing,28,Eviolite,Neutralizing Gas,Careful,"Gunk Shot, Assurance, Pain Split, Facade",,0/216/16/0/178/100,31/31/31/31/31/31,KOFFING
-7,Irwin,Main / special battle,Route 35,3,Vanillite,27,Eviolite,Weak Armor,Modest,"Water Pulse, Mirror Shot, Icy Wind, Round",,0/0/252/164/76/18,31/31/31/31/31/31,VANILLITE
+7,Irwin,Main / special battle,Route 35,2,Vanillite,27,Eviolite,Ice Body,Modest,"Water Pulse, Hyper Voice, Icy Wind, Blizzard",,0/0/158/164/76/112,31/31/31/31/31/31,VANILLITE
+7,Irwin,Main / special battle,Route 35,3,Koffing,28,Eviolite,Neutralizing Gas,Careful,"Gunk Shot, Assurance, Pain Split, Facade",,0/216/16/0/178/100,31/31/31/31/31/31,KOFFING
 7,Irwin,Main / special battle,Route 35,4,Meowth,27,Eviolite,Technician,Adamant,"Trailblaze, Bite, Aerial Ace, Covet",,0/225/124/0/77/84,31/31/31/31/31/31,MEOWTH
 8,Joey,Main / special battle,Route 30,1,Rattata,4,Flame Orb,Guts,Adamant,"Counter, Flame Wheel, Rock Smash, Quick Attack",,0/195/155/0/0/160,17/17/17/17/17/17,RATTATA
 8,Joey,Main / special battle,Route 30,2,Alolan Rattata,4,Focus Sash,Hustle,Adamant,"Double Team, Endeavor, Pursuit, Quick Attack",,6/252/0/0/0/252,18/18/18/18/18/18,RATTATA_ALOLAN
@@ -185,10 +185,10 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 42,Nathan,Main / special battle,Ruins of Alph,2,Girafarig,34,Eviolite,Sap Sipper,Modest,"Psychic, Hyper Voice, Dazzling Gleam, Nasty Plot",Hyper Potion,0/0/148/4/148/210,31/31/31/31/31/31,GIRAFARIG
 42,Nathan,Main / special battle,Ruins of Alph,3,Galarian Ponyta,34,Eviolite,Pastel Veil,Adamant,"Zen Headbutt, Play Rough, Double Kick, Body Slam",Hyper Potion,0/252/0/0/6/252,31/31/31/31/31/31,PONYTA_GALARIAN
 42,Nathan,Main / special battle,Ruins of Alph,4,Swalot,34,Sitrus Berry,Gluttony,Modest,"Acid Spray, Acid Armor, Amnesia, Giga Drain",Hyper Potion,0/0/24/230/24/232,31/31/31/31/31/31,SWALOT
-43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,1,Silcoon,9,Eviolite,Shed Skin,Sassy,"Bug Bite, Electroweb, Iron Defense, Poison Sting",Energy Powder,0/185/0/73/252/0,31/31/31/31/31/31,SILCOON
-43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,2,Cascoon,9,Eviolite,Shed Skin,Sassy,"Electroweb, Bug Bite, Poison Sting, Iron Defense",Energy Powder,0/55/71/132/252/0,31/31/31/31/31/31,CASCOON
-43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,3,Metapod,9,Eviolite,Shed Skin,Adamant,"Iron Defense, Tackle, Bug Bite, String Shot",Energy Powder,0/208/0/0/212/90,31/31/31/31/31/31,METAPOD
-43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,4,Kakuna,9,Eviolite,Shed Skin,Adamant,"Iron Defense, String Shot, Poison Sting, Bug Bite",Energy Powder,11/169/0/0/168/88,31/31/31/31/31/31,KAKUNA
+43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,1,Silcoon,9,Eviolite,Shed Skin,Sassy,"Bug Bite, Electroweb, Iron Defense, Poison Sting",Energy Powder,0/185/60/32/212/0,31/31/31/31/31/31,SILCOON
+43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,2,Cascoon,9,Eviolite,Shed Skin,Sassy,"Bug Bite, Electroweb, Iron Defense, Poison Sting",Energy Powder,0/187/60/32/231/0,31/31/31/31/31/31,CASCOON
+43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,3,Metapod,9,Eviolite,Shed Skin,Hardy,"Iron Defense, Electroweb, Bug Bite, String Shot",Energy Powder,0/208/0/39/173/90,31/31/31/31/31/31,METAPOD
+43,Chow,Main / special battle,Sprout Tower › Sprout Tower 1F,4,Kakuna,9,Eviolite,Shed Skin,Hardy,"Iron Defense, Electroweb, Poison Sting, Bug Bite",Energy Powder,11/169/0/74/168/88,31/31/31/31/31/31,KAKUNA
 44,Derek,Main / special battle,Route 39,1,Pachirisu,34,Focus Sash,Volt Absorb,Adamant,"Super Fang, Nuzzle, Seed Bomb, U Turn",,0/252/6/0/0/252,31/31/31/31/31/31,PACHIRISU
 44,Derek,Main / special battle,Route 39,2,Metang,33,Eviolite,Clear Body,Adamant,"Power Up Punch, Bulldoze, Meteor Mash, Cosmic Power",,0/73/136/0/252/49,31/31/31/31/31/31,METANG
 44,Derek,Main / special battle,Route 39,3,Clefable,35,Clefablite,Magic Guard,Timid,"Cosmic Power, Moonblast, Air Slash, Hidden Power",,6/0/0/252/0/252,31/31/31/30/30/31,CLEFABLE
@@ -1123,7 +1123,7 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 264,Silver,Main / special battle,Victory Road › Victory Road 3F,4,Togekiss,59,Kings Rock,Serene Grace,Timid,"Air Slash, Moonblast, Aura Sphere, Tri Attack","Full Restore, Full Restore",6/0/0/252/0/252,31/31/31/31/31/31,TOGEKISS
 264,Silver,Main / special battle,Victory Road › Victory Road 3F,5,Wyrdeer,59,Expert Belt,Intimidate,Adamant,"Double Edge, Zen Headbutt, Earthquake, Agility","Full Restore, Full Restore",100/160/91/0/62/97,31/31/31/31/31/31,WYRDEER
 264,Silver,Main / special battle,Victory Road › Victory Road 3F,6,Meganium,60,Meganiumite,Overgrow,Timid,"Solar Beam, Dazzling Gleam, Earth Power, Synthesis","Full Restore, Full Restore",147/0/54/252/56/0,31/31/31/31/31/31,MEGANIUM
-265,Silver,Placement unverified,,1,Chikorita,7,Sitrus Berry,Overgrow,Adamant,"Vine Whip, Growl, Tackle, Fury Cutter",Potion,68/127/54/0/56/205,31/31/31/31/31/31,CHIKORITA
+265,Silver,Placement unverified,,1,Chikorita,5,Sitrus Berry,Overgrow,Adamant,"Vine Whip, Growl, Tackle, Fury Cutter",Potion,68/127/54/0/56/205,31/31/31/31/31/31,CHIKORITA
 266,Silver,Rival · Round 2,Azalea,1,Aipom,20,Wide Lens,Skill Link,Jolly,"Fury Swipes, Taunt, Aerial Ace, Brick Break","Hyper Potion, Super Potion",6/252/0/0/0/252,31/31/31/31/31/31,AIPOM
 266,Silver,Rival · Round 2,Azalea,2,Skiploom,21,Eviolite,Infiltrator,Jolly,"Trailblaze, Amnesia, Baton Pass, Cotton Guard","Hyper Potion, Super Potion",0/33/251/0/128/98,31/31/31/30/30/30,SKIPLOOM
 266,Silver,Rival · Round 2,Azalea,3,Horsea,21,Scope Lens,Sniper,Timid,"Scald, Swagger, Aurora Beam, Signal Beam","Hyper Potion, Super Potion",34/0/0/224/0/252,31/31/31/31/31/31,HORSEA
@@ -1252,12 +1252,12 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 289,Silver,Rival · Round 3,Goldenrod Tunnel B2F,4,Ursaluna,45,Flame Orb,Guts,Jolly,"Facade, Earthquake, Drain Punch, Protect","Full Restore, Max Potion",176/252/0/0/0/80,31/31/31/31/31/31,URSALUNA
 289,Silver,Rival · Round 3,Goldenrod Tunnel B2F,5,Scizor,44,Scizorite,Technician,Adamant,"Bullet Punch, Bug Bite, U Turn, Tailwind","Full Restore, Max Potion",0/252/0/0/206/52,31/31/31/31/31/31,SCIZOR
 289,Silver,Rival · Round 3,Goldenrod Tunnel B2F,6,Hisuian Typhlosion,46,Spell Tag,Blaze,Timid,"Flamethrower, Shadow Ball, Will O Wisp, Extrasensory","Full Restore, Max Potion",6/0/0/252/0/252,31/31/31/31/31/31,TYPHLOSION_HISUIAN
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,1,Alolan Vulpix,14,Icy Rock,Snow Warning,Hardy,"Frost Breath, Draining Kiss, Aurora Veil, Chilling Water","Energy Root, Energy Powder, Super Potion",0/0/192/150/0/168,31/31/31/31/31/31,VULPIX_ALOLAN
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,2,Sprigatito,14,,Protean,Modest,"Hidden Power, Swift, Disarming Voice, Magical Leaf","Energy Root, Energy Powder, Super Potion",0/0/0/252/84/174,31/31/31/30/31/31,SPRIGATITO
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,3,Tandemaus,14,,Own Tempo,Naughty,"Double Hit, Aerial Ace, Tickle, Low Sweep","Energy Root, Energy Powder, Super Potion",147/140/0/0/80/143,31/31/31/31/31/31,TANDEMAUS
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,4,Fidough,14,,Own Tempo,Jolly,"Fire Fang, Ice Fang, Thunder Fang, Lick","Energy Root, Energy Powder, Super Potion",6/252/0/0/0/252,31/31/31/31/31/31,FIDOUGH
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,5,Eevee,15,Eviolite,Adaptability,Jolly,"Trailblaze, Sizzly Slide, Double Kick, Quick Attack","Energy Root, Energy Powder, Super Potion",0/212/159/0/7/132,31/31/31/31/31/31,EEVEE
-290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,6,Bellsprout,15,Eviolite,Chlorophyll,Modest,"Magical Leaf, Weather Ball, Sunny Day, Strength Sap","Energy Root, Energy Powder, Super Potion",0/0/104/172/144/90,31/31/31/31/31/31,BELLSPROUT
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,1,Alolan Vulpix,14,Light Clay,Snow Warning,Hardy,"Icy Wind, Disarming Voice, Aurora Veil, Swift","Energy Root, Energy Powder, Super Potion",8/0/100/150/0/252,31/31/31/31/31/31,VULPIX_ALOLAN
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,2,Sprigatito,14,Leftovers,Protean,Modest,"Mud Slap, Swift, Disarming Voice, Magical Leaf","Energy Root, Energy Powder, Super Potion",0/0/0/252/84/174,31/31/31/31/31/31,SPRIGATITO
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,3,Tandemaus,14,Silk Scarf,Own Tempo,Modest,"Mud Shot, Swift, Tickle, Water Pulse","Energy Root, Energy Powder, Super Potion",147/0/0/140/80/143,31/31/31/31/31/31,TANDEMAUS
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,4,Fidough,14,Eviolite,Own Tempo,Modest,"Helping Hand, Growl, Dazzling Gleam, Snarl","Energy Root, Energy Powder, Super Potion",0/0/32/198/152/128,31/31/31/31/31/31,FIDOUGH
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,5,Eevee,15,Eviolite,Adaptability,Modest,"Hidden Power, Buzzy Buzz, Disarming Voice, Hyper Voice","Energy Root, Energy Powder, Super Potion",0/0/144/185/24/157,31/31/31/30/30/30,EEVEE
+290,Li,Main / special battle,Sprout Tower › Sprout Tower 3F,6,Bellsprout,15,Eviolite,Chlorophyll,Modest,"Acid, Hidden Power, Reflect, Strength Sap","Energy Root, Energy Powder, Super Potion",0/0/104/172/144/90,31/31/30/31/30/30,BELLSPROUT
 291,Debbie,Main / special battle,Route 19,1,Pelipper,87,Damp Rock,Drizzle,Mild,"Scald, Hurricane, U Turn, Tailwind","Full Restore, Max Potion",128/0/48/232/0/100,31/31/31/31/31/31,PELIPPER
 291,Debbie,Main / special battle,Route 19,2,Huntail,87,Leftovers,Swift Swim,Brave,"Waterfall, Whirlpool, Coil, Crunch","Full Restore, Max Potion",128/232/48/0/0/100,31/31/31/31/31/31,HUNTAIL
 291,Debbie,Main / special battle,Route 19,3,Baraskewda,85,Choice Band,Swift Swim,Adamant,"Liquidation, Drill Run, Psychic Fangs, Poison Jab","Full Restore, Max Potion",4/252/0/0/0/252,31/31/31/31/31/31,BARRASKEWDA
@@ -2229,9 +2229,9 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 494,Georgina,Main / special battle,Ecruteak City › Ecruteak Gym,2,Dreepy,29,Eviolite,Cursed Body,Adamant,"Astonish, Sucker Punch, Thunder Wave, Dragon Tail",Hyper Potion,4/191/103/0/120/92,31/31/31/31/31/31,DREEPY
 494,Georgina,Main / special battle,Ecruteak City › Ecruteak Gym,3,Litwick,30,Eviolite,Flame Body,Timid,"Burning Jealousy, Shock Wave, Calm Mind, Hex",Hyper Potion,0/0/69/152/37/252,31/31/31/31/31/31,LITWICK
 494,Georgina,Main / special battle,Ecruteak City › Ecruteak Gym,4,Gimmighoul,30,Eviolite,Rattled,Timid,"Hex, Hidden Power, Confuse Ray, Power Gem",Hyper Potion,0/0/199/113/198/0,31/31/30/30/30/30,GIMMIGHOUL
-495,Boy,Rival · Round 1,Cherrygrove,1,Chikorita,7,Sitrus Berry,Overgrow,Adamant,"Vine Whip, Growl, Tackle, Fury Cutter",Potion,68/127/54/0/56/205,31/31/31/31/31/31,CHIKORITA
-496,Boy,Rival · Round 1,Cherrygrove,1,Cyndaquil,7,Sitrus Berry,Blaze,Hardy,"Ember, Defense Curl, Mud Slap, Quick Attack",Potion,6/115/0/137/0/252,31/31/31/31/31/31,CYNDAQUIL
-497,Boy,Rival · Round 1,Cherrygrove,1,Totodile,7,Sitrus Berry,Sheer Force,Adamant,"Scratch, Leer, Aqua Jet, Metal Claw",Potion,107/111/48/0/144/100,31/31/31/31/31/31,TOTODILE
+495,Boy,Rival · Round 1,Cherrygrove,1,Chikorita,5,Sitrus Berry,Overgrow,Adamant,"Vine Whip, Growl, Tackle, Fury Cutter",Potion,68/127/54/0/56/205,31/31/31/31/31/31,CHIKORITA
+496,Boy,Rival · Round 1,Cherrygrove,1,Cyndaquil,5,Sitrus Berry,Blaze,Hardy,"Ember, Defense Curl, Mud Slap, Quick Attack",Potion,6/115/0/137/0/252,31/31/31/31/31/31,CYNDAQUIL
+497,Boy,Rival · Round 1,Cherrygrove,1,Totodile,5,Sitrus Berry,Sheer Force,Adamant,"Scratch, Leer, Aqua Jet, Metal Claw",Potion,107/111/48/0/144/100,31/31/31/31/31/31,TOTODILE
 498,Eusine,Main / special battle,Cianwood City,1,Haunter,33,Eviolite,Levitate,Modest,"Shadow Ball, Nasty Plot, Dazzling Gleam, Sludge Wave","Max Potion, Hyper Potion",0/0/88/162/8/252,31/31/31/31/31/31,HAUNTER
 498,Eusine,Main / special battle,Cianwood City,2,Excadrill,33,Leftovers,Mold Breaker,Jolly,"Earthquake, Rock Slide, Hone Claws, Iron Head","Max Potion, Hyper Potion",114/144/0/0/0/252,31/31/31/31/31/30,EXCADRILL
 498,Eusine,Main / special battle,Cianwood City,3,Carbink,33,Leftovers,Clear Body,Quiet,"Dazzling Gleam, Trick Room, Rock Slide, Stealth Rock","Max Potion, Hyper Potion",0/138/120/132/120/0,31/31/31/31/31/0,CARBINK
@@ -3714,9 +3714,9 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 779,Lyra,Rival · Round 5,Vermilion Gym,4,Togekiss,67,Leftovers,Serene Grace,Timid,"Dazzling Gleam, Air Slash, Thunder Wave, Aura Sphere","Full Restore, Full Restore, Full Restore",6/0/0/252/0/252,31/31/31/31/31/31,TOGEKISS
 779,Lyra,Rival · Round 5,Vermilion Gym,5,Wyrdeer,66,Life Orb,Intimidate,Adamant,"Double Edge, Zen Headbutt, Earthquake, Agility","Full Restore, Full Restore, Full Restore",152/252/0/0/0/104,31/31/31/31/31/31,WYRDEER
 779,Lyra,Rival · Round 5,Vermilion Gym,6,Meganium,68,Meganiumite,Overgrow,Timid,"Solar Beam, Dazzling Gleam, Earth Power, Synthesis","Full Restore, Full Restore, Full Restore",164/0/0/252/0/92,31/31/31/31/31/31,MEGANIUM
-780,Ethan,Rival · Round 1,Route 31 Violet gate,1,Hoppip,6,Coba Berry,Infiltrator,Jolly,"Bullet Seed, Acrobatics, Cotton Guard, Tackle",Potion,85/197/0/0/0/228,31/31/31/31/31/31,HOPPIP
+780,Ethan,Rival · Round 1,Route 31 Violet gate,1,Hoppip,7,Coba Berry,Infiltrator,Jolly,"Bullet Seed, Acrobatics, Cotton Guard, Tackle",Potion,85/197/0/0/0/228,31/31/31/31/31/31,HOPPIP
 780,Ethan,Rival · Round 1,Route 31 Violet gate,2,Horsea,7,Leftovers,Swift Swim,Modest,"Twister, Rain Dance, Clear Smog, Whirlpool",Potion,0/0/61/252/197/0,31/31/31/31/31/31,HORSEA
-780,Ethan,Rival · Round 1,Route 31 Violet gate,3,Teddiursa,6,Toxic Orb,Quick Feet,Jolly,"Fury Swipes, Baby Doll Eyes, Rollout, Fury Cutter",Potion,90/162/0/0/6/252,31/31/31/31/31/31,TEDDIURSA
+780,Ethan,Rival · Round 1,Route 31 Violet gate,3,Teddiursa,7,Toxic Orb,Quick Feet,Jolly,"Fury Swipes, Baby Doll Eyes, Rollout, Fury Cutter",Potion,90/162/0/0/6/252,31/31/31/31/31/31,TEDDIURSA
 780,Ethan,Rival · Round 1,Route 31 Violet gate,4,Cyndaquil,8,Charcoal,Blaze,Timid,"Ember, Will O Wisp, Swift, Fire Spin",Potion,6/0/0/252/0/252,31/31/31/31/31/31,CYNDAQUIL
 781,Ethan,Rival · Round 2,Route 34,1,Aipom,21,Silk Scarf,Run Away,Jolly,"Body Slam, Taunt, Aerial Ace, Brick Break","Hyper Potion, Super Potion",6/252/0/0/0/252,31/31/31/31/31/31,AIPOM
 781,Ethan,Rival · Round 2,Route 34,2,Skiploom,22,Heat Rock,Chlorophyll,Jolly,"Giga Drain, Aerial Ace, Sunny Day, U Turn","Hyper Potion, Super Potion",252/0/229/0/29/0,31/31/31/31/31/31,SKIPLOOM
@@ -3847,8 +3847,8 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 803,Lucas,Rival · Round 5,Route 8,4,Drapion,74,Scope Lens,Sniper,Jolly,"Cross Poison, Night Slash, Earthquake, Swords Dance","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,DRAPION
 803,Lucas,Rival · Round 5,Route 8,5,Staraptor,73,Staraptite,Intimidate,Jolly,"Brave Bird, Close Combat, U Turn, Quick Attack","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,STARAPTOR
 803,Lucas,Rival · Round 5,Route 8,6,Infernape,75,Life Orb,Iron Fist,Jolly,"Fire Punch, Mach Punch, Thunder Punch, Close Combat","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,INFERNAPE
-804,Barry,Rival · Round 1,Route 31,1,Shinx,5,Sitrus Berry,Intimidate,Modest,"Thunder Shock, Snarl, Mud Slap, Fake Tears",Potion,51/0/0/198/89/172,31/31/31/31/31/31,SHINX
-804,Barry,Rival · Round 1,Route 31,2,Buizel,5,Focus Sash,Swift Swim,Jolly,"Aqua Jet, Fury Cutter, Rain Dance, Rock Smash",Potion,99/252/0/0/0/159,31/31/31/31/31/31,BUIZEL
+804,Barry,Rival · Round 1,Route 31,1,Shinx,6,Sitrus Berry,Intimidate,Modest,"Thunder Shock, Snarl, Mud Slap, Fake Tears",Potion,51/0/0/198/89/172,31/31/31/31/31/31,SHINX
+804,Barry,Rival · Round 1,Route 31,2,Buizel,6,Focus Sash,Swift Swim,Jolly,"Aqua Jet, Fury Cutter, Rain Dance, Rock Smash",Potion,99/252/0/0/0/159,31/31/31/31/31/31,BUIZEL
 804,Barry,Rival · Round 1,Route 31,3,Duskull,6,Sitrus Berry,Frisk,Adamant,"Pursuit, Shadow Sneak, Revenge, Will O Wisp",Potion,252/252/6/0/0/0,31/31/31/31/31/31,DUSKULL
 804,Barry,Rival · Round 1,Route 31,4,Turtwig,7,Sitrus Berry,Overgrow,Adamant,"Rock Smash, Withdraw, Grassy Glide, Sand Tomb",Potion,80/196/105/0/129/0,31/31/31/31/31/31,TURTWIG
 805,Barry,Rival · Round 2,Azalea Ilex Forest gate,1,Luxio,20,Flame Orb,Guts,Adamant,"Spark, Trailblaze, Ice Fang, Thunder Wave","Hyper Potion, Super Potion",0/252/18/0/16/224,31/31/31/31/31/31,LUXIO
@@ -4107,7 +4107,7 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 851,Victor,Rival · Round 5,Route 18,5,Falinks,79,Falinksite,Defiant,Careful,"Close Combat, Rock Slide, Zen Headbutt, Swords Dance","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,FALINKS
 851,Victor,Rival · Round 5,Route 18,6,Cinderace,81,Life Orb,Libero,Jolly,"Pyro Ball, High Jump Kick, Sucker Punch, U Turn","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,CINDERACE
 852,Hop,Rival · Round 1,Route 29 Route 46 gate,1,Rookidee,4,Sharp Beak,Big Pecks,Jolly,"Peck, Leer, Power Trip, Fury Attack",Potion,0/124/104/0/102/180,31/31/31/31/31/31,ROOKIDEE
-852,Hop,Rival · Round 1,Route 29 Route 46 gate,2,Sobble,6,Scope Lens,Sniper,Adamant,"Aqua Jet, Pound, Aqua Ring, Ice Shard",Potion,46/141/156/0/167/0,31/31/31/31/31/31,SOBBLE
+852,Hop,Rival · Round 1,Route 29 Route 46 gate,2,Sobble,5,Scope Lens,Sniper,Adamant,"Aqua Jet, Pound, Aqua Ring, Ice Shard",Potion,46/141/156/0/167/0,31/31/31/31/31/31,SOBBLE
 853,Hop,Rival · Round 2,Ilex Forest,1,Corvsquire,20,Sitrus Berry,Keen Eye,Impish,"Slash, Rock Smash, Pluck, Tailwind","Hyper Potion, Super Potion",172/242/0/0/56/40,31/31/31/31/31/31,CORVISQUIRE
 853,Hop,Rival · Round 2,Ilex Forest,2,Applin,19,Eviolite,Bulletproof,Careful,"Grassy Glide, Rollout, Pounce, Sucker Punch","Hyper Potion, Super Potion",0/189/0/0/252/69,31/31/31/31/31/31,APPLIN
 853,Hop,Rival · Round 2,Ilex Forest,3,Yamper,20,Eviolite,Rattled,Jolly,"Thunder Fang, Crunch, Fire Fang, Play Rough","Hyper Potion, Super Potion",24/216/18/0/16/236,31/31/31/31/31/31,YAMPER
@@ -4126,9 +4126,9 @@ ID,Trainer,Battle,Location,Slot,Pokémon,Level,Held item,Ability,Nature,Moves,Tr
 855,Hop,Rival · Round 5,Fuchsia Gym,4,Centskorch,81,Heavy Duty Boots,Flash Fire,Adamant,"Flare Blitz, Leech Life, Power Whip, Coil","Full Restore, Full Restore, Full Restore",112/252/0/0/0/144,31/31/31/31/31/31,CENTISKORCH
 855,Hop,Rival · Round 5,Fuchsia Gym,5,Kleavor,80,Focus Sash,Sharpness,Jolly,"Stone Axe, X Scissor, Close Combat, Swords Dance","Full Restore, Full Restore, Full Restore",6/252/0/0/0/252,31/31/31/31/31/31,KLEAVOR
 855,Hop,Rival · Round 5,Fuchsia Gym,6,Inteleon,82,Scope Lens,Sniper,Timid,"Snipe Shot, Ice Beam, Dark Pulse, Focus Energy","Full Restore, Full Restore, Full Restore",6/0/0/252/0/252,31/31/31/31/31/31,INTELEON
-856,Lyra,Rival · Round 1,Route 31 Violet gate,1,Hoppip,6,Coba Berry,Infiltrator,Jolly,"Bullet Seed, Acrobatics, Cotton Guard, Tackle",Potion,85/197/0/0/0/228,31/31/31/31/31/31,HOPPIP
+856,Lyra,Rival · Round 1,Route 31 Violet gate,1,Hoppip,7,Coba Berry,Infiltrator,Jolly,"Bullet Seed, Acrobatics, Cotton Guard, Tackle",Potion,85/197/0/0/0/228,31/31/31/31/31/31,HOPPIP
 856,Lyra,Rival · Round 1,Route 31 Violet gate,2,Horsea,7,Leftovers,Swift Swim,Modest,"Twister, Rain Dance, Clear Smog, Whirlpool",Potion,0/0/61/252/197/0,31/31/31/31/31/31,HORSEA
-856,Lyra,Rival · Round 1,Route 31 Violet gate,3,Teddiursa,6,Toxic Orb,Quick Feet,Jolly,"Fury Swipes, Baby Doll Eyes, Rollout, Fury Cutter",Potion,90/162/0/0/6/252,31/31/31/31/31/31,TEDDIURSA
+856,Lyra,Rival · Round 1,Route 31 Violet gate,3,Teddiursa,7,Toxic Orb,Quick Feet,Jolly,"Fury Swipes, Baby Doll Eyes, Rollout, Fury Cutter",Potion,90/162/0/0/6/252,31/31/31/31/31/31,TEDDIURSA
 856,Lyra,Rival · Round 1,Route 31 Violet gate,4,Cyndaquil,8,Charcoal,Blaze,Timid,"Ember, Will O Wisp, Swift, Fire Spin",Potion,6/0/0/252/0/252,31/31/31/31/31/31,CYNDAQUIL
 857,Lyra,Rival · Round 1,Route 31 Violet gate,1,Elekid,6,Magnet,Static,Jolly,"Shock Wave, Leer, Low Kick, Quick Attack",Potion,29/131/0/0/98/252,31/31/31/31/31/31,ELEKID
 857,Lyra,Rival · Round 1,Route 31 Violet gate,2,Zubat,7,Black Sludge,Inner Focus,Adamant,"Aerial Ace, Absorb, Astonish",Potion,86/106/124/0/124/70,31/31/31/31/31/31,ZUBAT

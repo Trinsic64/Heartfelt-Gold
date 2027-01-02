@@ -6,8 +6,10 @@
 
 - The pre-release world matched 1,158 script banks, 951 text banks, 586 events, 1,003 cached maps and 133 texture packs before removing test access. The build includes the updated bonus menus and compacted Seafoam model. It excludes the recording build.
 - The outdoor tester was already absent. Removing only the lab tester still let a copied in-room save call the playtest menu. The second build also ends both tester entry points immediately. Both decoded camera variants loaded the copied save in DeSmuME and stayed in the field after interacting at the old lab position. Old in-room saves can retain a visible actor.
+- In a DeSmuME test copy with a controlled save, the Cherrygrove helper refilled 37 Rare Candies to 999 and recognized the full stack on the next visit. All 25 menus compiled in DSPRE and passed 550 simulated cases. With the rival conditions set, Steven’s mural scene played through the Hoenn starter prompt. These checks preceded the final rebuild, which changed only the habitat archive among the ROM files.
+- Checked all 60 active Headbutt maps against the world headers. Corrected 12 special markers between Route 16 headers 24 and 422 and verified all 8,608 habitat lookups. Both decoded versions match the compiled Pokédex, regular encounter, Headbutt, Safari and trainer archives. All 4,470 party species and levels match the guide.
 - The paired build passed the engine audit and camera comparison. Only the 36-byte Camera 0 region in ARM9 overlay 1 may differ. Both private xDelta patches decoded against the same clean US base and matched their respective builds byte for byte.
-- The guide checks link the 100 rival encounters and 26 bonus battles to the listed teams. The mobile and desktop browser checks exercised navigation, round filtering, team links, search, pagination and Pokédex details offline.
+- The guide checks link the 100 rival encounters and 26 bonus battles to the listed teams. The mobile and desktop browser checks exercised navigation, round filtering, habitat links, team links, search, pagination and Pokédex details offline.
 
 ### Before publishing
 

@@ -1,7 +1,7 @@
 Round,Location,Opponents,Ally,Min,Max,Base prize,Team IDs,Ally ID,Header,Bank,Entry
-1,Route 29 Route 46 gate,Hop,,4,6,384,852,,134,226,4
-1,Cherrygrove,Silver,,7,7,700,495 / 496 / 497,,67,850,4
-1,Route 31,Barry,,5,7,448,804,,35,230,9
+1,Route 29 Route 46 gate,Hop,,4,5,320,852,,134,226,4
+1,Cherrygrove,Silver,,5,5,500,495 / 496 / 497,,67,850,4
+1,Route 31,Barry,,6,7,448,804,,35,230,9
 1,Route 31 Violet gate,Lyra or Ethan,,6,8,512,776 / 856 / 857 or 780 / 864 / 865,,97,231,1
 1,Violet,Serena,,8,10,640,820,,73,857,16
 1,Sprout Tower 1F,Blue,,7,9,576,772,,110,16,6
