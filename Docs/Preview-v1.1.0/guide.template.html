@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heartfelt Gold · v1.1.0 field guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8f0;color:#193935;font:16px/1.5 system-ui,sans-serif}
+header{background:#103f3d;color:#fff9e3;border-bottom:5px solid #ebb843}
+.wrap{max-width:1190px;margin:auto;padding:24px 4%}header .wrap,.bar,.title{display:flex;gap:16px;align-items:center;justify-content:space-between}
+h1,h2,h3,p{margin:0}h1,h2{font:700 clamp(26px,4vw,40px)/1.2 Georgia,serif}h2{font-size:29px}
+.kicker,dt{font-size:12px;letter-spacing:.08em;font-weight:750;text-transform:uppercase}.kicker{color:#ffce64;margin-bottom:5px}
+.hero img{width:70px;image-rendering:pixelated}.hero{white-space:nowrap}
+main{display:grid;grid-template-columns:190px minmax(0,1fr);gap:32px}
+nav{display:flex;flex-direction:column;align-self:start;gap:3px;position:sticky;top:12px}
+button,select,input{font:inherit;color:inherit;border:1px solid #b8c9bf;background:white;border-radius:7px;padding:9px 12px}
+button,select{cursor:pointer}button:hover{background:#e6eee6}button:disabled{opacity:.4;cursor:default}
+nav button{text-align:left;background:transparent;border:none;font-weight:600;font-size:15px}
+nav button[aria-pressed=true]{background:#16554e;color:white}
+#hint{margin:9px 0 18px;color:#4a645e;max-width:73ch}.bar{flex-wrap:wrap;gap:8px}
+input{min-width:120px;flex:1}select{max-width:100%}.status{font-size:14px;margin:14px 0;color:#48635c}
+article{background:white;border:1px solid #e1dfd4;border-radius:10px;padding:16px 18px;margin:0 0 10px}
+article h3{font-size:18px;line-height:1.35}.title{justify-content:flex-start;gap:10px}.title img{width:42px;image-rendering:pixelated}
+.tag{font-size:13px;color:#875611;font-weight:700;margin:0 0 4px}article p{margin-top:6px;max-width:76ch}
+dl{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 23px}dt{color:#527069;font-size:11px}dd{margin:0;max-width:72ch;overflow-wrap:anywhere}
+.jump{font-size:14px;background:#fff5d8;border-color:#dfc586;margin:10px 5px 0 0;padding:5px 11px}
+details{margin-top:10px}summary{cursor:pointer;font-weight:650;color:#14645b}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:16px}nav{position:static;flex-direction:row;overflow:auto;white-space:nowrap;padding-bottom:6px}.hero img{width:35px}header .wrap{gap:4px}.wrap{padding:17px 4%}nav button{padding:8px}.bar select{max-width:45%}}
+</style></head>
+<body><header><div class="wrap"><div><div class="kicker">v1.1.0 · Unreleased preview</div><h1>Heartfelt Gold</h1><p>Field guide · Contains story spoilers</p></div><div class="hero" aria-hidden="true"></div></div></header>
+<main class="wrap"><nav aria-label="Guide sections"></nav><section>
+<h2 id="heading"></h2><p id="hint"></p>
+<div class="bar"><input id="query" type="search" placeholder="Search this section" aria-label="Search this section"><select id="filter" aria-label="Filter results"></select><button id="reset">Clear</button></div>
+<p class="status" role="status"></p><div id="results"></div><button id="more">Show more</button>
+</section></main>
+<script id="guide" type="application/json">__PAYLOAD__</script>
+<script>
+const {tables,icons}=JSON.parse(document.querySelector('#guide').textContent);
+const sections={
+ Story:['Story route','Follow the main changes from New Bark Town to Mt. Silver. Check Rivals for individual battles. Some scenes require earlier wins or story progress.',-1,1,0],
+ Rivals:['Rivals','One row per encounter. A plus sign joins opponents. Slashes separate alternate teams. Open a team to inspect its Pokémon. Prize estimates exclude multipliers and wallet limits.',0,2,1],
+ 'Bonus-battles':['Bonus battles','Battle Now keeps the Master Ball prize on a win if you have room. Heal Team and Open PC start the fight after the service and forfeit the ball. Pass asks for confirmation. League stones depend on prior claims and inventory.',0,1,0],
+ Trainers:['Trainers','Search by name, exact team ID, species, move or item. Each result shows one party member. EVs and IVs follow HP, Attack, Defense, Special Attack, Special Defense and Speed. Unverified teams may be unused.',2,1,3],
+ Wild:['Wild encounters','Each row is a slot. Add shares for matching slots in the same table, method and time. Conditional entries replace regular slots. Headbutt groups and Safari bonuses depend on the tree or setup. Held slots are possible items.',2,9,1],
+ 'Static-encounters':['Static encounters','Levels from the 91 scripted encounters covered by the previous guide. Story flags and access conditions can differ between visits.',2,0,2],
+ Pokedex:['Pokédex','Search by species, type, ability or move. Expand a result to check its level, machine, egg and tutor moves. Form entries share a National number when available.',-1,1,0],
+ Evolutions:['Evolutions','Search either side of the evolution. Some species have several routes. Special methods may also need a battle condition or a particular form.',-1,0,1],
+ Marts:['Marts','Prices use the candidate item table. A blank badge requirement can mean that a counter or special condition controls availability.',0,2,0],
+ Pickups:['Pickups','Ground and hidden item coordinates from 427 checked locations. A location can require field moves or story progress.',1,2,0],
+ 'Encounter-changes':['Wild changes','Compare individual slots with v1.0.15. The same Pokémon can occupy several slots.',2,1,2],
+ 'Trainer-changes':['Team changes','Changes in species, level, item or moves. An empty record means the old party has no members in the candidate. Alternate teams can share an encounter.',-1,1,2],
+ 'Area-index':['Area index','Map headers for each encounter table. A header assignment alone does not guarantee an accessible encounter tile.',-1,1,0]
+};
+const $=s=>document.querySelector(s), q=$('#query'), f=$('#filter'), list=$('#results');
+const add=(to,type,value,cls='')=>{let el=document.createElement(type);el.className=cls;el.textContent=value;to.append(el);return el};
+function icon(to,key){if(icons[key]){let img=add(to,'img','');img.alt='';img.src='data:image/png;base64,'+icons[key]}}
+for(let key of ['CHIKORITA','CYNDAQUIL','TOTODILE'])icon($('.hero'),key);
+let active,fields,rows,found,offset;
+for(let [key,[label]] of Object.entries(sections)){
+ const b=add($('nav'),'button',label);b.dataset.key=key;b.onclick=()=>select(key)
+}
+function select(key,term=''){
+ active=key;const [label,hint,idx]=sections[key];[fields,...rows]=tables[key];
+ for(let b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.key===key);
+ $('#heading').textContent=label;$('#hint').textContent=hint;q.value=term;f.replaceChildren();f.hidden=idx<0;
+ if(idx>=0){
+  f.add(new Option('All · '+fields[idx],''));
+  for(let v of new Set(rows.map(r=>r[idx]).filter(Boolean)))f.add(new Option(key==='Rivals'?'Round '+v:v,v))
+ }
+ search();window.scrollTo(0,0)
+}
+function search(){
+ let term=q.value.trim().toLowerCase(),idx=sections[active][2];
+ found=rows.filter(r=>(!f.value||r[idx]===f.value)&&(active==='Trainers'&&/^\d+$/.test(term)?r[0]===term:term.split(/\s+/).every(t=>r.join(' ').toLowerCase().includes(t))));
+ list.replaceChildren();offset=0;more()
+}
+function more(){
+ for(let r of found.slice(offset,offset+24)){
+  let a=add(list,'article',''),[,,,title,tag]=sections[active],who=active==='Trainers'?r[1]+' · #'+r[0]+' / '+r[5]+' Lv. '+r[6]:r[title];
+  add(a,'div',(active==='Rivals'?'Round '+r[0]+' · ':'')+(active==='Evolutions'?'Evolves into ':'')+r[tag],'tag');
+  let top=add(a,'div','','title');if(fields.at(-1)==='Species')icon(top,r.at(-1));add(top,'h3',who);
+  if(active==='Story'){add(a,'p',r[2]);continue}
+  let dl=add(a,'dl','');
+  fields.forEach((key,i)=>{
+   if(!r[i]||i===title||i===tag||key==='Species'||active==='Trainers'&&[0,5,6].includes(i)||active==='Rivals'&&i===0)return;
+   if(active==='Pokedex'&&i===11){let det=add(a,'details','');add(det,'summary','Moves');dl=add(det,'dl','')}
+   const pair=add(dl,'div','');add(pair,'dt',key);add(pair,'dd',r[i])
+  });
+  const ids=active==='Rivals'?[r[7],r[8]]:active==='Bonus-battles'?[r[6],r[7]]:active==='Trainer-changes'&&r[4]?[r[0]]:[];
+  for(let id of new Set(ids.join(' ').match(/\d+/g)||[])){
+   let b=add(a,'button','Team '+id,'jump');b.onclick=()=>select('Trainers',id)
+  }
+ }
+ offset=list.children.length;$('.status').textContent=offset+' shown · '+found.length.toLocaleString()+' results';$('#more').hidden=offset>=found.length
+}
+q.oninput=search;f.onchange=search;$('#more').onclick=more;$('#reset').onclick=()=>select(active);select('Story')
+</script></body></html>

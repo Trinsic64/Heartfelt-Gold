@@ -1,0 +1,101 @@
+Round,Location,Opponents,Ally,Min,Max,Base prize,Team IDs,Ally ID,Header,Bank,Entry
+1,Route 29 Route 46 gate,Hop,,4,6,384,852,,134,226,4
+1,Cherrygrove,Silver,,7,7,700,495 / 496 / 497,,67,850,4
+1,Route 31,Barry,,5,7,448,804,,35,230,9
+1,Route 31 Violet gate,Lyra or Ethan,,6,8,512,776 / 856 / 857 or 780 / 864 / 865,,97,231,1
+1,Violet,Serena,,8,10,640,820,,73,857,16
+1,Sprout Tower 1F,Blue,,7,9,576,772,,110,16,6
+1,Sprout Tower 2F,Leaf,,8,10,640,764,,155,17,4
+1,Sprout Tower 3F,Red,,10,12,768,768,,156,18,5
+1,Violet Pokémon School,Calem + Victor,Gloria,10,12,1536,824 + 848,844,159,862,9
+1,Violet Gym,Elio + Selene,Hau,12,14,1792,836 + 832,840,135,859,7
+1,Violet Route 36 gate,Dawn,,11,13,832,796,,149,865,3
+1,Route 32 Ruins Of Alph gate,Lucas,,11,13,832,800,,98,235,5
+1,Route 36 Ruins Of Alph gate,Shauna,,14,15,960,828,,103,244,4
+1,Ruins of Alph chamber,Brandon,,12,14,896,788,,540,965,3
+1,Ruins of Alph chamber,May,,12,14,896,784,,541,967,3
+1,Ruins of Alph chamber,Wally,,12,14,896,792,,542,969,3
+1,Cave off Route 36,Hilbert,,12,14,896,812,,543,971,7
+1,Cave off Route 36,Hilda,,12,14,896,808,,543,971,8
+1,Cave off Route 36,Hugh,,12,14,896,816,,543,971,9
+2,Azalea Ilex Forest gate,Barry,,19,22,1408,805,,100,872,4
+2,Azalea,Silver,,20,22,1408,1 / 266 / 269,,74,866,3
+2,Ilex Forest,Hop,,19,22,1408,853,,117,92,27
+2,Route 34 Ilex Forest gate,Serena,,20,22,1408,821,,171,239,4
+2,Route 34,Lyra or Ethan,,21,23,1472,777 / 858 / 859 or 781 / 866 / 867,,38,237,4
+2,Route 34 / Goldenrod gate,Elio,,22,24,1536,837,,626,1137,2
+2,Goldenrod Department Store 6F,Shauna,,23,25,1600,829,,196,904,10
+2,Goldenrod Bike Shop,Dawn,,24,25,1600,797,,182,890,3
+2,Route 35 Goldenrod gate,Hau,,24,26,1664,841,,101,241,3
+2,Route 35 National Park Pokéathlon gate,Selene,,24,26,1664,833,,102,242,14
+2,Route 36 National Park gate,Victor,,25,27,1728,849,,104,245,4
+2,Route 36,Calem,,25,27,1728,825,,40,243,13
+2,Route 37,Gloria,,26,28,1792,845,,41,246,5
+2,Ecruteak Bell Tower Barrier Station,Red,,27,29,1856,769,,83,926,5
+2,Burned Tower 1F,Silver,,25,29,1856,263 / 267 / 270,,7,23,4
+2,Route 38,Hugh,,29,31,1984,817,,42,247,5
+2,Route 39 Moomoo Farm Stable,May,,29,31,1984,785,,215,251,7
+2,Route 39,Leaf,,29,31,1984,765,,43,249,9
+2,Olivine,Brandon,,30,33,2112,789,,77,911,14
+2,Olivine Lighthouse 1F,Blue,,31,33,2112,773,,115,62,4
+2,Olivine Lighthouse 3F,Lucas,,32,34,2176,801,,222,1139,1
+2,Olivine Lighthouse Exterior,Hilbert,,32,34,2176,813,,221,63,4
+2,Olivine Lighthouse 5F,Hilda,,32,34,2176,809,,224,65,3
+2,Olivine Pokemart,Wally,,32,34,2176,793,,227,912,5
+3,Cianwood,Hop,,33,35,2240,854,,75,875,17
+3,Cliff Edge Gate,Barry,,36,37,2368,806,,279,121,8
+3,Route 47,Leaf,,37,38,2432,766,,151,260,14
+3,Route 48,Dawn,,37,39,2496,798,,152,261,4
+3,Mount Mortar 1F Entrance,Red,,38,40,2560,770,,119,1145,2
+3,Route 42,Blue,,38,40,2560,774,,44,252,10
+3,Route 43 Mahogany gate,Lucas,,39,41,2624,802,,142,255,2
+3,Route 43,Serena,,39,40,2560,822,,45,254,5
+3,Mahogany Gym Room 1,Shauna,,40,42,2688,830,,397,934,3
+3,Goldenrod Tunnel B2F,Silver,,44,46,2944,271 / 288 / 289,,201,96,5
+3,Interior off Route 44,Gloria,,44,46,2944,846,,560,1005,1
+3,Goldenrod Tunnel,Lyra or Ethan,,44,46,2944,778 / 860 / 861 or 782 / 868 / 869,,118,93,3
+3,Route 44,Calem,,45,46,2944,826,,46,257,7
+3,Route 44,Elio,,46,47,3008,838,,46,257,8
+3,Ice Path 1F,Victor,,45,47,3008,850,,120,99,6
+3,Ice Path 1F,Hau,,45,47,3008,842,,120,99,7
+3,Ice Path B1F,Selene,,45,47,3008,834,,237,100,5
+3,Ice Path B2F,Brandon,,45,47,3008,790,,238,101,6
+3,Ice Path B1F,Hilbert,,45,47,3008,814,,237,100,8
+3,Ice Path 1F,Hilda,,46,47,3008,810,,120,99,8
+3,Ice Path 1F,Hugh,,46,48,3072,818,,120,99,9
+3,Blackthorn Gym,May,,46,48,3072,786,,141,943,7
+3,Blackthorn,Wally,,47,48,3072,794,,89,941,18
+4,Route 27,Calem + Victor,,57,58,7424,905 + 906,,31,221,6
+4,Route 26 Rest House,Barry + Elio,,57,58,7424,907 + 908,,297,220,8 / 9
+4,Route 26 Rest House,Dawn + Serena,,57,58,7424,909 + 910,,297,220,8 / 9
+4,Route 26 Rest House,Shauna + Hau,,57,58,7424,911 + 912,,297,220,8 / 9
+4,Route 26,Leaf + May,,57,58,7424,913 + 914,,30,218,7
+4,Route 26,Lucas + Blue,,57,58,7424,915 + 916,,30,218,8
+4,Route 22 Pokémon League Reception Gate,Red + Hilda,,57,58,7424,917 + 918,,299,213,10
+4,Victory Road 1F,Hilbert + Gloria,,57,58,7424,919 + 920,,124,1155,18
+4,Victory Road 1F,Ethan + Brandon or Lyra + Brandon,,57,58,7424,921 / 922 / 923 + 927 or 924 / 925 / 926 + 927,,124,1155,19
+4,Victory Road 2F,Hugh + Selene,,57,58,7424,928 + 929,,178,109,3
+4,Victory Road 2F,Wally + Hop,,57,59,7488,930 + 931,,178,109,4
+5,Vermilion Gym,Lyra or Ethan,,66,68,4352,779 / 862 / 863 or 783 / 870 / 871,,365,778,27
+5,Route 6 Saffron gate,Serena,,70,72,4608,823,,389,185,2
+5,Route 8 Saffron gate,Calem,,70,72,4608,827,,390,189,2
+5,Route 7 Saffron gate,Shauna,,70,72,4608,831,,493,187,2
+5,Saffron Gym,Dawn,,73,75,4800,799,,410,829,6
+5,Route 8,Lucas,,73,75,4800,803,,16,188,3
+5,Lavender Radio Station,Barry,,73,75,4800,807,,439,775,8
+5,Route 10 South,Hilda,,74,76,4864,811,,388,194,2
+5,Rock Tunnel 1F,Hilbert,,74,76,4864,815,,108,194,4
+5,Route 10,Hugh,,74,76,4864,819,,18,191,8
+5,Route 9,May,,76,78,4992,787,,17,190,3
+5,Cerulean,Brandon,,76,78,4992,791,,52,758,19
+5,Route 24,Wally,,76,78,4992,795,,28,215,6
+5,Route 5 Saffron gate,Gloria,,80,82,5248,847,,391,182,2
+5,Route 18,Victor,,79,81,5184,851,,26,210,3
+5,Fuchsia Gym,Hop,,80,82,5248,855,,480,809,10
+5,Route 19 Fuchsia gate,Selene,,82,84,5376,835,,424,959,2
+5,Route 19 Route 12 gate,Elio,,82,84,5376,839,,425,198,3
+5,Pewter,Hau,,82,84,5376,843,,51,750,19
+5,"Blue’s house, Pallet Town",Leaf,,84,86,5504,767,,507,739,3
+5,"Red’s house, Pallet Town",Red,,84,86,5504,771,,506,737,3
+5,Viridian Gym,Blue,,86,88,14080,261,,496,743,1
+5,Mount Moon,Silver,,80,82,5248,285 / 286 / 287,,107,7,1

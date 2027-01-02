@@ -1,0 +1,777 @@
+ID,Trainer,Location,v1.0.15 team,v1.1.0 team,Change
+1,Silver,Azalea,"Togepi 18, Ralts 18, Rhyhorn 18, Grovyle 20","Flaaffy 20, Galarian Corsola 21, Magby 20, Togetic 21, Stantler 20, Bayleef 22","Species, Level, Item, Moves"
+2,Silver,,Torchic 5,Cyndaquil 7,"Species, Level, Moves"
+3,Silver,,Mudkip 5,Totodile 7,"Species, Level, Moves"
+4,Wade,Route 31,"Ledyba 7, Rellor 7, Surskit 7, Dewpider 7, Metapod 9","Dewpider 8, Ledyba 8, Surskit 8, Blipbug 8","Species, Level, Item, Moves"
+5,Victoria,Goldenrod City › Goldenrod Gym,"Herdier 22, Pidgeotto 22, Watchog 22, Aipom 22","Smeargle 26, Loudred 24, Diggersby 24, Spinda 26, Chansey 25","Species, Level, Item, Moves"
+6,Keith,Route 34,"Machop 20, Galarian Farfetch’d 20, Larvesta 20, Hisuian Growlithe 20, Growlithe 20","Machop 24, Hisuian Growlithe 24, Deino 24","Species, Level, Item, Moves"
+7,Irwin,Route 35,"Electrike 25, Grotle 24, Venonat 26, Blitzle 25","Snover 28, Koffing 28, Vanillite 27, Meowth 27","Species, Level, Item, Moves"
+8,Joey,Route 30,"Rattata 4, Alolan Rattata 4, Bidoof 4, Bunnelby 4","Rattata 4, Alolan Rattata 4, Sentret 4","Species, Level, Item, Moves"
+9,Elaine,Route 40,"Gastrodon (East Sea) 32, Marshtomp 34, Quagsire 33, Araquanid 32","Araquanid 35, Gastrodon (East Sea) 35, Quagsire 36","Species, Level, Item, Moves"
+10,Amy & Mimi,Azalea Town › Azalea Gym,"Dottler 19, Snom 19, Cutiefly 18, Combee 19, Illumise 19, Volbeat 19","Charjabug 20, Dottler 20, Karrablast 19, Shelmet 19, Illumise 19, Volbeat 19","Species, Level, Item, Moves"
+11,Tara,Route 35,"Elekid 24, Crocalor 24, Charjabug 24, Rockruff 24, Staryu 24","Deerling 28, Mantyke 26, Spritzee 26, Tinkatuff 27","Species, Level, Item, Moves"
+12,Grunt,Slowpoke Well › Slowpoke Well B1F,"Gulpin 17, Tandemaus 19, Gothita 18, Ekans 18, Taillow 18","Gulpin 18, Carvanha 18, Stunky 18, Poochyena 17, Alolan Meowth 18","Species, Level, Item, Moves"
+13,Grunt,Slowpoke Well › Slowpoke Well B1F,"Mime Jr. 18, Oddish 18, Whismur 18, Marill 17, Sandshrew 19","Elgyem 18, Croagunk 18, Yungoos 18, Purrloin 18, Nickit 17","Species, Level, Item, Moves"
+14,Duncan,Goldenrod City › Goldenrod Tunnel B2F,"Arcanine 38, Honchkrow 38, Arboliva 38, Passimian 38, Manectric 38","Arcanine 45, Honchkrow 45, Arboliva 45, Passimian 45, Manectric 45",Level
+15,Otis,Route 3,"Ninetales 75, Vileplume 75, Heatmor 75, Alolan Marowak 75, Rapidash 75, Pyroar 75","Ninetales 78, Vileplume 78, Heatmor 78, Alolan Marowak 78, Rapidash 78, Pyroar 78",Level
+16,Simon,Route 40,"Whiscash 33, Drednaw 31, Baraskewda 31, Lanturn 32","Drednaw 34, Whiscash 36, Baraskewda 34, Lanturn 35","Species, Level, Item, Moves"
+17,Kenji,Route 45,"Infernape 41, Machamp 42, Throh 43, Conkeldurr 41, Sirfetch’d 42, Chesnaught 42","Infernape 55, Machamp 56, Throh 57, Conkeldurr 55, Sirfetch’d 56, Chesnaught 56","Level, Item, Moves"
+18,Justin,Route 32,"Shellder 12, Carvanha 12, Chewtle 12, Magikarp 12, Froakie 12","Shellder 15, Magikarp 19, Seel 17, Poliwag 17","Species, Level, Item, Moves"
+19,Xenia,Route 38,"Arbok 26, Mightyena 26, Weepinbell 28, Roselia 26, Magnemite 28",,Empty in preview
+20,Falkner,Violet City › Violet Gym,"Tranquill 14, Flechinder 14, Staravia 14, Corvsquire 14, Trumbeak 14, Pidgeotto 16","Tranquill 14, Flechinder 14, Staravia 14, Corvsquire 14, Trumbeak 14, Pidgeotto 16","Item, Moves"
+21,Bugsy,Azalea Town › Azalea Gym,"Butterfree 20, Beautifly 20, Dustox 20, Vivillon 20, Scyther 21, Beedrill 22","Butterfree 20, Beautifly 20, Dustox 20, Vivillon 20, Scyther 21, Beedrill 22","Item, Moves"
+22,Carrie,Goldenrod City › Goldenrod Gym,"Hisuian Zorua 23, Jigglypuff 23, Staravia 23, Porygon 23","Hisuian Zorua 25, Jigglypuff 25, Aipom 25, Skitty 25, Furret 25","Species, Level, Item, Moves"
+23,Larry,Union Cave › Union Cave 1F,"Hippopotas 16, Anorith 16, Alolan Rattata 16, Smoliv 16, Galarian Meowth 16","Galarian Meowth 19, Patrat 18, Bonsly 19, Morelull 19","Species, Level, Item, Moves"
+24,Alan,Route 36,"Luxio 25, Teddiursa 25, Wormadam (Trash) 25, Gloom 25","Luxio 28, Teddiursa 28, Wormadam (Trash) 28, Gloom 28","Level, Item, Moves"
+25,Russel,Union Cave › Union Cave 1F,"Bonsly 16, Sandile 16, Makuhita 16, Charcadet 16, Lechonk 16","Hisuian Voltorb 20, Voltorb 20, Geodude 19, Alolan Geodude 20, Alolan Diglett 20, Diglett 20","Species, Level, Item, Moves"
+26,Roland,Route 32,"Beldum 13, Flabébé 13, Charmander 13, Makuhita 13, Seedot 13","Beldum 16, Whismur 16, Fuecoco 15, Marill 16, Pansage 16","Species, Level, Item, Moves"
+27,Liz,Route 32,"Buizel 13, Aron 13, Crabrawler 13, Deerling 13, Sentret 13","Snubbull 17, Cherubi 17, Pawmi 17, Gossifleur 17","Species, Level, Item, Moves"
+28,Jake,Route 26,"Ambipom 46, Oinkologne 48, Bouffalant 46, Klinklang 47, Clefable 45","Ambipom 59, Oinkologne 61, Bouffalant 59, Klinklang 60, Clefable 58",Level
+29,Rod,Violet City › Violet Gym,"Ducklett 12, Doduo 12, Noibat 12, Ledyba 12, Pidgey 12","Ducklett 13, Doduo 13, Spearow 13, Swablu 13, Taillow 13","Species, Level, Item, Moves"
+30,Whitney,Goldenrod City › Goldenrod Gym,"Furret 25, Wigglytuff 25, Miltank 26, Eevee 26, Komala 26, Audino 27","Porygon 26, Miltank 26, Girafarig 26, Kecleon 26, Cinccino 26, Audino 27","Species, Level, Item, Moves"
+31,Morty,Ecruteak City › Ecruteak Gym,"Dhelmise 28, Alolan Marowak 29, Mismagius 30, Mimikyu 30, Drakloak 30, Gengar 32","Dhelmise 30, Alolan Marowak 30, Mismagius 30, Mimikyu 30, Drakloak 30, Gengar 32","Level, Item, Moves"
+32,Pryce,Mahogany Town › Mahogany Gym Leader Room,"Alolan Ninetales 41, Weavile 41, Piloswine 40, Cetitan 40, Froslass 42, Glalie 43","Alolan Ninetales 42, Piloswine 41, Weavile 42, Cetitan 43, Froslass 43, Glalie 44","Species, Level, Item, Moves"
+33,Jasmine,Olivine City › Olivine Gym,"Skarmory 38, Forretress 38, Magnezone 38, Empoleon 39, Aegislash 39, Steelix 40","Skarmory 39, Magnezone 39, Orthworm 39, Aegislash 39, Archaludon 39, Steelix 40","Species, Level, Item, Moves"
+34,Chuck,Cianwood City › Cianwood Gym,"Annihilape 35, Falinks 34, Tauros (Combat) 34, Poliwrath 34, Pawmot 36, Lucario 36","Annihilape 35, Falinks 35, Tauros (Combat) 35, Poliwrath 35, Pawmot 36, Lucario 36","Level, Item, Moves"
+35,Clair,Blackthorn City › Blackthorn Gym,"Noivern 44, Dragalge 45, Dragonair 46, Gyarados 45, Kingdra 45, Charizard 46","Hydrapple 49, Gyarados 49, Haxorus 49, RoarinMoon 49, Garchomp 49, Charizard 50","Species, Level, Item, Moves"
+36,Joyce,Route 26,"Vanilluxe 44, Garbodor 45, Magmortar 45, Lampent 45, Pyroar 45","Vanilluxe 57, Garbodor 58, Magmortar 58, Chandelure 58, Pyroar 58","Species, Level, Item, Moves"
+37,Preston,Lighthouse › Olivine Lighthouse 4F,"Magby 29, Ponyta 29, Floragato 29, Dartrix 29","Magmar 34, Ponyta 34, Gogoat 34, Furfrou 34","Species, Level, Item, Moves"
+38,Colette,Route 15,"Cryogonal 72, Dhelmise 71, Gholdengo 70, Rotom 73, Morpeko 78, Meowstic (Female) 72","Cryogonal 78, Dhelmise 77, Gholdengo 76, Rotom 79, Morpeko 84, Meowstic (Female) 78",Level
+39,Eugene,Route 39,"Arrokuda 30, Drednaw 26, Drizzile 27, Marshtomp 28","Drednaw 34, Baraskewda 34, Basclegion (Female) 33","Species, Level, Item, Moves"
+40,Yara,Route 39,"Flaaffy 28, Voltorb 29, Swoobat 27, Alolan Sandslash 27",,Empty in preview
+41,Clyde,S.S. Aqua › S.S. Aqua 1F Northeast Rooms,"Cofagrigus 51, Quaquaval 50, Raichu 50","Cofagrigus 62, Quaquaval 61, Raichu 61",Level
+42,Nathan,Ruins of Alph,"Munna 34, Duosion 32, Girafarig 29, Galarian Ponyta 29, Swalot 29","Duosion 35, Girafarig 34, Galarian Ponyta 34, Swalot 34","Species, Level, Item, Moves"
+43,Chow,Sprout Tower › Sprout Tower 1F,"Wooper 5, Bounsweet 6, Ralts 7, Pichu 7, Caterpie 6","Silcoon 9, Cascoon 9, Metapod 9, Kakuna 9","Species, Level, Item, Moves"
+44,Derek,Route 39,"Pachirisu 29, Galarian Darumaka 32, Clefairy 30, Metang 28","Pachirisu 34, Metang 33, Clefable 35","Species, Level, Item, Moves"
+45,Ruth,Route 39,"Axew 29, Minun 28, Cubchoo 31, Skiddo 29","Fraxure 34, Minun 33, Beartic 37, Gogoat 34","Species, Level, Item, Moves"
+46,Martha,Ecruteak City › Ecruteak Gym,"Galarian Corsola 28, Honedge 28, Shedinja 28, Phantump 28, Shuppet 28","Galarian Corsola 30, Honedge 30, Shedinja 30, Phantump 29, Shuppet 30","Level, Item, Moves"
+47,Mikey,Route 30,"Lillipup 5, Bellsprout 5, Chikorita 5, Wynaut 5","Bidoof 5, Bunnelby 5, Skwovet 5","Species, Level, Item, Moves"
+48,Rob,Route 2,"Armaldo 80, Vikavolt 80, Centskorch 80, Orbeetle 80, Accelgor 83, Scizor 76","Armaldo 82, Vikavolt 82, Centskorch 82, Orbeetle 82, Accelgor 85, Scizor 78",Level
+49,Albert,Route 32,"Cherubi 13, Helioptile 12, Tinkatink 13, Chimchar 13, Timburr 13, Chespin 13","Panpour 17, Shroodle 17, Skiddo 17, Wooloo 17","Species, Level, Item, Moves"
+50,Abe,Violet City › Violet Gym,"Pidgey 12, Starly 12, Rookidee 12, Pidove 12, Fletchling 12, Pikipek 12","Pidove 14, Quaxly 14, Drifloon 14, Vullaby 14","Species, Level, Item, Moves"
+51,Nico,Sprout Tower › Sprout Tower 2F,"Smoliv 7, Abra 8, Silcoon 8, Kakuna 8, Skwovet 8","Seedot 12, Lotad 12, Wooper 12","Species, Level, Item, Moves"
+52,Edmond,Sprout Tower › Sprout Tower 2F,"Munna 9, Chimchar 9, Bulbasaur 9, Tarountula 9, Cascoon 9","Munna 11, Tarountula 11, Smoliv 11, Sunkern 11","Species, Level, Item, Moves"
+53,Jin,Sprout Tower › Sprout Tower 3F,"Fuecoco 10, Applin 10, Tyrogue 10, Sprigatito 10, Lotad 10","Chingling 11, Cleffa 11, Wynaut 11, Azurill 11, Happiny 11","Species, Level, Item, Moves"
+54,Troy,Sprout Tower › Sprout Tower 3F,"Shuppet 10, Yamask 10, Chikorita 10, Mareep 10, Spewpa 10","Mareep 11, Hoppip 11, Milcery 11","Species, Level, Item, Moves"
+55,Neal,Sprout Tower › Sprout Tower 3F,"Hoppip 11, Shroomish 11, Rellor 11, Pidove 11, Meditite 11","Mime Jr. 12, Igglybuff 12, Tyrogue 12, Togepi 12","Species, Level, Item, Moves"
+56,Gordon,Route 32,"Fidough 12, Silicobra 13, Capsakid 13, Paldean Wooper 13, Cyndaquil 13","Capsakid 18, Paldean Wooper 17, Corphish 17, Lechonk 16","Species, Level, Item, Moves"
+57,Ralph,Route 32,"Corphish 12, Sobble 13, Wingull 13, Dratini 13, Finizen 13","Finneon 17, Finizen 16, Krabby 17, Remoraid 17","Species, Level, Item, Moves"
+58,Arnold,Route 21,"Dewgong 78, Clawitzer 77, Empoleon 79, Galarian Slowbro 79, Arctovish 78, Blastoise 78","Dewgong 79, Clawitzer 78, Empoleon 80, Galarian Slowbro 80, Arctovish 79, Blastoise 79",Level
+59,Kyle,Route 12,"Politoed 81, Dracovish 79, Palafin 79, Clawitzer 79, Pelipper 85, Swampert 76","Politoed 83, Dracovish 81, Palafin 81, Clawitzer 81, Pelipper 87, Swampert 78",Level
+60,Henry,Route 32,"Tympole 14, Totodile 14, Azurill 14, Poliwag 14, Squirtle 14","Wiglett 17, Tentacool 17, Arrokuda 17, Barboach 17, Clamperl 17","Species, Level, Item, Moves"
+61,Anthony,Route 33,"Drilbur 17, Phanpy 17, Sandshrew 17, Tadbulb 17","Tadbulb 19, Phanpy 19, Tinkatink 19, Shellos 19","Species, Level, Item, Moves"
+62,Samuel,Route 34,"Geodude 20, Snubbull 20, Numel 20, Minccino 20, Beedrill 20, Beautifly 20","Bramblin 24, Foongus 24, Larvitar 24, Drowzee 24","Species, Level, Item, Moves"
+63,Dax,Route 34,"Swirlix 18, Nuzleaf 20, Rhyhorn 21, Slowpoke 20, Skorupi 20",,Empty in preview
+64,Ian,Route 34,"Clefairy 20, Delibird 20, Joltik 20, Bramblin 20","Galarian Darumaka 24, Dratini 24, Weepinbell 24, Basculin (White Striped) 24","Species, Level, Item, Moves"
+65,Gina,Route 34,"Sunkern 24, Floragato 20, Capsakid 21, Pansage 21, Butterfree 20, Furret 20","Baltoy 25, Toxel 25, Joltik 25, Mankey 25","Species, Level, Item, Moves"
+66,Todd,Route 34,"Aipom 19, Spinda 19, Nacli 21, Silicobra 20, Venipede 21","Silicobra 26, Clobbopus 26, Dachsbun 26, Charjabug 26","Species, Level, Item, Moves"
+67,Benny,Azalea Town › Azalea Gym,"Karrablast 19, Dwebble 18, Sewaddle 19, Venonat 19","Dwebble 21, Venonat 21, Rellor 20, Pineco 21","Species, Level, Item, Moves"
+68,Al,Azalea Town › Azalea Gym,"Spinarak 19, Paras 19, Charjabug 20, Sizzlipede 19","Spinarak 19, Paras 19, Nymble 19, Nincada 19","Species, Level, Item, Moves"
+69,Josh,Azalea Town › Azalea Gym,"Burmy 18, Kricketune 18, Dewpider 18, Yanma 18","Burmy 19, Kricketune 19, Yanma 19, Cutiefly 19","Species, Level, Item, Moves"
+70,Samantha,Goldenrod City › Goldenrod Gym,"Glameow 23, Buneary 23, Tandemaus 23, Porygon 23, Greavard 23","Glameow 25, Stufful 25, Lickitung 25, Lopunny 25","Species, Level, Item, Moves"
+71,Cathy,Goldenrod City › Goldenrod Gym,"Linoone 23, Loudred 23, Diggersby 23, Minccino 23, Teddiursa 23","Minccino 25, Linoone 25, Farfetch’d 25, Komala 25","Species, Level, Item, Moves"
+72,Bryan,Route 35,"Skiploom 23, Mantyke 23, Rufflet 23, Woobat 23, Wattrel 23","Rufflet 27, Fearow 27, Jumpluff 27, Flechinder 28","Species, Level, Item, Moves"
+73,Theo,Lighthouse › Olivine Lighthouse 3F,"Flechinder 31, Yanma 30, Kilowatrel 29, Toucannon 29, Jumpluff 29","Kilowatrel 35, Toucannon 35, Jumpluff 35","Species, Level, Item, Moves"
+74,Ivan,Route 35,"Deerling 23, Stufful 23, Spritzee 24, Pidgeotto 24, Mudbray 24","Mudbray 27, Cetoddle 27, Kabuto 27, Galarian Yamask 27","Species, Level, Item, Moves"
+75,Elliot,Route 35,"Buizel 24, Morelull 23, Growlithe 24, Litleo 24, Quilladin 24","Honedge 28, Boldore 28, Rhyhorn 26, Bergmite 27","Species, Level, Item, Moves"
+76,Brooke,Route 35,"Corvsquire 24, Drifloon 24, Nuzleaf 24, Varoom 24, Quilava 24","Aron 31, Scraggy 30, Lombre 30, Petilil 30","Species, Level, Item, Moves"
+77,Kim,Route 35,"Lombre 24, Grotle 24, Toedscool 24, Charmeleon 24, Jangmo-o 24","Jangmo-o 30, Tirtouga 30, Steenee 30, Beautifly 30","Species, Level, Item, Moves"
+78,Arnie,Route 35,"Anorith 24, Spidops 24, Larvesta 24, Shelmet 24","Anorith 30, Spidops 30, Larvesta 30, Skorupi 30","Species, Level, Item, Moves"
+79,Ken,S.S. Aqua › S.S. Aqua 1F Northeast Rooms,"Ledian 56, Rabsca 53, Volcarona 49, Scolipede 50","Ledian 70, Rabsca 65, Volcarona 61, Scolipede 62","Level, Item, Moves"
+80,Dirk,Route 35,"Zorua 25, Crabrawler 24, Pancham 25, Sandygast 25, Tynamo 25","Greavard 29, Pawniard 29, Maschiff 29, Alolan Persian 29","Species, Level, Item, Moves"
+81,Tori & Til,Route 37,"Cufant 25, Mienfoo 26, Goomy 27, Bagon 25, Sneasel 26, Hisuian Sneasel 26","Cufant 28, Mienfoo 28, Goomy 29, Bagon 29, Sneasel 29, Hisuian Sneasel 29","Level, Item, Moves"
+82,Toby,Route 38,"Staravia 27, Archen 27, Corvsquire 28, Murkrow 27","Archen 34, Murkrow 33, Gligar 34, Galarian Farfetch’d 34","Species, Level, Item, Moves"
+83,Cindy,Fuchsia City › Fuchsia Gym,"Vileplume 74, Overqwil 73, Drapion 72, Revavroom 73, Toxapex 74, Gengar 71","Vileplume 81, Overqwil 80, Drapion 79, Revavroom 80, Toxapex 81, Gengar 78",Level
+84,Barry,Fuchsia City › Fuchsia Gym,"Galarian Slowking 71, Sneasler 70, Tentacruel 71, Glimmora 71, Toxapex 71, Victreebel 71","Galarian Slowking 78, Sneasler 77, Tentacruel 78, Glimmora 78, Toxapex 78, Victreebel 78",Level
+85,Paula,Route 40,"Crawdaunt 31, Binacle 35, Floatzel 31, Veluza 32, Tatsugiri 29","Crawdaunt 35, Binacle 38, Floatzel 35, Veluza 36, Mega Tatsugiri 33","Species, Level, Item, Moves"
+86,Randall,Route 40,"Wimpod 29, Octillery 31, Ducklett 34, Brionne 33, Finizen 33","Octillery 35, Alomomola 34, Golisopod 33","Species, Level, Item, Moves"
+87,Mickey,Route 39,"Steenee 34, Ivysaur 29, Tangela 28, Swadloon 29",,Empty in preview
+88,Sable,Route 34,"Galarian Yamask 21, Bellsprout 20, Baltoy 21, Gimmighoul 21, Duskull 22",,Empty in preview
+89,Grace,Ecruteak City › Ecruteak Gym,"Polchgeist 28, Sinistea 28, Misdreavus 28, Haunter 29","Sandygast 30, Misdreavus 30, Golett 30, Haunter 31, Polchgeist 30, Sinistea 30","Species, Level, Item, Moves"
+90,Kaylee,Route 41,"Palpitoad 34, Pyukumuku 34, Drizzile 34, Indeedee (Female) 34, Hattrem 34","Palpitoad 35, Pyukumuku 35, Indeedee (Female) 35, Hattrem 35","Species, Level, Item, Moves"
+91,Susie,Route 41,"Primarina 35, Empoleon 36, Greninja 36, Clauncher 34","Clawitzer 37, Quaxwell 35, Relicanth 37","Species, Level, Item, Moves"
+92,Denise,Route 41,"Lombre 34, Slowpoke 36, Lumineon 34, Qwilfish 35","Slowpoke 36, Lumineon 34, Qwilfish 35","Species, Level, Item, Moves"
+93,Kara,Route 41,"Pelipper 32, Masquerain 32, Araquanid 32, Luvdisc 35","Pelipper 35, Carracosta 37, Masquerain 35, Luvdisc 38, Gorebyss 36, Huntail 36","Species, Level, Item, Moves"
+94,Wendy,Route 41,"Quaxwell 33, Dewott 33, Drizzile 33, Skrelp 34","Skrelp 36, Corsola 36, Sealeo 36","Species, Level, Item, Moves"
+95,Charlie,Route 41,"Wugtrio 33, Staryu 35, Lombre 35, Goldeen 32","Wugtrio 33, Staryu 35, Ludicolo 35, Goldeen 32","Species, Item, Moves"
+96,George,Route 41,"Prinplup 33, Pyukumuku 34, Seadra 33, Frogadier 33, Corsola 34","Seadra 33, Corsola 34, Tentacruel 34","Species, Level, Item, Moves"
+97,Berke,Route 41,"Qwilfish 34, Poliwhirl 36, Omanyte 39, Seadra 35","Qwilfish 34, Poliwhirl 36, Omanyte 39, Seadra 35","Item, Moves"
+98,Ronald,Route 41,"Lanturn 34, Kingler 34, Wailmer 31, Seadra 34","Lanturn 34, Kingler 34, Wailmer 38","Species, Level, Item, Moves"
+99,Matthew,Route 41,"Milotic 31, Hisuian Qwilfish 36, Dragonair 34, Dewott 34","Hisuian Qwilfish 36, Dragonair 35, Starmie 36","Species, Level, Item, Moves"
+101,Grunt,Slowpoke Well › Slowpoke Well B1F,"Sinistea 17, Polchgeist 17, Fuecoco 15, Alolan Sandshrew 18, Poochyena 17","Alolan Sandshrew 19, Sandshrew 19, Grimer 19, Alolan Grimer 19, Galarian Zigzagoon 19, Zigzagoon 19","Species, Level, Item, Moves"
+102,Gaven,Route 26,"Lilligant 43, Kingler 41, Flareon 41, Noivern 43, Metagross 45, Venusaur 45","Lilligant 59, Kingler 59, Flareon 60, Noivern 59, Metagross 57, Venusaur 58","Level, Item, Moves"
+103,Blake,Route 27,"Magnezone 40, Gastrodon 41, Exeggutor 41, Crobat 42, Fraxure 43, Gyarados 43","Magnezone 54, Gastrodon 55, Exeggutor 55, Crobat 56, Haxorus 57, Gyarados 57","Species, Level, Item"
+104,Brian,Route 27,"Houndstone 42, Pinsir 43, Cofagrigus 42, Flareon 43, Altaria 43","Houndstone 57, Pinsir 58, Cofagrigus 57, Flareon 58, Altaria 58",Level
+105,Mickey,Route 32,"Snivy 15, Scorbunny 15, Sobble 15, Shinx 14, Starly 13",,Empty in preview
+106,Mickey,Route 32,"Oshawott 16, Clobbopus 15, Torchic 15, Cleffa 14, Nidoran♂ 15",,Empty in preview
+107,Mickey,Route 32,"Wiglett 15, Quaxly 15, Bidoof 14, Pansear 16, Igglybuff 14, Togepi 17",,Empty in preview
+108,Ryan,Route 45,"Klawf 44, Carnivine 44, Hawlucha 41, Scolipede 43, Audino 42","Klawf 59, Carnivine 59, Scolipede 56, Hawlucha 58","Species, Level, Item, Moves"
+109,Alton,Lake of Rage,"Shelgon 36, Gabite 36, Fearow 37, Linoone 37, Rotom (Fan) 35","Shelgon 41, Eldegoss 41, Gabite 41, Rotom (Fan) 40","Species, Level, Item, Moves"
+110,Paulo,Blackthorn City › Blackthorn Gym,"Dragonair 40, Flapple 40, Tyrantrum 41, Arctibax 40, Fraxure 41","Dragonair 48, Flapple 47, Tyrantrum 48, Arctibax 47, Haxorus 48, Dragalge 47","Species, Level, Item, Moves"
+111,Mike,Blackthorn City › Blackthorn Gym,"Arctozolt 41, Fraxure 42, Cryogonal 42, Sliggoo 43, Drakloak 42","Arctozolt 47, Haxorus 48, Sliggoo 49, Drakloak 49, Kingdra 48","Species, Level, Item, Moves"
+112,Cody,Blackthorn City › Blackthorn Gym,"Flygon 45, Hydrapple 43, Dracozolt 43, Sliggoo 43, Zweilous 43","Flygon 50, Hydrapple 48, Dracozolt 48, Sliggoo 49, Zweilous 49, Dragonair 49","Species, Level, Item, Moves"
+113,Jamie,Route 26,"Flapple 44, Passimian 46, Lurantis 47, Grafaiai 44, Medicham 46","Flapple 57, Passimian 59, Lurantis 60, Grafaiai 57, Medicham 59",Level
+114,Reena,Route 27,"Galarian Weezing 42, Floatzel 43, Flamigo 43, Galarian Slowking 42, Aerodactyl 43","Galarian Weezing 57, Floatzel 58, Galarian Slowking 57, Aerodactyl 58","Species, Level, Item, Moves"
+115,Megan,Route 27,"Frosmoth 45, Whimsicott 45, Heatmor 46, Eiscue 45, Incineroar 45, Alakazam 45","Whimsicott 58, Frosmoth 58, Heatmor 59, Eiscue 58, Incineroar 58, Alakazam 58","Species, Level, Item, Moves"
+116,Lois,Lake of Rage,"Beautifly 38, Pelipper 37, Klawf 37, Tauros (Combat) 36, Boltund 36","Klawf 41, Tauros (Combat) 40, Boltund 40","Species, Level, Item, Moves"
+117,Lola,Blackthorn City › Blackthorn Gym,"Salazzle 42, Hakamo-o 42, Arctozolt 42, Shelgon 42, Alolan Exeggutor 42","Alolan Exeggutor 49, Arctozolt 49, Shelgon 49, Kommo-o 49, Noivern 49","Species, Level, Item, Moves"
+118,Kate,Route 34,"Simisear 31, Masquerain 32, Zangoose 32, Scyther 32","Simisear 32, Masquerain 33, Zangoose 33, Scyther 33",Level
+119,Fran,Blackthorn City › Blackthorn Gym,"Druddigon 41, Fraxure 42, Flapple 42, Turtonator 41, Hakamo-o 41, Drampa 42","Druddigon 47, Haxorus 48, Appletun 48, Turtonator 47, Kommo-o 47, Drampa 48","Species, Level, Item, Moves"
+120,Irene,Route 34,"Kricketune 32, Orbeetle 32, Minior 33","Dugtrio 35, Klang 35, Oricorio (Sensu) 35","Species, Level, Item, Moves"
+121,Kelly,Route 45,"Poliwrath 41, Liepard 44, Golem 42, Klinklang 41, Charizard 42","Poliwrath 56, Golem 57, Klinklang 56, Charizard 57","Species, Level, Item, Moves"
+122,Marvin,Route 43,"Wugtrio 36, Starmie 34, Frogadier 35, Scraggy 38","Lanturn 38, Pelipper 38, Jellicent 40, Jellicent (Female) 40, Basclegion (Female) 38, Basclegion 38","Species, Level, Item, Moves"
+123,Tully,Route 42,"Shellder 33, Sealeo 33, Galarian Slowpoke 33, Sharpedo 33","Sealeo 40, Sharpedo 38, Slowbro 38","Species, Level, Item, Moves"
+124,Wilton,Route 44,"Wugtrio 38, Araquanid 38, Basculin 39, Azumarill 38, Basculin (Blue Striped) 38","Basculin 46, Wugtrio 45, Araquanid 45, Azumarill 45, Basculin 45","Species, Level, Item, Moves"
+125,Edgar,Route 44,"Ludicolo 38, Pyukumuku 40, Omastar 40, Kabutops 40, Arctovish 40","Pyukumuku 45, Ludicolo 43, Omastar 45, Kabutops 45, Arctovish 45","Species, Level, Item, Moves"
+126,Andre,Lake of Rage,"Pelipper 37, Araquanid 36, Basculin 38, Gyarados 35","Pelipper 38, Seaking 38, Castform 38, Araquanid 37, Basculin 39, Gyarados 38","Species, Level, Item, Moves"
+127,Raymond,Lake of Rage,"Quagsire 36, Mareanie 37, Sealeo 38, Blastoise 37, Basclegion 37","Toxapex 39, Quagsire 38, Sealeo 40, Basclegion 39","Species, Level, Item, Moves"
+128,Jonah,S.S. Aqua › S.S. Aqua B1F,"Seaking 54, Crawdaunt 53, Simipour 52, Dewgong 53, Sharpedo 50","Simipour 64, Crawdaunt 65, Seaking 66, Dewgong 65, Sharpedo 62","Species, Level, Item, Moves"
+129,Shane,Route 42,"Amaura 33, Frigibax 34, Ninjask 31, Grimer 34, Magneton 30","Amaura 38, Arctibax 40, Ninjask 37, Magneton 36, Beedrill 38","Species, Level, Item, Moves"
+130,Beckett,Route 43,"Alolan Raticate 37, Galarian Linoone 37, Diggersby 35, Probopass 35","Alolan Raticate 40, Galarian Linoone 39, Probopass 39, Malamar 39","Species, Level, Item, Moves"
+131,Brent,Route 43,"Sliggoo 38, Hakamo-o 38, Rhydon 36, Mudsdale 36, Vibrava 41","Sliggoo 40, Hisuian Sliggoo 37, Hakamo-o 40, Vibrava 42, Rhydon 40, Mawile 40","Species, Level, Item, Moves"
+132,Ron,Route 43,"Noivern 42, Alolan Raticate 37, Zweilous 40, Lileep 38, Vanillish 39","Noivern 41, Alolan Raticate 41, Zweilous 40, Lileep 38, Vanillish 39","Level, Item, Moves"
+133,Morgan,S.S. Aqua › S.S. Aqua 1F Southwest Rooms,"Dusknoir 52, Mudsdale 51, Mabosstiff 52, Omastar 53, Excadrill 50","Dusknoir 63, Mudsdale 62, Mabosstiff 63, Omastar 64, Excadrill 61",Level
+134,Benjamin,Route 42,"Duosion 34, Alolan Graveler 34, Tyrunt 36, Vibrava 34, Greedent 33","Duosion 38, Alolan Graveler 38, Tyrunt 37, Vibrava 38, Greedent 39","Level, Item, Moves"
+135,Johnny,Route 15,"Abomasnow 73, Wyrdeer 71, Electivire 72, Tinkaton 73, Arctovish 72, Hisuian Lilligant 73","Abomasnow 78, Wyrdeer 76, Electivire 77, Tinkaton 78, Arctovish 77, Hisuian Lilligant 78",Level
+136,Linda,Fuchsia City › Fuchsia Gym,"Galarian Slowking 69, Vileplume 71, Muk 69, Alolan Muk 69, Seviper 72, Dragalge 70","Galarian Slowking 77, Vileplume 79, Muk 77, Alolan Muk 77, Seviper 80, Dragalge 78",Level
+137,Vance,Route 44,"Oricorio (Pom Pom) 40, Oricorio (Pau) 40, Yanmega 38, Tropius 39, Flamigo 39, Skarmory 39","Oricorio (Pom Pom) 46, Oricorio (Pau) 46, Oricorio (Sensu) 46, Oricorio 46, Tropius 45, Skarmory 45","Species, Level, Item, Moves"
+138,Leona,Route 34,"Nosepass 20, Farfetch’d 20, Hisuian Growlithe 21, Nymble 20, Marshtomp 20",,Empty in preview
+139,Debra,S.S. Aqua › S.S. Aqua B1F,"Watchog 55, Gumshoos 55, Grimmsnarl 51, Lurantis 52, Chandelure 50","Watchog 66, Grimmsnarl 62, Gumshoos 66, Lurantis 63, Chandelure 61","Species, Level, Item, Moves"
+140,Doug,Route 2,"Forretress 80, Galvantula 78, Parasect 80, Escavalier 80, Araquanid 80, Pinsir 76","Forretress 82, Galvantula 80, Parasect 82, Escavalier 82, Araquanid 82, Pinsir 78",Level
+141,Emery,Route 34,"Lickitung 20, Raboot 20, Clobbopus 20, Helioptile 19, Mawile 19",,Empty in preview
+143,Erik,Route 45,"Crustle 44, Sandaconda 42, Archeops 42, Eelektrik 44, Camerupt 42","Crustle 61, Sandaconda 59, Archeops 59, Eelektrik 61, Camerupt 59",Level
+144,Michael,Route 45,"Hippowdon 41, Donphan 41, Alolan Golem 42, Lycanroc 41, Excadrill 41","Hippowdon 58, Donphan 58, Alolan Golem 59, Lycanroc 58, Excadrill 58","Level, Item, Moves"
+145,Parry,Route 45,"Diggersby 43, Stonjorner 44, Stunfisk 43, Lycanroc (Dusk) 44, Emboar 44","Diggersby 57, Stonjorner 58, Stunfisk 57, Lycanroc (Dusk) 58, Emboar 58","Level, Item, Moves"
+146,Timothy,Route 45,"Gigalith 40, Sudowoodo 42, Lunatone 43, Stonjorner 42, Barbaracle 42","Gigalith 60, Stonjorner 60, Barbaracle 60","Species, Level, Item, Moves"
+147,Ted,Route 46,"Ninetales 43, Delcatty 45, Magmar 44, Darmanitan 43, Emboar 42","Noibat 33, Delcatty 33, Galarian Slowpoke 33, Nidorino 33","Species, Level, Item, Moves"
+148,Lloyd,Route 25,"Florges 65, Claydol 65, Mudsdale 65, Excadrill 65, Spiritomb 65, Steelix 63","Florges 74, Claydol 74, Mudsdale 74, Excadrill 74, Spiritomb 74, Steelix 72",Level
+149,Dean,Route 9,"Gigalith 65, Garganacl 65, Cradily 67, Lycanroc (Dusk) 67, Garchomp 64","Gigalith 73, Garganacl 73, Cradily 75, Lycanroc (Dusk) 75, Garchomp 72",Level
+150,Sid,Route 9,"Aurorus 68, Coalossal 64, Palossand 65, Skeledirge 65, Dragalge 63","Aurorus 78, Coalossal 74, Palossand 75, Skeledirge 75, Dragalge 73",Level
+151,Erin,Route 46,"Hisuian Zoroark 43, Gogoat 44, Hakamo-o 43, Avalugg 44, Abomasnow 44","Hisuian Zorua 29, Gogoat 32, Jangmo-o 29, Loudred 30","Species, Level, Item, Moves"
+152,Hope,Route 4,"Linoone 79, Appletun 78, SlithrWing 77, Leafeon 77, Bellossom 77, Pinsir 76","Linoone 81, Appletun 80, SlithrWing 79, Leafeon 79, Bellossom 79, Pinsir 78",Level
+153,Sharon,Route 4,"Alolan Ninetales 75, Hisuian Decidueye 75, Alolan Exeggutor 75, Ursaluna (Bloodmoon) 75, Skeledirge 75, Clefable 76","Alolan Ninetales 78, Hisuian Decidueye 78, Alolan Exeggutor 78, Ursaluna (Bloodmoon) 78, Skeledirge 78, Clefable 79",Level
+154,Bailey,Route 46,"Omastar 42, Bastiodon 43, Kabutops 42, Carracosta 42, Aurorus 43, Steelix 42","Shieldon 29, Kabuto 30, Archen 30, Amaura 31, Tyrunt 30, Steelix 30","Species, Level, Item, Moves"
+156,Yoshi,Cianwood City › Cianwood Gym,"Hariyama 33, Hitmonlee 33, Breloom 33, Pawmo 33, Pangoro 33","Hariyama 35, Hitmonlee 35, Breloom 35, Pawmo 35, Pangoro 35","Level, Item, Moves"
+157,Lao,Cianwood City › Cianwood Gym,"Combusken 35, Hitmonchan 33, Primeape 33, Gurdurr 33, Machoke 34","Hitmonchan 34, Primeape 34, Gurdurr 34, Machoke 35","Species, Level, Item, Moves"
+158,Kiyo,Mt. Mortar › Mount Mortar B1F,"Primeape 30, Passimian 31, Pangoro 32, Hariyama 31, Gallade 31","Primeape 39, Passimian 40, Pangoro 41, Hariyama 40, Gallade 40","Level, Item, Moves"
+159,Lung,Cianwood City › Cianwood Gym,"Meditite 36, Galarian Farfetch’d 34, Gurdurr 32, Hitmontop 33, Machoke 32","Galarian Farfetch’d 37, Gurdurr 35, Hitmontop 36, Machoke 35","Species, Level, Item, Moves"
+160,Naoko,Ecruteak City › Ecruteak Dance Theater,"Espeon 44, Hisuian Braviary 43, Wyrdeer 43, Hatterene 44, Medicham 45","Indeedee (Female) 50, Espeon 50, Hisuian Braviary 50, Wyrdeer 50, Hatterene 50, Medicham 52","Species, Level, Item, Moves"
+161,Sayo,Ecruteak City › Ecruteak Dance Theater,"Jolteon 44, Bellibolt 43, Kilowatrel 43, Alolan Raichu 44, Manectric 45","Pincurchin 50, Jolteon 50, Bellibolt 50, Kilowatrel 50, Alolan Raichu 50, Manectric 52","Species, Level, Item, Moves"
+162,Zuki,Ecruteak City › Ecruteak Dance Theater,"Umbreon 44, Malamar 43, Mabosstiff 43, Drapion 44, Absol 45","Bombirdier 50, Umbreon 50, Malamar 50, Drapion 50, Mewscarada 50, Absol 52","Species, Level, Item, Moves"
+163,Kuni,Ecruteak City › Ecruteak Dance Theater,"Vaporeon 44, Lanturn 43, Milotic 43, Basclegion (Female) 44, Sharpedo 45","Politoed 50, Vaporeon 50, Milotic 50, Basclegion 50, Quaquaval 50, Slowbro 52","Species, Level, Item, Moves"
+164,Miki,Ecruteak City › Ecruteak Dance Theater,"Flareon 44, Ninetales 43, Armarouge 43, Ceruledge 44, Houndoom 45","Ninetales 50, Flareon 50, Armarouge 50, Ceruledge 50, Skeledirge 50, Pyroar 52","Species, Level, Item, Moves"
+165,Talia,Route 41,"Tirtouga 32, Clamperl 33, Basculin 33, Quaxwell 33",,Empty in preview
+166,Uri,Route 40,"Mantyke 32, Frillish 32, Alomomola 28, Azumarill 30",,Empty in preview
+167,Mickey,Route 40,"Skrelp 34, Corsola 32, Bibarel 32, Omanyte 34",,Empty in preview
+168,Opal,Route 41,"Quagsire 32, Wugtrio 32, Wailmer 33, Poliwhirl 32",,Empty in preview
+169,Mickey,Route 40,"Poliwhirl 33, Gyarados 29, Lanturn 30, Sharpedo 30",,Empty in preview
+170,Mickey,Route 40,"Wartortle 33, Palpitoad 34, Relicanth 31",,Empty in preview
+171,Vera,Route 41,"Wartortle 32, Gyarados 30, Bibarel 34, Kabuto 39",,Empty in preview
+173,Brent,Route 43,"Goodra 81, Kommo-o 81, Rhyperior 81, Baxcalibur 81, Tyrantrum 81, Dragapult 82","Goodra 81, Kommo-o 81, Rhyperior 81, Baxcalibur 81, Tyrantrum 81, Dragapult 82","Item, Moves"
+174,Alden,Route 35,"Gible 23, Skorupi 26, Koffing 27, Impidimp 27, Maschiff 26, Deino 26",,Empty in preview
+175,Bethany,,"Pumpkaboo 24, Spoink 25, Rotom 26, Metang 25",,Empty in preview
+176,Margaret,,"Drowzee 24, Sandygast 25, Phantump 26, Rotom 26",,Empty in preview
+177,Ethel,,"Sinistea 24, Polchgeist 25, Smoochum 26, Espurr 24",,Empty in preview
+178,Jack,National Park,"Spoink 25, Cacnea 26, Elgyem 25, Pikachu 25, Brionne 25","Stoutland 32, Hisuian Sliggoo 31, Aron 31, Raichu 31","Species, Level, Item, Moves"
+179,Kipp,Route 15,"Trevenant 76, Arboliva 76, Eelektross 75, Copperajah 76, Throh 76, Raichu 75","Trevenant 78, Arboliva 78, Eelektross 77, Copperajah 78, Throh 78, Raichu 77","Level, Moves"
+180,Mason,Route 32,"Grookey 15, Panpour 14, Clamperl 15, Hisuian Voltorb 16, Zubat 15",,Empty in preview
+181,William,National Park,"Mudbray 25, Rockruff 24, Cranidos 25, Goomy 25, Remoraid 24","Hippopotas 31, Glimmet 30, Octillery 28, Nosepass 30","Species, Level, Item, Moves"
+182,Beverly,National Park,"Nacli 23, Yamper 24, Shieldon 26, Buneary 25","Electrode 30, Hisuian Electrode 30, Alolan Dugtrio 29, Dugtrio 29","Species, Level, Item, Moves"
+183,Alice,Fuchsia City › Fuchsia Gym,"Muk 72, Toxicroak 73, Galarian Slowbro 72, Toxtricity (Low Key) 72, Tentacruel 72, Venusaur 72","Muk 78, Toxicroak 79, Galarian Slowbro 78, Toxtricity (Low Key) 78, Tentacruel 78, Venusaur 78",Level
+184,Krise,National Park,"Lileep 25, Exeggcute 25, Nuzleaf 25, Bayleef 25","Boltund 28, Sunflora 29, Hatenna 29, Hypno 28","Species, Level, Item, Moves"
+185,Grunt,Radio Tower › Goldenrod Radio Tower 1F,"Slaking 36, Mawile 36, Graveler 36, Linoone 36, Dusclops 36","Slaking 43, Mawile 43, Golem 42, Dusclops 41","Species, Level, Item, Moves"
+186,Grunt,Radio Tower › Goldenrod Radio Tower 2F,"Mandibuzz 39, Overqwil 36, Lickilicky 35, Delcatty 37, Typhlosion 36","Mandibuzz 42, Overqwil 42, Lickilicky 41, Delcatty 43, Typhlosion 42","Level, Item, Moves"
+187,Grunt,Radio Tower › Goldenrod Radio Tower 2F,"Ambipom 35, Ariados 37, Mismagius 35, Galarian Linoone 37, Roserade 36","Ambipom 41, Ariados 43, Mismagius 41, Obstagoon 43, Roserade 42","Species, Level, Item, Moves"
+188,Grunt,Radio Tower › Goldenrod Radio Tower 2F,"Dachsbun 35, Dodrio 36, Noctowl 37, Raticate 37, Rhydon 36","Dachsbun 41, Dodrio 42, Noctowl 43, Raticate 43, Rhydon 42",Level
+189,Grunt,Radio Tower › Goldenrod Radio Tower 3F,"Pidgeot 36, Gardevoir 35, Morpeko 37, Magneton 36, Beedrill 37","Pidgeot 42, Gardevoir 41, Morpeko 43, Magneton 42, Beedrill 43",Level
+190,Grunt,Radio Tower › Goldenrod Radio Tower 3F,"Purugly 38, Swellow 36, Furret 39, Golbat 38, Altaria 35","Purugly 44, Swellow 45, Crobat 43, Altaria 42","Species, Level, Item, Moves"
+191,Grunt,Radio Tower › Goldenrod Radio Tower 3F,"Slurpuff 36, Castform 40, Granbull 36, Gumshoos 38, Stantler 37","Ninetales 44, Castform 47, Granbull 43, Slurpuff 45, Gumshoos 43, Wyrdeer 42","Species, Level, Item, Moves"
+192,Grunt,Radio Tower › Goldenrod Radio Tower 4F,"Alolan Ninetales 37, Glaceon 36, Weavile 36, Tinkatuff 37, Unfezant (Female) 37","Glaceon 42, Weavile 42, Tinkaton 43, Unfezant (Female) 43","Species, Level, Item, Moves"
+193,Grunt,Goldenrod City › Goldenrod Tunnel B2F,"Mudsdale 38, Pyroar 38, Ambipom 39, Linoone 40, Rotom (Heat) 39","Ambipom 46, Mudsdale 45, Rotom (Heat) 46, Pyroar 45","Species, Level, Item, Moves"
+194,Corin,Ice Path,"Unfezant 41, Mimikyu 39, Heliolisk 40, Komala 40, Indeedee (Female) 40, Meowstic (Female) 40",,Empty in preview
+195,Grunt,Goldenrod City › Goldenrod Tunnel B2F,"Cinccino 35, Swalot 36, Seviper 35, Dugtrio 39, Tauros (Aqua) 38","Cinccino 42, Swalot 43, Seviper 42, Dugtrio 46, Tauros (Aqua) 45","Level, Item, Moves"
+196,Grunt,Goldenrod City › Goldenrod Tunnel Warehouse,"Spinda 41, Braviary 38, Chatot 40, Alolan Dugtrio 39, Tauros (Blaze) 38","Braviary 46, Chatot 48, Alolan Dugtrio 47, Tauros (Blaze) 46","Species, Level, Item, Moves"
+197,Grunt,Goldenrod City › Goldenrod Tunnel Warehouse,"Sawsbuck (Autumn) 38, Dedenne 38, Lokix 39, Alolan Persian 39, Lampent 39, Morgrem 39","Sawsbuck 44, Dedenne 46, Lokix 44, Alolan Persian 44, Grimmsnarl 44, Chandelure 44","Species, Level, Item, Moves"
+198,Grunt,Radio Tower › Goldenrod Radio Tower 2F,"Galarian Mr. Mime 37, Venomoth 38, Thievul 37, Arboliva 36, Scyther 37","Mr. Rime 43, Venomoth 44, Thievul 43, Arboliva 42, Scyther 43","Species, Level, Item, Moves"
+199,Grunt,Goldenrod City › Goldenrod Tunnel B2F,"Honchkrow 39, Garbodor 39, Morpeko 38, Sandslash 39, Houndoom 38","Garbodor 47, Morpeko 46, Sandslash 47, Houndoom 46","Species, Level, Item, Moves"
+200,Grunt,Radio Tower › Goldenrod Radio Tower 4F,"Watchog 38, Dedenne 39, Bisharp 42, Eelektrik 40, Scolipede 36","Watchog 44, Dedenne 45, Bisharp 42, Eelektrik 42, Scolipede 42","Level, Item"
+201,Andrew,Union Cave › Union Cave B1F,"Graveler 31, Hisuian Arcanine 32, Dragonair 34, Alolan Graveler 32, Gloom 32, Steelix 34","Graveler 32, Alolan Graveler 32, Bellossom 33, Vileplume 33, Hisuian Growlithe 34, Steelix 34","Species, Level, Item, Moves"
+202,Calvin,Union Cave › Union Cave B1F,"Golett 34, Krokorok 34, Weepinbell 34, Monferno 34","Golett 35, Krokorok 35, Minior 35, Victreebel 34","Species, Level, Item, Moves"
+203,Phillip,Union Cave › Union Cave B1F,"Nosepass 32, Amaura 32, Cranidos 29, Heracross 31","Probopass 34, Amaura 34, Relicanth 34, Heracross 33","Species, Level, Item, Moves"
+204,Leonard,Union Cave › Union Cave B1F,"Shieldon 29, Toedscool 29, Gligar 32, Naclstack 31, Numel 32","Bastiodon 32, Toedscruel 32, Naclstack 34, Tangela 33, Camerupt 35","Species, Level, Item, Moves"
+205,Nick,Union Cave › Union Cave B2F,"Joltik 35, Simisage 32, Chimecho 32, Vikavolt 32","Simisage 34, Vikavolt 34, Chimecho 34, Cyclizar 34","Species, Level, Item, Moves"
+206,Gwen,Union Cave › Union Cave B2F,"Butterfree 32, Snorunt 32, Kecleon 33, Alolan Vulpix 32","Alolan Ninetales 34, Dewgong 34, Snorunt 34, Kecleon 35, Arctovish 34, Arctozolt 34","Species, Level, Item, Moves"
+207,Nia,Route 34,"Arrokuda 20, Quilladin 19, Clefairy 21, Stufful 20, Zigzagoon 19",,Empty in preview
+208,Mickey,Route 32,"Krabby 15, Pansage 15, Alolan Geodude 15, Flittle 15, Purrloin 15, Popplio 15",,Empty in preview
+209,Cassie,S.S. Aqua › S.S. Aqua 1F Northeast Rooms,"Gourgeist 54, Simisage 54, Jellicent 54, Bewear 54","Gourgeist 62, Simisage 62, Jellicent 62, Bewear 62","Level, Item, Moves"
+210,Caroline,,"Sinistcha 38, Lickilicky 39, Dhelmise 40, Floette 38","Lickilicky 39, Sinistcha 38, Dhelmise 40, Floette 38","Species, Level, Item, Moves"
+211,Huey,Lighthouse › Olivine Lighthouse 2F,"Barboach 29, Shellos 29, Araquanid 28, Croconaw 29","Whiscash 36, Gastrodon (East Sea) 36, Araquanid 35","Species, Level, Item, Moves"
+212,Terrell,Lighthouse › Olivine Lighthouse 5F,"Pyukumuku 30, Marshtomp 29, Frogadier 29, Palpitoad 30","Pyukumuku 35, Palpitoad 35, Poliwhirl 35","Species, Level, Item, Moves"
+213,Kent,Lighthouse › Olivine Lighthouse 3F,"Horsea 31, Finneon 30, Prinplup 29, Feebas 29","Seadra 35, Lumineon 35, Wailmer 35","Species, Level, Item, Moves"
+214,Roberto,Lighthouse › Olivine Lighthouse 5F,"Brionne 29, Delibird 27, Binacle 32, Bibarel 29","Binacle 35, Bibarel 34, Golduck 34","Species, Level, Item, Moves"
+215,Connie,Lighthouse › Olivine Lighthouse 4F,"Gumshoos 28, Watchog 29, Dartrix 29, Floette 31","Gumshoos 34, Watchog 35, Floette 37, Shiinotic 35","Species, Level, Item, Moves"
+216,Grunt,Team Rocket HQ › Team Rocket Headquarters B1F,"Doublade 37, Alolan Grimer 37, Nidorina 35, Mightyena 37","Doublade 40, Alolan Muk 41, Nidoqueen 40, Mightyena 40","Species, Level, Item, Moves"
+217,Denis,Lighthouse › Olivine Lighthouse 3F,"Thwackey 30, Ledian 31, Squawkbily 30, Sneasel 29, Skiddo 30","Murkrow 33, Dodrio 35, Unfezant 34","Species, Level, Item, Moves"
+218,Grunt,Team Rocket HQ › Team Rocket Headquarters B2F,"Togetic 37, Steelix 36, Alolan Grimer 37, Chesnaught 36","Togetic 44, Steelix 43","Species, Level, Item, Moves"
+219,Grunt,Team Rocket HQ › Team Rocket Headquarters B2F,"Wigglytuff 37, Bisharp 42, Glimmet 34, Primeape 37, Centskorch 35","Wigglytuff 39, Bisharp 40, Annihilape 39, Centskorch 39, Glimmora 38","Species, Level, Item, Moves"
+220,Grunt,Team Rocket HQ › Team Rocket Headquarters B2F,"Furret 36, Munchlax 38, Golett 40, Nidoking 36, Roserade 35","Furret 40, Munchlax 41, Nidoking 39, Golett 41, Roserade 41","Species, Level, Item, Moves"
+221,Juno,Route 35,"Togetic 25, Clodsire 25, Alolan Meowth 25, Yamask 25, Pawniard 25",,Empty in preview
+222,Grunt,Team Rocket HQ › Team Rocket Headquarters B3F,"Persian 36, Chatot 37, Galarian Yamask 42, Arboliva 35, Basculin (Blue Striped) 35","Persian 39, Chatot 43, Runerigus 40, Arboliva 40, Basculin (Blue Striped) 44","Species, Level, Item, Moves"
+223,Grunt,Team Rocket HQ › Team Rocket Headquarters B1F,"Clodsire 36, Graveler 38, Nidoqueen 36, Stoutland 36","Clodsire 42, Graveler 38, Nidoqueen 41, Stoutland 40","Level, Item, Moves"
+224,Grunt,Team Rocket HQ › Team Rocket Headquarters B1F,"Zoroark 36, Ursaring 35, Blissey 37, Slaking 38, Vikavolt 36, Grapploct 36","Slaking 40, Weezing 45, Zoroark 40, Hisuian Zoroark 40, Ursaring 39, Grapploct 39","Species, Level, Item, Moves"
+225,Hazel,Ice Path,"Tauros 37, Stoutland 38, Toxtricity 39, Dubwool 37, Hattrem 38, Carnivine 38",,Empty in preview
+226,Mickey,Route 43,"Ribombee 36, Furfrou 37, Stantler 35, Lycanroc (Midnight) 35, Sharpedo 35","Ribombee 40, Furfrou 40, Stantler 37, Lycanroc (Midnight) 40, Sharpedo 38","Level, Item, Moves"
+227,Grunt,Goldenrod City › Goldenrod Tunnel Warehouse,"Excadrill 37, Kecleon 37, Blissey 38, Claydol 38, Krokorok 38","Kecleon 43, Blissey 44, Claydol 44, Krookodile 44, Excadrill 45","Species, Level, Item, Moves"
+228,Grunt,Goldenrod City › Goldenrod Tunnel B2F,"Aromatisse 38, Dunsparce 38, Squawkbily 38, Pupitar 38, Mienfoo 37, Mismagius 38","Aromatisse 45, Dunsparce 45, Squawkbily 45, Pupitar 45, Mienshao 45","Species, Level, Item, Moves"
+229,Liora,Route 42,"Vullaby 36, Gimmighoul 36, Arbok 33, Tinkatuff 36, Sableye 34",,Empty in preview
+230,Franklin,Saffron City › Saffron Gym,"Vanilluxe 63, Grumpig 68, Bronzong 63, Farigiraf 64, Jynx 68, Chimecho 62","Vanilluxe 72, Grumpig 77, Bronzong 72, Farigiraf 73, Jynx 77, Chimecho 71",Level
+231,Edward,S.S. Aqua › S.S. Aqua 1F Southeast Rooms,"Gothitelle 52, Delphox 51, Beheeyem 54, Darmanitan 54, Emboar 50","Gothitelle 64, Delphox 63, Beheeyem 66, Darmanitan 66, Emboar 62",Level
+232,Vincent,Vermilion City › Vermilion Gym,"Arctozolt 61, Alolan Raichu 62, Electivire 61, Alolan Golem 63, Plusle 65, Raichu 62","Arctozolt 69, Alolan Raichu 70, Electivire 69, Alolan Golem 71, Plusle 73, Raichu 70",Level
+233,Eric,Goldenrod Tunnel › Goldenrod Tunnel B1F,"Trubbish 22, Aron 23, Honedge 23, Oinkologne (Female) 23, Roggenrola 23","Inkay 29, Tynamo 28, Chinchou 26, Electrike 25","Species, Level, Item, Moves"
+234,Eoin,Route 9,"Tyranitar 63, Rhyperior 66, Torterra 65, Dudunspars 68, Shuckle 66, Aerodactyl 64","Tyranitar 71, Rhyperior 74, Torterra 73, Dudunspars 76, Shuckle 74, Aerodactyl 72",Level
+235,Noland,S.S. Aqua › S.S. Aqua 1F Southwest Rooms,"Gigalith 52, Kleavor 53, Probopass 54, Carbink 53, Lycanroc (Dusk) 55, Aggron 50","Gigalith 64, Kleavor 65, Probopass 66, Carbink 65, Lycanroc (Dusk) 67, Aggron 62",Level
+236,Shaye,S.S. Aqua › S.S. Aqua 1F Southwest Rooms,"Vikavolt 52, Dusknoir 53, Gothitelle 54, Goodra 52, Ampharos 51","Vikavolt 63, Dusknoir 64, Gothitelle 65, Goodra 63, Ampharos 62",Level
+237,Carol,S.S. Aqua › S.S. Aqua 1F Southwest Rooms,"Nidoqueen 56, Nidoking 56, Hydrapple 52, Hatterene 52, Spiritomb 56","Hydrapple 59, Spiritomb 63, Nidoqueen 63, Nidoking 63, Hatterene 59, Tinkaton 61","Species, Level, Item, Moves"
+238,Stanly,S.S. Aqua › S.S. Aqua 1F Southeast Rooms,"Crawdaunt 56, Seaking 56, Omastar 56, Wishiwashi 53","Crawdaunt 66, Seaking 66, Omastar 66, Wishiwashi 63","Level, Item, Moves"
+239,Jeff,S.S. Aqua › S.S. Aqua B1F,"Pelipper 55, Ludicolo 54, Wailord 55, Cloyster 54, Seismitoad 54, Swampert 52","Pelipper 65, Ludicolo 64, Wailord 65, Cloyster 64, Seismitoad 64, Swampert 62",Level
+240,Garrett,S.S. Aqua › S.S. Aqua B1F,"Inteleon 54, Samurott 54, Kingdra 53, Slowking 55, Greninja 52","Inteleon 65, Samurott 65, Kingdra 64, Slowking 66, Greninja 63","Level, Item, Moves"
+241,Kenneth,S.S. Aqua › S.S. Aqua B1F,"Rotom (Wash) 53, Gorebyss 56, Dracovish 54, Floatzel 55, Sharpedo 53","Rotom (Wash) 64, Gorebyss 67, Dracovish 65, Floatzel 66, Sharpedo 64","Level, Item, Moves"
+242,Fritz,S.S. Aqua › S.S. Aqua B1F,"Mudsdale 55, Dusknoir 54, Copperajah 54, Hisuian Decidueye 54, Pyroar 53","Dusknoir 64, Copperajah 64, Hisuian Decidueye 64, Pyroar 63","Species, Level, Item, Moves"
+244,Lance,Pokémon League › Pokémon League Lance Room,"Kingdra 64, Garchomp 64, Baxcalibur 64, Hydrapple 64, Archaludon 64, Dragonite 65","Kingdra 69, Garchomp 69, Baxcalibur 69, Hydrapple 69, Archaludon 69, Dragonite 70",Level
+245,Will,Pokémon League › Pokémon League Will Room,"Slowking 60, Bronzong 60, Armarouge 60, Gallade 60, Hatterene 60, Gardevoir 61","Slowking 62, Bronzong 62, Armarouge 62, Gallade 62, Hatterene 62, Gardevoir 63","Level, Item"
+246,Karen,Pokémon League › Pokémon League Karen Room,"Umbreon 63, Greninja 63, RoarinMoon 63, Iron Neck 63, Kingambit 63, Tyranitar 64","Incineroar 67, Umbreon 67, Greninja 67, Hydreigon 67, Kingambit 67, Tyranitar 68","Species, Level, Item, Moves"
+247,Koga,Pokémon League › Pokémon League Koga Room,"Naganadel 61, Sneasler 61, Drapion 61, Toxtricity 61, Iron Moth 61, Venusaur 62","Sneasler 64, Toxtricity 64, Tentacruel 64, Drapion 64, Muk 64, Scolipede 65","Species, Level, Item, Moves"
+248,Ed,Route 2 › Route 2 East,"Scolipede 78, Rabsca 78, Centskorch 79, Frosmoth 80, Vespiquen 80, Golisopod 75","Scolipede 80, Rabsca 80, Centskorch 81, Frosmoth 82, Vespiquen 82, Golisopod 77",Level
+249,Don,Route 30,"Kricketot 6, Wurmple 6, Blipbug 6, Scatterbug 6, Weedle 6","Kricketot 6, Wurmple 6, Caterpie 6, Scatterbug 6, Weedle 6","Species, Item, Moves"
+251,Nob,Cianwood City › Cianwood Gym,"Pignite 35, Machoke 34, Gurdurr 34, Sneasler 32, Pawmo 34","Machoke 35, Gurdurr 35, Sneasler 34, Pawmo 35","Species, Level, Item, Moves"
+252,Harold,Route 19,"Samurott 84, Tentacruel 82, Clawitzer 82, Dondozo 82, Gastrodon 84, Barbaracle 80","Samurott 86, Tentacruel 84, Clawitzer 84, Dondozo 84, Gastrodon 86, Barbaracle 82",Level
+253,Brock,Pewter City › Pewter Gym,"Gigalith 82, IronThorns 82, Rhyperior 82, Hisuian Arcanine 82, Kleavor 82, Tyranitar 82","Gigalith 82, IronThorns 82, Rhyperior 82, Hisuian Arcanine 82, Kleavor 82, Tyranitar 84","Level, Moves"
+254,Misty,Cerulean City › Cerulean Gym,"Politoed 76, Palafin 76, Kingdra 76, Primarina 76, Lapras 76, Gyarados 76","Politoed 76, Palafin 76, Kingdra 76, Primarina 76, Lapras 76, Gyarados 78","Level, Item, Moves"
+255,Lt. Surge,Vermilion City › Vermilion Gym,"Magnezone 72, Jolteon 72, Pawmot 72, Luxray 72, Electivire 72, Raichu 72","Magnezone 72, Jolteon 72, Pawmot 72, Luxray 72, Electivire 72, Raichu 74","Level, Item, Moves"
+256,Erika,Celadon City › Celadon Gym,"Rillaboom 78, Serperior 78, Tangrowth 78, Leafeon 78, Tsareena 78, Scovillain 78","Rillaboom 78, Serperior 78, Tangrowth 78, Leafeon 78, Tsareena 78, Scovillain 80","Level, Item, Moves"
+257,Janine,Fuchsia City › Fuchsia Gym,"Toxapex 80, Overqwil 80, Revavroom 80, Venusaur 80, Sneasler 80, Glimmora 80","Toxapex 80, Overqwil 80, Revavroom 80, Venusaur 80, Sneasler 80, Glimmora 82","Level, Moves"
+258,Sabrina,Saffron City › Saffron Gym,"ScreamTail 74, Espeon 74, Galarian Slowbro 74, Gallade 74, Hatterene 74, Metagross 74","Gallade 74, ScreamTail 74, Espeon 74, Galarian Slowbro 74, Hatterene 74, Metagross 76","Species, Level, Item, Moves"
+259,Blaine,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Torkoal 84, Arcanine 84, Chandelure 84, Volcarona 84, Blaziken 84, Charizard 84","Torkoal 84, Arcanine 84, Chandelure 84, Volcarona 84, Blaziken 84, Charizard 86","Level, Moves"
+260,Red,Mt. Silver Cave › Mount Silver Cave Summit,"Greninja (Battle Bond) 98, Snorlax 98, Venusaur 98, Blastoise 98, Charizard 98, Pikachu (Partner) 100","Mew 100, Snorlax 100, Venusaur 100, Blastoise 100, Charizard 100, Pikachu 100","Species, Level, Item, Moves"
+261,Blue,Viridian Gym,"Exeggutor 86, Arcanine 86, Rhyperior 86, Gyarados 86, Machamp 86, Pidgeot 86","Exeggutor 86, Arcanine 86, Rhyperior 86, Gyarados 86, Machamp 86, Pidgeot 88","Level, Item, Moves"
+262,Mickey,Mt. Mortar › Mount Mortar 1F Back,"Shuppet 36, Porygon2 34, Greedent 35, Sandslash 34","Porygon2 39, Greedent 39, Sandslash 39, Banette 40","Species, Level, Item, Moves"
+263,Silver,Burned Tower 1F,"Magby 26, Togetic 26, Kirlia 26, Rhyhorn 26, Grovyle 28","Flaaffy 27, Galarian Corsola 28, Magby 27, Togetic 28, Stantler 27, Bayleef 29","Species, Level, Item, Moves"
+264,Silver,Victory Road › Victory Road 3F,"Togekiss 48, Magmortar 48, Rhyperior 48, Kingambit 48, Gallade 48, Sceptile 50","Ampharos 59, Cursola 59, Magmortar 59, Togekiss 59, Wyrdeer 59, Meganium 60","Species, Level, Item, Moves"
+265,Silver,,Treecko 5,Chikorita 7,"Species, Level, Moves"
+266,Silver,Azalea,"Ralts 18, Gastly 18, Teddiursa 18, Combusken 20","Aipom 20, Skiploom 21, Horsea 21, Teddiursa 21, Scyther 21, Quilava 22","Species, Level, Item, Moves"
+267,Silver,Burned Tower 1F,"Teddiursa 26, Kirlia 26, Haunter 26, Spheal 26, Combusken 28","Aipom 27, Skiploom 25, Seadra 27, Teddiursa 28, Scyther 27, Quilava 29","Species, Level, Item, Moves"
+268,Silver,Victory Road › Victory Road 3F,"Gardevoir 48, Ursaluna (Bloodmoon) 48, Walrein 48, Gengar 48, Archaludon 48, Blaziken 50","Ambipom 58, Jumpluff 59, Kingdra 58, Ursaluna 59, Scizor 58, Hisuian Typhlosion 60","Species, Level, Item, Moves"
+269,Silver,Azalea,"Elekid 18, Galarian Zigzagoon 18, Salandit 18, Marshtomp 20","Elekid 20, Zubat 21, Porygon 20, Houndour 21, Gloom 21, Croconaw 22","Species, Level, Item, Moves"
+270,Silver,Burned Tower 1F,"Elekid 26, Galarian Linoone 26, Salandit 27, Honedge 26, Marshtomp 28","Elekid 28, Golbat 29, Porygon 28, Houndoom 29, Gloom 28, Croconaw 29","Species, Level, Item, Moves"
+271,Silver,Goldenrod Tunnel B2F,"Electabuzz 36, Galarian Linoone 36, Salazzle 36, Doublade 36, Iron Valor 36, Swampert 38","Electivire 45, Crobat 45, Porygon-Z 44, Houndoom 45, Bellossom 44, Feraligatr 46","Species, Level, Item, Moves"
+272,Silver,Victory Road › Victory Road 3F,"Electivire 48, Obstagoon 48, Salazzle 48, Aegislash 48, Iron Valor 48, Swampert 50","Electivire 58, Crobat 59, Porygon-Z 58, Houndoom 59, Bellossom 58, Feraligatr 60","Species, Level, Item, Moves"
+273,Mickey,Route 41,"Wailmer 34, Wishiwashi 30, Azumarill 32, Omanyte 38",,Empty in preview
+279,Joey,Route 30,"Raticate 24, Alolan Raticate 24, Bibarel 24, Diggersby 24, Herdier 25, Pidgeotto 25","Raticate 24, Alolan Raticate 24, Bibarel 24, Herdier 25","Species, Level, Item, Moves"
+281,Richard,Burned Tower › Burned Tower 1F,"Alolan Diglett 25, Combusken 26, Carkol 26, Pansear 26, Houndour 23, Darumaka 25","Vulpix 29, Simisear 29, Darumaka 29, Houndoom 29","Species, Level, Item, Moves"
+282,Ned,Burned Tower › Burned Tower 1F,"Vulpix 28, Nidorino 26, Torracat 26, Sizzlipede 27, Flechinder 27, Charcadet 31","Vulpix 30, Centskorch 30, Magmar 30, Carkol 30","Species, Level, Item, Moves"
+283,Orson,Goldenrod City › Goldenrod Tunnel B2F,"Charizard 36, Volbeat 35, Cherrim 36, Tinkaton 38, Magneton 36, Stantler 37","Cherrim 44, Tinkaton 46, Magneton 44, Wyrdeer 45","Species, Level, Item, Moves"
+284,Corey,S.S. Aqua › S.S. Aqua 1F Southeast Rooms,"Spiritomb 56, Flygon 55, Druddigon 56, Scizor 54","Spiritomb 66, Flygon 65, Druddigon 66, Scizor 64",Level
+285,Silver,Mount Moon,"Togekiss 76, Magmortar 76, Rhyperior 76, Kingambit 76, Gallade 76, Sceptile 78","Ampharos 80, Cursola 81, Magmortar 80, Togekiss 81, Wyrdeer 80, Meganium 82","Species, Level, Item, Moves"
+286,Silver,Mount Moon,"Gardevoir 76, Ursaluna 76, Walrein 76, Gengar 76, Archaludon 76, Blaziken 78","Ambipom 80, Jumpluff 81, Kingdra 80, Ursaluna 81, Scizor 80, Hisuian Typhlosion 82","Species, Level, Item, Moves"
+287,Silver,Mount Moon,"Electivire 76, Obstagoon 76, Salazzle 76, Aegislash 76, Iron Valor 76, Swampert 78","Electivire 80, Crobat 81, Porygon-Z 80, Houndoom 81, Bellossom 80, Feraligatr 82","Species, Level, Item, Moves"
+288,Silver,Goldenrod Tunnel B2F,"Togekiss 36, Magmar 36, Rhydon 36, Bisharp 36, Gallade 36, Sceptile 38","Ampharos 44, Cursola 45, Magmortar 45, Togekiss 45, Wyrdeer 44, Meganium 46","Species, Level, Item, Moves"
+289,Silver,Goldenrod Tunnel B2F,"Gardevoir 36, Ursaring 36, Haunter 36, Sealeo 36, Duraludon 36, Blaziken 38","Ambipom 44, Jumpluff 45, Kingdra 45, Ursaluna 45, Scizor 44, Hisuian Typhlosion 46","Species, Level, Item, Moves"
+290,Li,Sprout Tower › Sprout Tower 3F,"Klink 10, Grubbin 11, Mankey 11, Milcery 11, Hoothoot 11, Eevee 12","Alolan Vulpix 14, Sprigatito 14, Tandemaus 14, Fidough 14, Eevee 15, Bellsprout 15","Species, Level, Item, Moves"
+291,Debbie,Route 19,"Pelipper 85, Huntail 85, Baraskewda 83, Araquanid 82, Inteleon 83, Gyarados 81","Pelipper 87, Huntail 87, Baraskewda 85, Araquanid 84, Inteleon 85, Gyarados 83",Level
+292,Briar,Route 41,"Quaxwell 35, Dewott 35, Kabuto 39, Tirtouga 36",,Empty in preview
+293,Nicole,Route 20,"Starmie 80, Bibarel 82, Cloyster 80, Araquanid 79, Tatsugiri 78, Golisopod 76","Starmie 83, Bibarel 85, Cloyster 83, Araquanid 82, Tatsugiri 81, Golisopod 79",Level
+294,Lori,Route 20,"Tentacruel 80, Basclegion (Female) 78, Dondozo 81, Jellicent 80, Golduck 80, Starmie 79","Tentacruel 81, Basclegion (Female) 79, Dondozo 82, Jellicent 81, Golduck 81, Starmie 80",Level
+295,Cleo,Route 40,"Wishiwashi 32, Tentacruel 32, Tirtouga 36",,Empty in preview
+296,Nikki,Route 21,"Pelipper 82, Palafin 80, Omastar 82, Kabutops 82, Seaking 82, Tatsugiri 78","Pelipper 83, Palafin 81, Omastar 83, Kabutops 83, Seaking 83, Tatsugiri 79",Level
+297,Diana,Cerulean City › Cerulean Gym,"Politoed 66, Swampert 65, Empoleon 66, Milotic 65, Castform 72, Greninja 66","Politoed 76, Swampert 75, Empoleon 76, Milotic 75, Castform 82, Greninja 76",Level
+298,Briana,Cerulean City › Cerulean Gym,"Wugtrio 70, Golisopod 64, Walrein 64, Quaquaval 66, Dondozo 64, Blastoise 66","Wugtrio 80, Golisopod 74, Walrein 74, Quaquaval 76, Dondozo 74, Blastoise 76",Level
+299,Hank,Route 4,"Talonflame 80, Decidueye 79, Swoobat 80, Jumpluff 81, Milotic 76, Falinks 76","Talonflame 82, Decidueye 81, Swoobat 82, Jumpluff 83, Milotic 78, Falinks 78",Level
+300,Roy,Route 14,"Noivern 74, Jumpluff 78, Staraptor 73, Corviknite 73, Oricorio (Pau) 76, Pidgeot 74","Noivern 78, Jumpluff 82, Staraptor 77, Corviknite 77, Oricorio (Pau) 80, Pidgeot 79","Level, Moves"
+301,Boris,Route 18,"Xatu 74, Swoobat 75, Corviknite 71, Decidueye 71, Oricorio (Sensu) 73, Hawlucha 72","Xatu 79, Swoobat 80, Corviknite 76, Decidueye 76, Oricorio (Sensu) 78, Hawlucha 77",Level
+302,Bob,Route 18,"Talonflame 74, Gliscor 74, Corviknite 72, Toucannon 72, Mandibuzz 72, Staraptor 69","Talonflame 81, Gliscor 81, Corviknite 79, Toucannon 79, Mandibuzz 79, Staraptor 76",Level
+304,Nessa,Victory Road,"Hisuian Zoroark 49, Dachsbun 48, Lickilicky 47, Slurpuff 48, Dragalge 46",,Empty in preview
+305,Owen,Victory Road,"Heliolisk 46, Pyroar 46, Toedscruel 46, Ambipom 46, Meganium 46",,Empty in preview
+306,Phoebe,Route 45,"Purugly 43, Porygon2 42, Grafaiai 43, Hisuian Lilligant 43, Clefable 42",,Empty in preview
+307,Ronan,Victory Road,"Magcargo 50, Gigalith 49, Simisear 49, Zweilous 49, Scovillain 48",,Empty in preview
+308,Jerry,Pewter City › Pewter Gym,"Tyranitar 74, Hisuian Avalugg 78, Tyrantrum 77, Coalossal 78, Rampardos 77, Aggron 75","Tyranitar 79, Hisuian Avalugg 83, Tyrantrum 82, Coalossal 83, Rampardos 82, Aggron 80",Level
+309,Dwayne,Route 8,"Krookodile 61, Salazzle 64, Roserade 65, Rotom (Mow) 61, Victreebel 61","Krookodile 72, Salazzle 75, Roserade 76, Rotom (Mow) 72, Victreebel 72","Level, Item, Moves"
+310,Harris,Route 8,"Sableye 65, Scrafty 61, Toxicroak 61, Salazzle 62, Malamar 61","Sableye 76, Scrafty 72, Toxicroak 72, Salazzle 73, Malamar 72",Level
+311,Zeke,Route 8,"Zoroark 62, Alolan Persian 68, Obstagoon 63, Alolan Raticate 68, Weavile 64, Sableye 63","Zoroark 71, Alolan Persian 77, Obstagoon 72, Alolan Raticate 77, Weavile 73, Sableye 72",Level
+312,Charles,Route 18,"Liepard 73, Mewscarada 70, Scyther 72, Mienshao 69, Kingambit 71, Sceptile 70","Liepard 80, Mewscarada 77, Scyther 79, Mienshao 76, Kingambit 78, Sceptile 77",Level
+313,Reese,Route 17,"Skuntank 71, Cacturne 72, Pangoro 70, Toxtricity 70, Tauros (Aqua) 68, Scovillain 69","Skuntank 78, Cacturne 79, Pangoro 77, Toxtricity 77, Tauros (Aqua) 75, Scovillain 76",Level
+314,Joel,Route 17,"Galarian Slowbro 71, Alolan Muk 69, Krookodile 69, Crobat 74, Tauros (Blaze) 68, Golurk 67","Galarian Slowbro 79, Alolan Muk 77, Krookodile 77, Crobat 82, Tauros (Blaze) 76, Golurk 75",Level
+315,Glenn,Route 17,"Thievul 74, Toxtricity 73, Hisuian Samurott 70, Sylveon 69, Lycanroc (Midnight) 71, Scrafty 69","Thievul 81, Toxtricity 80, Hisuian Samurott 77, Sylveon 76, Lycanroc (Midnight) 78, Scrafty 76",Level
+316,Herman,Route 11,"Farigiraf 76, Gothitelle 76, Reuniclus 76, Mr. Rime 77, Exeggutor 78, Chimecho 75","Farigiraf 80, Gothitelle 80, Reuniclus 80, Mr. Rime 81, Exeggutor 82, Chimecho 79",Level
+317,Fidel,Route 11,"Gothitelle 77, Mr. Rime 77, Espeon 76, Gallade 76, Galarian Rapidash 78, Metagross 74","Gothitelle 81, Mr. Rime 81, Espeon 80, Gallade 80, Galarian Rapidash 82, Metagross 78",Level
+318,Burt,Route 3,"Torkoal 77, Hisuian Typhlosion 77, Heatmor 77, Turtonator 77, Tauros (Blaze) 78, Emboar 75","Torkoal 80, Hisuian Typhlosion 80, Heatmor 80, Turtonator 80, Tauros (Blaze) 81, Emboar 78",Level
+319,Bill,Union Cave › Union Cave 1F,"Rolycoly 17, Shroodle 16, Croagunk 17, Litleo 17, Charmeleon 17","Vulpix 19, Pansear 19, Cranidos 19, Gible 19","Species, Level, Item, Moves"
+320,Martin,Route 12,"Rotom (Wash) 77, Veluza 80, Cloyster 76, Poliwrath 77, Primarina 76, Tatsugiri 74","Rotom (Wash) 81, Veluza 84, Cloyster 80, Poliwrath 81, Primarina 80, Tatsugiri 78",Level
+321,Stephen,Route 12,"Lanturn 79, Vaporeon 77, Basclegion (Female) 75, Dondozo 74, Wailord 82, Sharpedo 75","Lanturn 83, Vaporeon 81, Basclegion (Female) 79, Dondozo 78, Wailord 86, Sharpedo 79",Level
+322,Barney,Route 12,"Politoed 79, Carracosta 79, Huntail 79, Tauros (Aqua) 77, Kingdra 77, Gyarados 76","Politoed 81, Carracosta 81, Huntail 81, Tauros (Aqua) 79, Kingdra 79, Gyarados 78",Level
+326,Jo & Zoe,Celadon City › Celadon Gym,"Rillaboom 64, Serperior 66, Sceptile 66, Rotom (Mow) 66, Gogoat 66, Meganium 66","Rillaboom 74, Serperior 76, Sceptile 76, Rotom (Mow) 76, Gogoat 76, Meganium 76",Level
+327,Danny,Route 1,"Luxray 78, Arboliva 78, Togekiss 77, Exploud 78, Arctozolt 77, Alakazam 77","Luxray 79, Arboliva 79, Togekiss 78, Exploud 79, Arctozolt 78, Alakazam 78",Level
+328,Tommy,Route 15,"Hisuian Zoroark 74, Mr. Rime 74, Beheeyem 76, Furret 78, Reuniclus 74, Aggron 74","Hisuian Zoroark 76, Mr. Rime 76, Beheeyem 78, Furret 80, Reuniclus 76, Aggron 76",Level
+329,Dudley,Route 25,"Pincurchin 64, Togedemaru 64, Dedenne 64, Rotom (Frost) 64, Rotom (Fan) 64, Ampharos 64","Pincurchin 72, Togedemaru 72, Dedenne 72, Rotom (Frost) 72, Rotom (Fan) 72, Ampharos 72",Level
+330,Joe,Route 25,"Pawmot 65, Electrode 68, Decidueye 66, Mr. Mime 70, Raichu 65","Pawmot 74, Electrode 77, Decidueye 75, Mr. Mime 79, Raichu 74",Level
+331,Billy,Route 15,"Hisuian Zoroark 76, Sirfetch’d 75, Dudunspars 76, Miltank 76, Komala 77, Kangaskhan 73","Hisuian Zoroark 80, Sirfetch’d 79, Dudunspars 80, Miltank 80, Komala 81, Kangaskhan 77",Level
+332,Heidi,Route 9,"Magmortar 68, Shiftry 69, Wigglytuff 69, Tsareena 65, Persian 69, Clefable 63","Magmortar 78, Shiftry 79, Wigglytuff 79, Tsareena 75, Persian 79, Clefable 73",Level
+333,Edna,Route 9,"Alolan Exeggutor 69, Blissey 82, Hisuian Electrode 67, Rotom (Heat) 65, Azumarill 70, Gardevoir 64","Alolan Exeggutor 78, Blissey 91, Hisuian Electrode 76, Rotom (Heat) 74, Azumarill 79, Gardevoir 73",Level
+336,Tanya,Celadon City › Celadon Gym,"Tsareena 68, Breloom 71, Lilligant 71, Roserade 71, Arboliva 71, Victreebel 65","Tsareena 79, Breloom 82, Lilligant 82, Roserade 82, Arboliva 82, Victreebel 76","Level, Moves"
+337,Gregory,Vermilion City › Vermilion Gym,"Electrode 62, Ampharos 60, Luxray 62, Electivire 63, Oricorio (Pom Pom) 64, Manectric 60","Electrode 72, Ampharos 70, Luxray 72, Electivire 73, Oricorio (Pom Pom) 74, Manectric 70",Level
+338,Dorian,Route 38,"Vigoroth 26, Loudred 26, Tranquill 28, Spoink 28",,Empty in preview
+339,Wai,S.S. Aqua › S.S. Aqua B1F,"Conkeldurr 55, Hitmonchan 57, Pawmot 56, Kommo-o 54, Mismagius 57","Hitmonchan 64, Conkeldurr 62, Pawmot 63, Kommo-o 61, Mismagius 64","Species, Level, Item, Moves"
+340,Felix,Route 34,"Wooloo 21, Milcery 24, Fidough 21, Petilil 21, Happiny 22",,Empty in preview
+341,Mickey,Route 32,"Nidoran♀ 15, Spearow 15, Mime Jr. 15, Nidoran♂ 15, Toxel 15",,Empty in preview
+342,Piper,Route 34,"Hoothoot 19, Skitty 22, Cutiefly 23, Spritzee 20, Swirlix 20",,Empty in preview
+343,Hollis,Route 34,"Patrat 19, Oinkologne (Female) 21, Flabébé 18, Gossifleur 19, Chingling 22",,Empty in preview
+344,Mickey,Route 32,"Yungoos 15, Marill 16, Snubbull 16, Nidoran♀ 15, Budew 14, Turtwig 17",,Empty in preview
+345,Quinn,Route 32,"Smeargle 15, Slakoth 15, Tinkatink 17, Seel 16, Riolu 16",,Empty in preview
+346,Julia,Celadon City › Celadon Gym,"Jumpluff 73, Bramblgast 68, Lurantis 72, Scovillain 70, Bellossom 72, Venusaur 67","Jumpluff 82, Bramblgast 77, Lurantis 81, Scovillain 79, Bellossom 81, Venusaur 76",Level
+347,Mickey,Route 34,"Skiploom 21, Fomantis 18, Gossifleur 19, Spinda 21, Blitzle 22",,Empty in preview
+348,Robert,Route 10 › Route 10 South,"Golem 67, Armarouge 64, Rapidash 64, Hisuian Goodra 65, Comfey 64","Golem 76, Armarouge 73, Rapidash 73, Hisuian Goodra 74, Comfey 73",Level
+349,Joshua,Route 13,"Granbull 75, Grapploct 74, Turtonator 75, Tinkaton 74, Bombirdier 75, Starmie 75","Granbull 77, Grapploct 76, Turtonator 77, Tinkaton 76, Bombirdier 77, Starmie 77",Level
+351,Trevor,Route 14,"Tyranitar 75, Palossand 76, Archaludon 74, Mightyena 80, Carbink 76, Crabomnabl 75","Tyranitar 78, Palossand 79, Archaludon 77, Mightyena 83, Carbink 79, Crabomnabl 78",Level
+352,Georgia,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Fearow 58, Dachsbun 56, Druddigon 56, Ditto 60, Crabomnabl 55","Fearow 66, Dachsbun 64, Druddigon 64, Ditto 68, Crabomnabl 63","Level, Item, Moves"
+353,Grunt,Route 24,"Mismagius 68, Poltegeist 66, Gholdengo 65, Duraludon 65, Doublade 66, Banette 65","Mismagius 76, Poltegeist 74, Gholdengo 73, Duraludon 73, Doublade 74, Banette 73",Level
+354,Laura,Route 25,"Rillaboom 65, Dudunspars 65, Farigiraf 65, Appletun 65, Amoonguss 65, Chesnaught 65","Rillaboom 73, Dudunspars 73, Farigiraf 73, Appletun 73, Amoonguss 73, Chesnaught 73","Level, Moves"
+355,Shannon,Route 25,"Toedscruel 66, Exploud 68, Slaking 66, Ursaluna 66, Hitmontop 66, Lopunny 64","Toedscruel 75, Exploud 77, Slaking 75, Ursaluna 75, Hitmontop 75, Lopunny 73",Level
+356,Michelle,Celadon City › Celadon Gym,"Sunflora 74, Shiftry 72, Tsareena 71, Whimsicott 74, Ferrothorn 72, Chesnaught 67","Sunflora 83, Shiftry 81, Tsareena 80, Whimsicott 83, Ferrothorn 81, Chesnaught 76","Level, Item, Moves"
+357,Clarke,Route 9,"Orthworm 64, Mamoswine 64, Stonjorner 64, Flygon 64, Excadrill 63, Garchomp 63","Orthworm 73, Mamoswine 73, Stonjorner 73, Flygon 73, Excadrill 72, Garchomp 72",Level
+358,Kenny,Route 13,"Tyrantrum 75, Whiscash 80, Galarian Stunfisk 74, Cradily 74, Ursaluna (Bloodmoon) 73, Emboar 75","Tyrantrum 76, Whiscash 81, Galarian Stunfisk 75, Cradily 75, Ursaluna (Bloodmoon) 74, Emboar 76",Level
+359,Jim,Route 10 › Route 10 South,"Stunfisk 65, Palossand 63, Rampardos 65, Stoutland 63, Golurk 62","Stunfisk 75, Palossand 73, Rampardos 75, Stoutland 73, Golurk 72",Level
+361,Kevin,Route 25,"Hariyama 69, Haxorus 66, Breloom 70, Dudunspars 66, Snorlax 67, Chimecho 64","Hariyama 78, Haxorus 75, Breloom 79, Dudunspars 75, Snorlax 76, Chimecho 73",Level
+362,Quinn,Route 1,"Hippowdon 78, Eldegoss 80, Tyrantrum 78, Aurorus 78, Cetitan 78, Skarmory 78","Aurorus 78, Cetitan 78, Hippowdon 78, Tyrantrum 78, Skarmory 78","Species, Level, Item, Moves"
+363,Emma,Union Cave › Union Cave B2F,"Ariados 33, Marowak 34, Stantler 34, Mawile 33","Ariados 33, Marowak 34, Stantler 34, Mawile 33","Item, Moves"
+364,Sam,Route 8,"Perrserker 66, Durant 66, Orthworm 66, Lunatone 66, Indeedee 64, Scolipede 62","Perrserker 75, Durant 75, Orthworm 75, Lunatone 75, Indeedee 73, Scolipede 71",Level
+365,Tyrone,Route 8,"Probopass 63, Aegislash 63, Rotom (Heat) 63, Bronzong 63, Eelektross 63","Probopass 72, Aegislash 72, Rotom (Heat) 72, Bronzong 72, Eelektross 72","Level, Item, Moves"
+366,Pat,Route 25,"Probopass 69, Klinklang 67, Gholdengo 66, Wobbuffet 70, Dipplin 68, Medicham 65","Probopass 78, Klinklang 76, Gholdengo 75, Wobbuffet 79, Hydrapple 77, Medicham 74","Species, Level, Item"
+367,Shawn,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Arbok 56, Malamar 55, Reuniclus 56, Chimecho 54","Arbok 65, Malamar 64, Reuniclus 65, Chimecho 63",Level
+368,Rebecca,Saffron City › Saffron Gym,"Meowstic 65, Espeon 60, Reuniclus 62, Hatterene 61, Beheeyem 64, Gardevoir 62","Meowstic 74, Espeon 69, Reuniclus 71, Hatterene 70, Beheeyem 73, Gardevoir 71",Level
+369,Darcy,Saffron City › Saffron Gym,"Espathra 62, Hypno 63, Musharna 63, Galarian Slowbro 62, Alakazam 64, Gallade 62","Hypno 72, Espathra 71, Musharna 72, Galarian Slowbro 71, Gallade 71, Alakazam 73","Species, Level, Item, Moves"
+370,Jerome,Route 19,"Rotom (Wash) 81, Gorebyss 80, Seismitoad 83, Kingdra 82, Basclegion 82, Slowbro 81","Rotom (Wash) 84, Gorebyss 83, Seismitoad 86, Kingdra 85, Basclegion 85, Slowbro 84",Level
+371,Tucker,Route 19,"Tauros (Aqua) 83, Cloyster 82, Empoleon 79, Wishiwashi 80, Kingler 80, Golisopod 81","Tauros (Aqua) 85, Cloyster 84, Empoleon 81, Wishiwashi 82, Kingler 82, Golisopod 83",Level
+372,Uma,Route 40,"Tentacruel 33, Gastrodon (East Sea) 32, Wishiwashi 33",,Empty in preview
+373,Frankie,Route 20,"Kingler 80, Quaquaval 79, Gastrodon (East Sea) 77, Kabutops 79, Starmie 78, Greninja 78","Kingler 81, Quaquaval 80, Gastrodon (East Sea) 78, Kabutops 80, Starmie 79, Greninja 79",Level
+374,Tyson,Route 21,"Mantine 77, Quaquaval 77, Bruxish 77, Dondozo 77, Dracovish 77, Greninja 77","Mantine 79, Quaquaval 79, Bruxish 79, Dondozo 79, Dracovish 79, Greninja 79","Level, Item, Moves"
+375,Mickey,Route 40,"Slowking 35, Wartortle 35, Feraligatr 35",,Empty in preview
+376,Mickey,Route 41,"Goldeen 32, Mareanie 37, Sealeo 35, Kabuto 39",,Empty in preview
+378,Warren,Route 3,"Granbull 78, Exploud 78, Sylveon 78, Arboliva 80, Dustox 80, Barbaracle 76","Granbull 80, Exploud 80, Sylveon 80, Arboliva 82, Dustox 82, Barbaracle 78",Level
+379,Jimmy,Route 3,"Alolan Raticate 80, Grimmsnarl 78, Florges 78, Dubwool 80, Alolan Muk 78, Golurk 76","Alolan Raticate 82, Grimmsnarl 80, Florges 80, Dubwool 82, Alolan Muk 80, Golurk 78",Level
+380,Owen,Route 11,"Komala 79, Mimikyu 78, Tauros 77, Ursaluna (Bloodmoon) 76, Zangoose 80, Drampa 75","Komala 82, Mimikyu 81, Tauros 80, Ursaluna (Bloodmoon) 79, Zangoose 83, Drampa 78",Level
+381,Jason,Route 11,"Flygon 78, Primarina 77, Lunatone 80, Dhelmise 78, Scyther 80, Lopunny 75","Flygon 82, Primarina 81, Lunatone 84, Dhelmise 82, Scyther 84, Lopunny 79",Level
+382,Hillary,Route 15,"Alcremie 75, Zebstrika 75, Rhyperior 76, Aurorus 75, Glaceon 75, Glalie 74","Alcremie 78, Zebstrika 78, Rhyperior 79, Aurorus 78, Glaceon 78, Glalie 77",Level
+383,Peter,Route 32,"Swablu 16, Rowlet 16, Woobat 17, Natu 16, Piplup 15","Woobat 19, Natu 18, Wingull 18, Hoothoot 17","Species, Level, Item, Moves"
+384,Daniel,Union Cave › Union Cave 1F,"Hippopotas 16, Gible 17, Drilbur 17, Rolycoly 16, Litten 16","Nacli 19, Makuhita 19, Onix 19, Shieldon 19","Species, Level, Item, Moves"
+385,Dara & Dia,,"Diglett 15, Nickit 16, Cetoddle 15, Cufant 16",,Empty in preview
+386,Greg,Route 37,"Hatenna 30, Bronzor 28, Drowzee 25, Exeggcute 27, Solosis 31","Bronzor 28, Exeggcute 28, Solosis 31, Frigibax 29","Species, Level, Item, Moves"
+387,Amy & Mimi,,"Bergmite 9, Vanillite 9, Darumaka 10, Cubone 10, Grookey 10, Treecko 10",,Empty in preview
+388,Walt,Route 35,"Slugma 25, Toxel 26, Shroodle 25, Torracat 25, Cubone 25","Slugma 31, Charcadet 31, Trubbish 31, Pancham 31","Species, Level, Item, Moves"
+389,Nelson,Route 39,"Galarian Ponyta 28, Galarian Slowpoke 30, Jynx 30, Wobbuffet 30","Galarian Ponyta 35, Galarian Slowking 35, Jynx 35, Wobbuffet 35","Species, Level, Item, Moves"
+390,Ray,Union Cave › Union Cave 1F,"Vulpix 17, Tepig 16, Trapinch 17, Fennekin 15, Pawmi 17","Salandit 19, Crocalor 19, Clefairy 19, Numel 19","Species, Level, Item, Moves"
+391,Issac,Goldenrod Tunnel › Goldenrod Tunnel B1F,"Liepard 22, Cranidos 22, Sudowoodo 22, Cacnea 22, Diglett 22","Toedscool 29, Cacnea 29, Seadra 27, Cubone 27","Species, Level, Item, Moves"
+392,Donald,Goldenrod Tunnel › Goldenrod Tunnel B1F,"Zorua 22, Scraggy 23, Inkay 23, Fearow 23, Skitty 23","Zorua 27, Espurr 24, Blitzle 26, Timburr 24","Species, Level, Item, Moves"
+393,Teru,Goldenrod Tunnel › Goldenrod Tunnel B1F,"Smoochum 23, Ferroseed 24, Joltik 24, Grimer 23, Braixen 24","Ferroseed 28, Flittle 28, Helioptile 28, Meditite 28","Species, Level, Item, Moves"
+394,Kira,Route 32,"Finneon 15, Clauncher 16, Elgyem 17, Salandit 16, Phanpy 16, Larvitar 16",,Empty in preview
+395,Mark,Route 36,"Natu 24, Unown 28, Espurr 24, Duskull 27, Dolliv 26","Unown 30, Duskull 27, Spoink 30, Swoobat 29","Species, Level, Item, Moves"
+396,Horton,Vermilion City › Vermilion Gym,"Heliolisk 63, Zebstrika 60, Bellibolt 60, Rotom (Mow) 59, Dracozolt 60, Eelektross 58","Heliolisk 75, Zebstrika 72, Bellibolt 72, Rotom (Mow) 71, Dracozolt 72, Eelektross 70","Level, Item, Moves"
+397,Chad,Route 38,"Lokix 26, Swadloon 27, Spidops 27, Bronzor 30","Lokix 35, Morgrem 35, Magneton 33, Ledian 35","Species, Level, Item, Moves"
+398,Valerie,Route 38,"Quilladin 26, Grotle 27, Meowth 27, Bayleef 27","Dolliv 34, Lurantis 35, Klefki 35, Archen 35","Species, Level, Item, Moves"
+399,Lyle,S.S. Aqua › S.S. Aqua 1F Northeast Rooms,"Incineroar 55, Toxtricity 57, Magcargo 62, Swalot 58, Dragapult 56","Incineroar 63, Toxtricity 65, Magcargo 70, Swalot 66, Dragapult 64","Level, Item, Moves"
+400,Dana,Route 38,"Floragato 27, Dunsparce 27, Ditto 27, Braixen 27, Sawk 27","Dunsparce 34, Ditto 34, Sawk 34, Oricorio 34, Leavanny 34","Species, Level, Item, Moves"
+401,Alfred,Lighthouse › Olivine Lighthouse 2F,"Monferno 30, Raticate 28, Audino 28, Wormadam (Sandy) 29","Wormadam (Sandy) 36, Raticate 35, Audino 35","Species, Level, Item, Moves"
+402,Tiffany,Route 43,"Rillaboom 36, Wormadam 36, Emolga 36, Vigoroth 35","Wormadam 39, Emolga 39, Ursaring 39, Sawsbuck 40, Meowstic (Female) 39","Species, Level, Item, Moves"
+403,Spencer,Route 43,"Sudowoodo 37, Delphox 36, Castform 37, Zweilous 37","Pincurchin 40, Sudowoodo 40, Crustle 40, Galarian Stunfisk 40, Hisuian Sliggoo 40, Dusclops 40","Species, Level, Item, Moves"
+404,Grunt,Team Rocket HQ › Team Rocket Headquarters B3F,"Gabite 38, Togetic 38, Piloswine 37, Greninja 36, Dipplin 36","Gabite 42, Togekiss 39, Mamoswine 42, Dipplin 39","Species, Level, Item, Moves"
+405,Phil,Route 44,"Emolga 40, Wobbuffet 39, Lunatone 40, Solrock 40, Musharna 39, Dusclops 40","Wobbuffet 45, Lunatone 46, Solrock 46, Musharna 45, Dusknoir 46","Species, Level, Item, Moves"
+406,Zach,Route 44,"Mightyena 40, Crawdaunt 41, Tatsugiri 41, Liepard 40, Toedscruel 41, Copperajah 41","Mightyena 45, Crawdaunt 46, Tatsugiri 46, Liepard 45, Toedscruel 46, Copperajah 46","Level, Item, Moves"
+407,Allen,Route 44,"Indeedee (Female) 39, Mr. Mime 39, Sawk 39, Coalossal 38, Poltegeist 39, Meowstic 38","Indeedee (Female) 47, Mr. Mime 47, Sawk 47, Sawk 47, Meowstic 47, Meowstic (Female) 46","Species, Level, Item, Moves"
+408,Cybil,Route 44,"Krokorok 39, Zangoose 39, Klefki 40, Perrserker 39, Sableye 39","Krookodile 47, Zangoose 47, Klefki 48, Perrserker 47, Sableye 47","Species, Level"
+409,Brandon,Route 34,"Cottonee 22, Psyduck 22, Seel 22, Galarian Darumaka 22, Wooloo 22","Cottonee 23, Psyduck 23, Swirlix 23, Smoochum 23, Wattrel 23","Species, Level, Item, Moves"
+410,Harry,Route 38,"Lanturn 30, Quagsire 27, Marshtomp 27, Azumarill 27, Chinchou 26, Basculin (White Striped) 28","Quagsire 36, Basclegion 32, Clauncher 35","Species, Level, Item, Moves"
+411,Vernon,Route 26,"Jynx 46, Claydol 47, Galarian Rapidash 46, Electabuzz 44, FluttrMane 44, Falinks 46","Jynx 57, Claydol 58, Galarian Rapidash 57, Electivire 55, FluttrMane 55, Falinks 57","Species, Level, Item, Moves"
+412,Eli,Route 27,"Bruxish 46, Veluza 47, Espathra 45, Oricorio (Pau) 46, Chimecho 44","Bruxish 60, Veluza 61, Espathra 59, Oricorio (Pau) 60, Chimecho 58",Level
+413,Scott,Route 26,"Lumineon 47, Alomomola 46, Octillery 48, Basclegion (Female) 47, Sharpedo 46","Lumineon 60, Alomomola 59, Octillery 61, Basclegion (Female) 60, Sharpedo 59",Level
+414,Jose,Route 27,"Unfezant 44, Fearow 44, Noctowl 45, Toucannon 44, Skarmory 44","Unfezant 58, Fearow 58, Noctowl 59, Toucannon 58, Skarmory 58","Level, Item, Moves"
+415,Jared,Saffron City › Saffron Gym,"Metagross 60, Slowking 63, Alakazam 63, Reuniclus 64, Meowstic 64","Metagross 68, Slowking 71, Alakazam 71, Reuniclus 72, Meowstic 72",Level
+416,Jo & Zoe,,"Golem 36, Beartic 37, Palafin 38, Doublade 36","Golem 40, Beartic 38, Palafin 38, Doublade 40","Level, Item"
+417,Jenn,Route 34,"Illumise 32, Alolan Dugtrio 32, Cubchoo 32","Alolan Dugtrio 35, Gothorita 35, Oricorio 35","Species, Level, Item, Moves"
+418,Bruno,Pokémon League › Pokémon League Bruno Room,"Hawlucha 62, Conkeldurr 62, Annihilape 62, Great Tusk 62, Mienshao 62, Lucario 63","Hawlucha 65, Conkeldurr 65, Annihilape 65, Great Tusk 65, Mienshao 65, Lucario 66","Level, Item, Moves"
+419,Ellen,Route 25,"Rillaboom 63, Serperior 63, Tsareena 63, Sinistcha 63, Chesnaught 64, Meganium 64","Rillaboom 73, Serperior 73, Tsareena 73, Sinistcha 73, Chesnaught 74, Meganium 74",Level
+420,Perry,Route 13,"Oricorio 80, Bombirdier 77, Unfezant 77, Toucannon 77, Archeops 78, Skarmory 76","Oricorio 82, Bombirdier 79, Unfezant 79, Toucannon 79, Archeops 80, Skarmory 78",Level
+421,Bret,Route 13,"Honchkrow 76, Talonflame 76, Ledian 84, Archeops 76, Rotom (Fan) 76, Salamence 74","Honchkrow 79, Talonflame 79, Ledian 87, Archeops 79, Rotom (Fan) 79, Salamence 77",Level
+422,Rodney,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Pincurchin 58, Alolan Raichu 57, Orbeetle 57, Galarian Rapidash 57, Claydol 58","Pincurchin 64, Alolan Raichu 63, Orbeetle 63, Galarian Rapidash 63, Claydol 64",Level
+423,Jeremy,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Simisage 58, Exploud 58, Rapidash 57, Chandelure 57, Banette 56","Simisage 66, Exploud 66, Rapidash 65, Chandelure 65, Banette 64",Level
+424,Colin,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Froslass 55, Alolan Marowak 59, Sylveon 57, Snorlax 57, Hisuian Braviary 57","Froslass 62, Alolan Marowak 66, Sylveon 64, Snorlax 64, Hisuian Braviary 64",Level
+425,Meg & Peg,S.S. Aqua › S.S. Aqua 1F Northwest Rooms,"Copperajah 59, Zebstrika 60, Krookodile 57, Beartic 57, Medicham 56, Aerodactyl 56","Copperajah 65, Zebstrika 66, Krookodile 63, Beartic 63, Medicham 62, Aerodactyl 62",Level
+426,Meg & Peg,,"Sandaconda 38, Onix 39, Obstagoon 40, Litwick 38","Sandaconda 38, Lampent 38, Steelix 40, Obstagoon 40","Species, Level, Item, Moves"
+427,Shirley,S.S. Aqua › S.S. Aqua B1F,"Sandslash 61, Kommo-o 57, Butterfree 67, Houndstone 61, Tyranitar 60","Sandslash 65, Kommo-o 64, Butterfree 71, Houndstone 65, Tyranitar 64","Level, Item, Moves"
+428,Nate,S.S. Aqua › S.S. Aqua B1F,"Mewscarada 58, Serperior 58, Leafeon 59, Porygon-Z 59, Meganium 56","Mewscarada 67, Serperior 67, Leafeon 68, Porygon-Z 68, Meganium 65","Level, Item, Moves"
+429,Ricky,S.S. Aqua › S.S. Aqua B1F,"Whimsicott 61, Shiinotic 63, Breloom 62, Wyrdeer 58, Audino 57","Whimsicott 69, Shiinotic 71, Breloom 70, Wyrdeer 66, Audino 65","Level, Item, Moves"
+434,Chad,Route 38,"Leavanny 50, Bronzong 50, Lokix 50, Spidops 50, Crustle 50, Golisopod 51","Leavanny 50, Bronzong 50, Lokix 50, Crustle 50, Golisopod 51","Species, Level, Item, Moves"
+438,Derek,Route 39,"Clefable 52, Pachirisu 52, Galarian Darumaka 52, Alolan Golem 52, Electrode 52, Metagross 53","Clefable 52, Pachirisu 52, Galarian Darmanitan 52, Alolan Golem 52, Electrode 52, Metagross 53","Species, Item"
+442,Greta,Route 35,"Petilil 27, Sunflora 25, Grovyle 25, Herdier 26, Tentacool 26",,Empty in preview
+443,Hana,Route 38,"Nuzleaf 28, Azumarill 27, Steenee 30, Impidimp 30",,Empty in preview
+462,Ralph,Route 32,"Crawdaunt 33, Pelipper 33, Finizen 33, Golduck 33, Poliwrath 33, Dragonair 34","Crawdaunt 33, Pelipper 33, Golduck 33, Poliwrath 33, Dragonair 34","Species, Level, Item, Moves"
+468,Ross,Team Rocket HQ › Team Rocket Headquarters B3F,"Pawmot 38, Togedemaru 39, Alolan Sandslash 39, Ampharos 37","Dachsbun 40, Hisuian Typhlosion 40, Coalossal 40, Magmar 40, Arctibax 40, Torkoal 40","Species, Level, Item, Moves"
+469,Mitch,Team Rocket HQ › Team Rocket Headquarters B3F,"Plusle 38, Minun 38, Pachirisu 38, Togedemaru 38","Plusle 42, Minun 42, Emolga 42, Pachirisu 42, Kilowatrel 41, Pawmot 41","Species, Level, Item, Moves"
+470,Gregg,Team Rocket HQ › Team Rocket Headquarters B1F,"Luxray 38, Hisuian Electrode 38, Vileplume 38, Perrserker 38","Vileplume 40, Luxray 40, Hisuian Electrode 42, Perrserker 43","Species, Level, Item, Moves"
+471,Garett,Radio Tower › Goldenrod Radio Tower 3F,"Klang 38, Galarian Mr. Mime 38, Nidoqueen 37, Rotom (Frost) 37, Manectric 37","Klinklang 44, Mr. Rime 44, Nidoqueen 43, Rotom (Frost) 43, Manectric 43","Species, Level"
+472,Trenton,Radio Tower › Goldenrod Radio Tower 4F,"Vikavolt 37, Indeedee 37, Grafaiai 37, Rotom (Mow) 37, Meowstic 37","Vikavolt 43, Indeedee 43, Grafaiai 43, Rotom (Mow) 43, Meowstic 43","Level, Item, Moves"
+473,Mickey,Route 38,"Ivysaur 28, Pincurchin 28, Nidorino 28, Beedrill 27",,Empty in preview
+474,Mickey,Route 43,"Lairon 37, Emolga 38, Togedemaru 38, Boltund 37",,Empty in preview
+475,Finn,Route 39,"Pikachu 30, Varoom 30, Alolan Persian 28, Hattrem 32",,Empty in preview
+476,Mickey,Route 42,"Zebstrika 33, Foongus 38, Perrserker 35, Alolan Dugtrio 35, Hisuian Sliggoo 35",,Empty in preview
+477,Mickey,Mt. Mortar › Mount Mortar 1F Back,"Heliolisk 35, Eelektrik 38, Venomoth 36, Boltund 35",,Empty in preview
+478,Ariana,Radio Tower › Goldenrod Radio Tower 5F,"Arbok 36, Honchkrow 36, Salazzle 36, Tsareena 36, Alakazam 38","Arbok 44, Honchkrow 44, Salazzle 44, Tsareena 44, Hisuian Arcanine 44, Golurk 45","Species, Level, Item, Moves"
+479,Ariana,Team Rocket HQ › Team Rocket Headquarters B2F,"Honchkrow 36, Salazzle 36, Absol 37","Honchkrow 40, Salazzle 40, Absol 41","Level, Item, Moves"
+480,Diana,Mahogany Town › Mahogany Gym Room 2,"Snover 38, Frosmoth 36, Froslass 36, Eiscue 36, Piloswine 36","Abomasnow 42, Piloswine 40, Frosmoth 40, Froslass 40, Eiscue 40","Species, Level, Item, Moves"
+481,Jill,Mahogany Town › Mahogany Gym Leader Room,"Alolan Ninetales 36, Alolan Sandslash 36, Jynx 36, Froslass 36, Frosmoth 36","Alolan Ninetales 40, Alolan Sandslash 40, Jynx 40, Froslass 40, Frosmoth 40","Level, Item, Moves"
+482,Deandre,Mahogany Town › Mahogany Gym Leader Room,"Aurorus 39, Delibird 37, Beartic 38, Alolan Sandslash 38","Aurorus 42, Delibird 40, Beartic 41, Alolan Sandslash 41","Level, Item, Moves"
+483,Patton,Mahogany Town › Mahogany Gym Room 2,"Vanillish 37, Eiscue 36, Arctibax 36, Galarian Darmanitan 36, Galarian Mr. Mime 36","Vanillish 39, Eiscue 40, Arctibax 40, Galarian Darmanitan 40, Galarian Mr. Mime 40","Level, Item, Moves"
+484,Gerardo,Mahogany Town › Mahogany Gym Leader Room,"Snover 38, Hisuian Avalugg 36, Cetoddle 39, Delibird 38, Arctibax 36","Abomasnow 42, Hisuian Avalugg 41, Cetitan 43, Arctibax 44","Species, Level, Item, Moves"
+485,Archer,Radio Tower › Goldenrod Radio Tower Observation Deck,"Weezing 36, Honchkrow 36, Alolan Persian 36, Crobat 36, Houndoom 38","Galarian Weezing 46, Gholdengo 46, Haxorus 46, Cryogonal 46, Tangrowth 46, Kangaskhan 47","Species, Level, Item, Moves"
+486,Proton,Slowpoke Well › Slowpoke Well B1F,"Zubat 17, Koffing 17, Houndour 17, Nuzleaf 17, Sableye 18","Zubat 19, Houndour 19, Nuzleaf 19, Ekans 19, Sableye 20","Species, Level, Item, Moves"
+487,Petrel,Radio Tower › Goldenrod Radio Tower 5F,"Raticate 36, Weezing 36, Skuntank 36, Varoom 39, Feraligatr 38","Shuckle 44, Nidoking 43, Aegislash 43, Gengar 44, Mudsdale 44, Scrafty 44","Species, Level, Item, Moves"
+488,Petrel,Team Rocket HQ › Team Rocket Headquarters B3F,"Raticate 35, Weezing 36, Golbat 36, Mabosstiff 36, Absol 37","Zoroark 41, Golisopod 41, Krookodile 41, Braviary 41, Copperajah 41, Chandelure 41","Species, Level, Item, Moves"
+489,Silver,Pokémon League › Pokémon League Entrance,"Togekiss 86, Magmortar 86, Rhyperior 86, Kingambit 86, Gallade 86, Sceptile 88","Ampharos 90, Cursola 91, Magmortar 90, Togekiss 91, Wyrdeer 90, Meganium 92","Species, Level, Item, Moves"
+490,Silver,Pokémon League › Pokémon League Entrance,"Walrein 86, Gardevoir 86, Ursaluna (Bloodmoon) 86, Gengar 86, Archaludon 86, Blaziken 88","Ambipom 90, Jumpluff 91, Kingdra 90, Ursaluna 91, Scizor 92, Hisuian Typhlosion 93","Species, Level, Item, Moves"
+491,Silver,Pokémon League › Pokémon League Entrance,"Electivire 86, Obstagoon 86, Salazzle 86, Aegislash 86, Iron Valor 86, Swampert 88","Electivire 90, Crobat 91, Porygon-Z 90, Houndoom 91, Bellossom 90, Feraligatr 92","Species, Level, Item, Moves"
+492,Alex,Route 13,"Vanilluxe 77, Cetitan 76, Emboar 76, Oranguru 76, Sudowoodo 80, Banette 76","Vanilluxe 79, Cetitan 78, Emboar 78, Oranguru 78, Sudowoodo 82, Banette 78",Level
+493,Edith,Ecruteak City › Ecruteak Gym,"Yamask 28, Galarian Corsola 29, Drifloon 27, Sandygast 28, Sableye 28","Yamask 30, Galarian Corsola 31, Drifblim 29, Sandygast 30, Sableye 30","Species, Level, Item, Moves"
+494,Georgina,Ecruteak City › Ecruteak Gym,"Hisuian Zorua 29, Pumpkaboo 29, Frillish 29, Dreepy 29, Litwick 29","Pumpkaboo 29, Dreepy 29, Litwick 30, Gimmighoul 30","Species, Level, Item, Moves"
+495,Boy,Cherrygrove,Treecko 5,Chikorita 7,"Species, Level, Moves"
+496,Boy,Cherrygrove,Torchic 5,Cyndaquil 7,"Species, Level, Moves"
+497,Boy,Cherrygrove,Mudkip 5,Totodile 7,"Species, Level, Moves"
+498,Eusine,Cianwood City,"Hypno 32, Haunter 32, Electrode 32, Carbink 32, Victreebel 34","Haunter 33, Excadrill 33, Carbink 33, Hypno 33, Orbeetle 33, Victreebel 35","Species, Level, Item, Moves"
+499,Grunt,Team Rocket HQ › Team Rocket Headquarters B2F,"Malamar 37, Coalossal 37, Venusaur 36","Malamar 40, Coalossal 40, Absol 41","Species, Level, Item, Moves"
+500,Kobe,Dragon’s Den,"Grumpig 43, Dracozolt 43, Poltegeist 43, Rhydon 43, Cursola 43, Tatsugiri 43","Grumpig 55, Dracozolt 55, Poltegeist 55, Rhyperior 55, Cursola 55, Tatsugiri 55","Species, Level, Item, Moves"
+501,Piper,Dragon’s Den,"Heatmor 46, Orthworm 46, Musharna 46, Espathra 46, Bisharp 46, Drampa 45","Heatmor 56, Orthworm 56, Musharna 56, Espathra 56, Kingambit 54, Drampa 55","Species, Level, Item, Moves"
+502,Clea & Gil,Dragon’s Den,"Appletun 45, Flapple 45, Sceptile 45, Ampharos 45","Appletun 56, Flapple 56, Oranguru 56, Sylveon 56, Sceptile 56, Ampharos 56","Species, Level, Item, Moves"
+504,Indigo,Route 45,"Unfezant (Female) 42, Leavanny 42, Vikavolt 43, Oinkologne (Female) 43, Kangaskhan 43",,Empty in preview
+506,Della,Ice Path,"Swellow 39, Boltund 39, Electabuzz 41, Greedent 38, Medicham 39",,Empty in preview
+508,Jorie,Route 44,"Arboliva 38, Alolan Graveler 37, Orbeetle 37, Smeargle 41, Crabomnabl 38",,Empty in preview
+511,Mickey,Victory Road,"Galvantula 47, Sawsbuck 47, Sandaconda 47, Centskorch 47, Glimmora 47",,Empty in preview
+514,Tessa,Route 45,"Ariados 46, Vespiquen 44, Drapion 45, Kleavor 44, Heracross 45",,Empty in preview
+516,Mabel,Victory Road,"Politoed 47, Dracovish 48, Seismitoad 48, Golduck 49, Feraligatr 48",,Empty in preview
+519,Mickey,Route 44,"Torterra 39, Furfrou 38, Morgrem 39, Chesnaught 38, Banette 38",,Empty in preview
+520,Gina,Route 34,"Simisage 84, Bramblgast 84, Tropius 84, Cherrim 84, BruteBonet 84, Scovillain 85","Simisage 84, Bramblgast 84, Tropius 84, Cherrim 84, BruteBonet 84, Scovillain 85","Item, Moves"
+521,Flora,Route 44,"Bouffalant 39, Oranguru 39, Trevenant 40, Xatu 39, Audino 39",,Empty in preview
+524,Gavin,Ice Path,"Wormadam (Sandy) 39, Lairon 38, Donphan 40, Coalossal 38, Camerupt 39",,Empty in preview
+526,Mickey,Route 45,"Turtonator 43, Lycanroc 43, Rampardos 43, Beheeyem 43, Lopunny 42",,Empty in preview
+529,Keira,Ice Path,"Gogoat 38, Carbink 39, Alolan Ninetales 40, Wigglytuff 38, Kangaskhan 39",,Empty in preview
+531,Mickey,Victory Road,"Klinklang 51, Amoonguss 53, Boltund 48, Dragapult 50, Altaria 48",,Empty in preview
+532,Yuki,Route 45,"Kricketune 45, Lokix 44, Durant 43, Leavanny 43, Pyroar 43",,Empty in preview
+533,Wayne,,"Shelmet 8, Sewaddle 9, Nincada 9, Pineco 9, Paras 9, Combee 9",,Empty in preview
+534,Kimberly,,"Sunkern 18, Servine 19, Rattata 20, Raboot 19",,Empty in preview
+535,Marigold,,"Cetoddle 15, Stunky 16, Unown 15, Shroomish 15",,Empty in preview
+536,Bertrand,,"Shiinotic 29, Cinccino 30, Dodrio 31, Delcatty 29","Cinccino 30, Delcatty 29","Species, Level, Item, Moves"
+537,Harrison,Mt. Mortar › Mount Mortar 1F Back,"Alolan Dugtrio 35, Flapple 34, Liepard 35, Lucario 34, Boldore 35","Gigalith 40, Flapple 39, Lucario 39","Species, Level, Item, Moves"
+538,Hugh,Mt. Mortar › Mount Mortar 2F,"Bisharp 39, Skuntank 36, Ferroseed 39, Alolan Dugtrio 36","Ferrothorn 40, Bisharp 39, Skuntank 40, Dipplin 39","Species, Level, Item, Moves"
+539,Markus,Mt. Mortar › Mount Mortar 1F Back,"Alolan Sandslash 35, Bellibolt 34, Elgyem 38, Chansey 33","Bellibolt 38, Alolan Sandslash 40, Blissey 42, Hawlucha 39","Species, Level, Item, Moves"
+542,Zelda,Ice Path,"Rillaboom 39, Gothorita 40, Grumpig 41, Sunflora 42, Hawlucha 40",,Empty in preview
+543,Avery,Ice Path,"Mismagius 40, Duosion 40, Shiftry 41, Houndstone 40, Gourgeist 40",,Empty in preview
+544,Blair,Route 44,"Cherrim 41, Hisuian Lilligant 39, Hypno 42, Eldegoss 43, Chimecho 41",,Empty in preview
+545,French,Route 1,"Tangrowth 76, Annihilape 76, Gogoat 77, Oinkologne 78, Leafeon 77, Banette 77","Tangrowth 77, Annihilape 77, Gogoat 78, Oinkologne 79, Leafeon 78, Banette 78",Level
+547,Bruce,Route 3,"Runerigus 76, Alolan Dugtrio 78, Hisuian Arcanine 76, Clodsire 76, Aggron 75","Runerigus 80, Alolan Dugtrio 82, Hisuian Arcanine 80, Clodsire 80, Aggron 79",Level
+548,Manford,Route 3,"Pawmot 75, Machamp 75, Conkeldurr 75, Hisuian Lilligant 75, Sirfetch’d 75, Delphox 75","Pawmot 78, Machamp 78, Conkeldurr 78, Hisuian Lilligant 78, Sirfetch’d 78, Delphox 78",Level
+549,Zac & Jen,Route 3,"Hydreigon 75, Flygon 75, Armarouge 75, Ceruledge 75, Gallade 75, Gardevoir 75","Hydreigon 78, Flygon 78, Armarouge 78, Ceruledge 78, Gallade 78, Gardevoir 78",Level
+550,Ander,Route 3,"Hisuian Decidueye 80, Sneasler 80, Scrafty 80, Pawmot 78, Annihilape 78, Blaziken 76","Hisuian Decidueye 82, Sneasler 82, Scrafty 82, Pawmot 80, Annihilape 80, Blaziken 78",Level
+551,Dwight,Route 3,"Solrock 78, Shuckle 76, Klawf 76, Lycanroc (Midnight) 78, Garganacl 78, Golurk 76","Solrock 78, Shuckle 76, Klawf 76, Lycanroc (Midnight) 78, Garganacl 78, Golurk 76","Item, Moves"
+552,Regis,Route 3,"Dubwool 76, Alcremie 76, Hippowdon 76, Grimmsnarl 76, Oranguru 76, Aerodactyl 76","Dubwool 78, Alcremie 78, Hippowdon 78, Grimmsnarl 78, Oranguru 78, Aerodactyl 78",Level
+553,Moe & Lulu,Route 8,"Perrserker 67, Darmanitan 67, Cryogonal 67, Wormadam (Sandy) 68, Falinks 62, Abomasnow 63","Perrserker 76, Darmanitan 76, Cryogonal 76, Wormadam (Sandy) 77, Falinks 71, Abomasnow 72",Level
+554,Milton,Route 8,"Slurpuff 66, Heliolisk 64, Alcremie 66, Dachsbun 66, Sawsbuck 63, Skarmory 61","Slurpuff 76, Heliolisk 74, Alcremie 76, Dachsbun 76, Sawsbuck 73, Skarmory 71","Level, Item, Moves"
+555,Justin,Route 12,"Talonflame 79, Mandibuzz 78, Corviknite 77, Gliscor 79, Staraptor 77, Altaria 75","Talonflame 83, Mandibuzz 82, Corviknite 81, Gliscor 83, Staraptor 81, Altaria 79",Level
+556,Gail,Route 12,"Drifblim 81, Tropius 81, Yanmega 79, Flamigo 79, Sigilyph 79, Salamence 74","Drifblim 85, Tropius 85, Yanmega 83, Flamigo 83, Sigilyph 83, Salamence 78",Level
+557,Vic & Tara,Route 12,"Toxtricity (Low Key) 76, Toxtricity 76, Dracozolt 76, Arctozolt 76, Raichu 76, Raichu 76","Toxtricity (Low Key) 78, Toxtricity 78, Dracozolt 78, Arctozolt 78, Raichu 78, Raichu 78","Level, Item, Moves"
+558,Kyler,Route 12,"Lapras 78, Floatzel 80, Lumineon 80, Clawitzer 78, Empoleon 78, Feraligatr 75","Lapras 81, Floatzel 83, Lumineon 83, Clawitzer 81, Empoleon 81, Feraligatr 78","Level, Item, Moves"
+559,Tim & Sue,Route 13,"Seismitoad 76, Vaporeon 76, Jolteon 76, Kilowatrel 76, Steelix 76, Delphox 76","Seismitoad 77, Vaporeon 77, Jolteon 77, Kilowatrel 77, Steelix 77, Delphox 77",Level
+560,Clark,Route 13,"Tyranitar 75, Garganacl 79, Tyrantrum 79, Cinderace 77, Lycanroc (Dusk) 81, Garchomp 76","Tyranitar 76, Garganacl 80, Tyrantrum 80, Cinderace 78, Lycanroc (Dusk) 82, Garchomp 77",Level
+561,Tanner,Route 13,"Donphan 80, Ursaluna 76, Stoutland 79, Snorlax 77, Bewear 80, Golurk 76","Donphan 82, Ursaluna 78, Stoutland 81, Snorlax 79, Bewear 82, Golurk 78",Level
+562,Piper,Route 13,"Delcatty 84, Mr. Mime 80, Wigglytuff 82, Galarian Rapidash 78, Comfey 82, Clefable 77","Delcatty 86, Mr. Mime 82, Wigglytuff 84, Galarian Rapidash 80, Comfey 84, Clefable 79",Level
+563,Ginger,Route 13,"Rotom (Heat) 77, Bellossom 79, Hisuian Electrode 81, Hisuian Decidueye 75, Dipplin 79, Scovillain 76","Rotom (Heat) 80, Bellossom 82, Hisuian Electrode 84, Hisuian Decidueye 78, Hydrapple 82, Scovillain 79","Species, Level, Item"
+564,Clarice,Route 14,"Incineroar 75, Cursola 76, Avalugg 77, Aegislash 75, Rotom (Frost) 76, Glalie 75","Incineroar 78, Cursola 79, Avalugg 80, Aegislash 78, Rotom (Frost) 79, Glalie 78",Level
+565,Josh,Route 14,"Butterfree 82, Hisuian Braviary 77, Toucannon 75, Sigilyph 77, Bombirdier 77, Staraptor 74","Butterfree 85, Hisuian Braviary 80, Toucannon 78, Sigilyph 80, Bombirdier 80, Staraptor 77",Level
+566,Connor,Route 14,"Rillaboom 76, Mewscarada 76, Electivire 75, Luxray 72, Passimian 75, Eelektross 74","Rillaboom 80, Mewscarada 80, Electivire 79, Luxray 76, Passimian 79, Eelektross 78",Level
+567,Torin,Route 14,"Pincurchin 76, Bellibolt 78, Hatterene 75, Armarouge 75, Alolan Raichu 76, Ampharos 75","Pincurchin 79, Bellibolt 81, Hatterene 78, Armarouge 78, Alolan Raichu 79, Ampharos 78",Level
+569,Kay & Tia,Route 15,"Braviary 74, Hisuian Braviary 74, Typhlosion 74, Hisuian Typhlosion 74, Meowstic (Female) 74, Meowstic 74","Braviary 78, Hisuian Braviary 78, Typhlosion 78, Hisuian Typhlosion 78, Meowstic (Female) 78, Meowstic 78",Level
+570,Boone,Route 15,"Gigalith 75, Hydreigon 72, Incineroar 74, Revavroom 74, Hisuian Avalugg 73, Aggron 72","Gigalith 80, Hydreigon 77, Incineroar 79, Revavroom 79, Hisuian Avalugg 78, Aggron 77",Level
+571,Eleanor,Route 15,"Ninetales 73, Cinderace 73, Skeledirge 73, Magmortar 75, Flareon 73, Chandelure 71","Ninetales 79, Cinderace 79, Skeledirge 79, Magmortar 81, Flareon 79, Chandelure 77",Level
+572,Dale,Route 17,"Skuntank 74, Drapion 72, Garbodor 73, Salazzle 75, Hisuian Qwilfish 72, Dragalge 68","Skuntank 82, Drapion 80, Garbodor 81, Salazzle 83, Hisuian Qwilfish 80, Dragalge 76",Level
+573,Jacob,Route 17,"Alolan Persian 72, Obstagoon 71, Ariados 73, Hitmonlee 72, Goodra 71, Absol 69","Alolan Persian 79, Obstagoon 78, Ariados 80, Hitmonlee 79, Goodra 78, Absol 76",Level
+574,Aiden,Route 17,"Amoonguss 71, Mabosstiff 69, Thievul 72, Venomoth 73, Lokix 73, Aerodactyl 67","Amoonguss 80, Mabosstiff 78, Thievul 81, Venomoth 82, Lokix 82, Aerodactyl 76","Level, Moves"
+575,Dan,Route 17,"Pangoro 70, Nidoqueen 70, Nidoking 70, Muk 70, Bouffalant 70, Scrafty 70","Pangoro 76, Nidoqueen 76, Nidoking 76, Muk 76, Bouffalant 76, Scrafty 76",Level
+576,Theron,Route 17,"Arbok 74, Liepard 74, Glimmora 70, Mightyena 74, Ariados 75, Houndoom 69","Arbok 82, Liepard 82, Glimmora 78, Mightyena 82, Ariados 83, Houndoom 77",Level
+577,Markey,Route 17,"Venomoth 74, Swalot 73, Toxicroak 72, Hydreigon 70, Revavroom 71, Eelektross 68","Venomoth 82, Swalot 81, Toxicroak 80, Hydreigon 78, Revavroom 79, Eelektross 76",Level
+578,Teddy,Route 17,"Incineroar 70, Mewscarada 70, Mabosstiff 74, Scrafty 74, Jolteon 71, Houndoom 68","Incineroar 80, Mewscarada 80, Mabosstiff 84, Scrafty 84, Jolteon 81, Houndoom 78",Level
+579,Ernest,Route 17,"Scolipede 71, Shiftry 75, Kingambit 68, Tauros (Blaze) 70, Cofagrigus 70, Kangaskhan 68","Shiftry 83, Lucario 82, Scolipede 79, Tauros (Aqua) 78, Cofagrigus 78, Kangaskhan 76","Species, Level, Item, Moves"
+581,Adrian,Route 20,"Xatu 79, Lurantis 77, Kilowatrel 78, Drifblim 78, Machamp 78, Abomasnow 79","Xatu 81, Lurantis 79, Kilowatrel 80, Drifblim 80, Machamp 80, Abomasnow 81",Level
+582,Cheyenne,Route 20,"Wyrdeer 80, Simisage 79, Bewear 79, Ribombee 78, Aromatisse 78, Drampa 78","Wyrdeer 82, Simisage 81, Bewear 81, Ribombee 80, Aromatisse 80, Drampa 80",Level
+583,Bert,Route 20,"Swellow 81, Gliscor 80, Hisuian Braviary 79, Noctowl 79, Yanmega 80, Aerodactyl 79","Swellow 82, Gliscor 81, Hisuian Braviary 80, Noctowl 80, Yanmega 81, Aerodactyl 80",Level
+584,Ernie,Route 20,"Mothim 79, Braviary 78, Sigilyph 79, Salamence 79, Crobat 79, Altaria 79","Mothim 80, Braviary 79, Sigilyph 80, Salamence 80, Crobat 80, Altaria 80",Level
+587,Leona,Route 20,"Toxapex 77, Octillery 79, Whiscash 79, Drednaw 76, Mantine 78, Tatsugiri 78","Toxapex 79, Octillery 81, Whiscash 81, Drednaw 78, Mantine 80, Tatsugiri 80",Level
+588,Mina,Route 20,"Luvdisc 83, Dracovish 79, Arctovish 79, Jellicent 80, Greninja 81","Luvdisc 83, Dracovish 79, Arctovish 79, Jellicent 80, Greninja 81",Moves
+589,Murphy,Route 21,"Toxapex 77, Baraskewda 77, Drednaw 79, Huntail 77, Mantine 79, Malamar 77","Toxapex 79, Baraskewda 79, Drednaw 81, Huntail 79, Mantine 81, Malamar 79",Level
+590,Liam,Route 21,"Samurott 78, Inteleon 78, Cramorant 80, Kabutops 79, Carracosta 79, Slowbro 77","Samurott 80, Inteleon 80, Cramorant 82, Kabutops 81, Carracosta 81, Slowbro 79",Level
+591,Gideon,Route 21,"Wailord 78, Hisuian Samurott 79, Basclegion 76, Masquerain 79, Veluza 76, Swampert 77","Wailord 80, Hisuian Samurott 81, Basclegion 78, Masquerain 81, Veluza 78, Swampert 79",Level
+592,Chelan,Route 21,"Swanna 79, Dewgong 79, Kingler 79, Gastrodon 79, Primarina 79, Golisopod 76","Swanna 82, Dewgong 82, Kingler 82, Gastrodon 82, Primarina 82, Golisopod 79",Level
+593,Kendra,Route 21,"Qwilfish 79, Seismitoad 78, Tentacruel 77, Gorebyss 77, Poliwrath 78, Starmie 77","Qwilfish 81, Seismitoad 80, Tentacruel 79, Gorebyss 79, Poliwrath 80, Starmie 79",Level
+594,Esteban,Route 21,"Alomomola 73, Poliwrath 75, Bruxish 75, Cramorant 77, Hisuian Goodra 75, Feraligatr 75","Alomomola 78, Poliwrath 80, Bruxish 80, Cramorant 82, Hisuian Goodra 80, Feraligatr 80",Level
+595,Duane,Route 21,"Baraskewda 76, Octillery 74, Drednaw 76, Wugtrio 78, Toedscruel 76, Drampa 76","Toedscruel 79, Baraskewda 79, Octillery 77, Drednaw 79, Wugtrio 81, Drampa 79","Species, Level, Item, Moves"
+596,Kinsley,Route 21,"Drifblim 75, Flamigo 79, Masquerain 79, Cursola 77, Porygon-Z 77, Hawlucha 75","Drifblim 80, Flamigo 84, Masquerain 84, Cursola 82, Porygon-Z 82, Hawlucha 80",Level
+597,Easton,Route 21,"Talonflame 77, Vespiquen 76, Kilowatrel 77, Corviknite 77, Noivern 77, Charizard 77","Talonflame 79, Vespiquen 78, Kilowatrel 79, Corviknite 79, Noivern 79, Charizard 79",Level
+598,Day & Dani,Route 6,"Cinderace 62, Grimmsnarl 60, Overqwil 60, Espathra 62","Cinderace 70, Grimmsnarl 70, Overqwil 69, Espathra 71","Level, Item, Moves"
+599,Virgil,Route 6,"Ninetales 65, Gallade 61, Ceruledge 60, Scolipede 61, Charizard 59","Ninetales 77, Gallade 73, Ceruledge 72, Scolipede 73, Charizard 71",Level
+600,Selina,Route 6,"Persian 68, Galarian Weezing 63, Galarian Rapidash 63, Blissey 75, Togekiss 64","Persian 76, Galarian Weezing 71, Galarian Rapidash 71, Blissey 83, Togekiss 72",Level
+601,Grunt,Ecruteak City › Ecruteak Dance Theater,"Pumpkaboo 29, Frillish 30, Thievul 26, Bagon 29, Whirlipede 27","Gourgeist 30, Frillish 31, Thievul 29, Whirlipede 29, Varoom 29, Absol 30","Species, Level, Item, Moves"
+631,Aiden,Route 17,"Mabosstiff 90, Amoonguss 90, Thievul 90, Nidoqueen 90, Overqwil 90, Aerodactyl 90","Mabosstiff 90, Amoonguss 90, Thievul 90, Nidoqueen 90, Overqwil 90, Aerodactyl 90",Moves
+632,Aiden,Route 17,"Mabosstiff 90, Amoonguss 90, Roserade 90, Overqwil 90, Nidoqueen 90, Aerodactyl 90","Mabosstiff 90, Amoonguss 90, Roserade 90, Overqwil 90, Nidoqueen 90, Aerodactyl 90",Moves
+675,Lance,Team Rocket HQ › Team Rocket Headquarters B2F,Dragonite 42,Dragonite 50,"Level, Moves"
+676,Parker,Cerulean City › Cerulean Gym,"Pelipper 70, Drednaw 70, Relicanth 70, Baraskewda 68, Swanna 70, Slowbro 66","Pelipper 80, Drednaw 80, Relicanth 80, Baraskewda 78, Swanna 80, Slowbro 76",Level
+677,Eddie,Cerulean City › Cerulean Gym,"Politoed 68, Milotic 65, Greninja 67, Vaporeon 65, Rotom (Wash) 66, Swampert 65","Politoed 79, Milotic 76, Greninja 78, Vaporeon 76, Rotom (Wash) 77, Swampert 76",Level
+678,Joy,Cerulean City › Cerulean Gym,"Poliwrath 67, Primarina 62, Hisuian Samurott 67, Basclegion (Female) 65, Bruxish 69, Feraligatr 65","Poliwrath 78, Primarina 73, Hisuian Samurott 78, Basclegion (Female) 76, Bruxish 80, Feraligatr 76",Level
+679,Callie,Route 37,"Brionne 27, Prinplup 27, Linoone 27, Roselia 27, Flaaffy 27","Spheal 31, Roselia 30, Flaaffy 29, Swadloon 30","Species, Level, Item, Moves"
+680,Kassandra,Route 37,"Frogadier 27, Quagsire 28, Galarian Linoone 28, Kadabra 28","Galarian Linoone 30, Kadabra 30, Cubchoo 30, Floragato 30","Species, Level, Item, Moves"
+681,Arabella,Viridian City › Viridian Gym,"Iron Hands 82, Espathra 82, IronThorns 82, IronTreads 82, Iron Moth 82, Kangaskhan 82","Iron Hands 84, Espathra 84, IronThorns 84, IronTreads 84, Iron Moth 84, Kangaskhan 84","Level, Item, Moves"
+682,Bonita,Viridian City › Viridian Gym,"Galarian Slowking 82, Cetitan 83, Ferrothorn 82, Ursaluna (Bloodmoon) 82, Kingambit 81, Crabomnabl 82","Galarian Slowking 84, Cetitan 85, Ferrothorn 84, Ursaluna (Bloodmoon) 84, Kingambit 83, Crabomnabl 84",Level
+683,Salma,Viridian City › Viridian Gym,"Poltegeist 84, Bronzong 82, Cursola 82, Beartic 82, Umbreon 82, Drampa 82","Poltegeist 86, Bronzong 84, Cursola 84, Beartic 84, Umbreon 84, Drampa 84",Level
+684,Elan & Ida,Viridian City › Viridian Gym,"Sandaconda 82, Avalugg 82, Maushold 81, Purugly 81, Heracross 82, Pinsir 82","Sandaconda 84, Avalugg 84, Maushold 83, Purugly 83, Heracross 84, Pinsir 84",Level
+685,Edwin,Pewter City › Pewter Gym,"Rampardos 77, Cradily 76, Bastiodon 77, Hisuian Arcanine 76, Carbink 77, Barbaracle 75","Rampardos 82, Cradily 81, Bastiodon 82, Hisuian Arcanine 81, Carbink 82, Barbaracle 80","Level, Item, Moves"
+686,Bryce,Seafoam Islands › Seafoam Islands B2F,"Vanilluxe 80, Mamoswine 78, Mr. Rime 80, Alolan Ninetales 80, Frosmoth 83, Baxcalibur 79","Vanilluxe 82, Mamoswine 80, Mr. Rime 82, Alolan Ninetales 82, Frosmoth 85, Baxcalibur 81",Level
+687,Shaun,Seafoam Islands › Seafoam Islands B2F,"Vanilluxe 78, Galarian Darmanitan 80, Alolan Sandslash 80, Mr. Rime 78, Avalugg 80, Glalie 80","Vanilluxe 79, Galarian Darmanitan 81, Alolan Sandslash 81, Mr. Rime 79, Avalugg 81, Glalie 81",Level
+688,Cady,Seafoam Islands › Seafoam Islands B2F,"Alolan Ninetales 82, Mamoswine 82, Galarian Darmanitan 82, Baxcalibur 80, Glaceon 81, Froslass 80","Alolan Ninetales 83, Mamoswine 83, Galarian Darmanitan 83, Baxcalibur 81, Glaceon 82, Froslass 81",Level
+689,Cary,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Magmortar 78, Hisuian Typhlosion 78, Flareon 78, Tauros (Blaze) 78, Darmanitan 78, Houndoom 78","Magmortar 82, Hisuian Typhlosion 82, Flareon 82, Tauros (Blaze) 82, Darmanitan 82, Houndoom 82",Level
+690,Waldo,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Delphox 77, Torkoal 77, Alolan Marowak 78, Coalossal 78, Cherrim 81, Pyroar 80","Delphox 79, Torkoal 79, Alolan Marowak 80, Coalossal 80, Cherrim 83, Pyroar 82",Level
+691,Merle,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Talonflame 79, Ninetales 77, Alolan Exeggutor 76, Volcarona 76, Centskorch 77, Chandelure 79","Talonflame 82, Ninetales 80, Alolan Exeggutor 79, Volcarona 79, Centskorch 80, Chandelure 82",Level
+692,Lowell,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Armarouge 77, Chandelure 77, Torkoal 77, Scovillain 77, Turtonator 77, Camerupt 79","Chandelure 80, Armarouge 80, Torkoal 80, Scovillain 80, Turtonator 80, Camerupt 82","Species, Level, Item, Moves"
+693,Linden,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Cinderace 77, Skeledirge 77, Incineroar 77, Infernape 77, Charizard 77, Delphox 79","Cinderace 80, Skeledirge 80, Incineroar 80, Infernape 80, Charizard 80, Delphox 82",Level
+694,Daniel,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Ninetales 77, Heliolisk 77, Ceruledge 77, Typhlosion 77, Rotom (Heat) 77, Emboar 79","Ninetales 80, Heliolisk 80, Ceruledge 80, Typhlosion 80, Rotom (Heat) 80, Emboar 82",Level
+695,Dane,Viridian Forest,"Masquerain 78, Parasect 80, Spidops 80, Kricketune 83, Volcarona 77, Heracross 75","Masquerain 81, Parasect 83, Spidops 83, Kricketune 86, Volcarona 80, Heracross 78",Level
+696,Dion,Viridian Forest,"Accelgor 79, Butterfree 81, Vikavolt 77, Orbeetle 77, Scolipede 77, Golisopod 75","Accelgor 82, Butterfree 84, Vikavolt 80, Orbeetle 80, Scolipede 80, Golisopod 78",Level
+697,Stacey,Viridian Forest,"Mothim 82, Shedinja 82, Vivillon 82, Parasect 82, Forretress 82, Heracross 76","Mothim 84, Shedinja 84, Vivillon 84, Parasect 84, Forretress 84, Heracross 78",Level
+698,Ellis,Viridian Forest,"Frosmoth 79, Escavalier 79, Accelgor 80, Centskorch 81, Scolipede 76","Frosmoth 82, Escavalier 82, Accelgor 83, Centskorch 84, Scolipede 79",Level
+699,Abner,Viridian Forest,"Galvantula 79, Rabsca 79, Armaldo 79, Forretress 81, Pinsir 77","Galvantula 81, Rabsca 81, Armaldo 81, Forretress 83, Pinsir 79",Level
+700,Giovanni,Tohjo Falls › Tohjo Falls Hidden Room,"Persian 44, Nidoking 42, Nidoqueen 42, Honchkrow 43, Rhyperior 45, Kangaskhan 44","Persian 57, Nidoking 55, Nidoqueen 55, Honchkrow 56, Rhyperior 58, Kangaskhan 57","Level, Item, Moves"
+701,Lance,Pokémon League › Pokémon League Lance Room,"Hisuian Goodra 94, Dragapult 94, WalkngWake 94, Garchomp 94, Baxcalibur 94, Dragonite 96","Hisuian Goodra 96, Dragapult 96, WalkngWake 96, Garchomp 96, Baxcalibur 96, Dragonite 98",Level
+702,Will,Pokémon League › Pokémon League Will Room,"Metagross 92, Armarouge 92, Delphox 92, Exeggutor 92, Espeon 92, Gardevoir 94","Indeedee 92, Metagross 92, Delphox 92, Wyrdeer 92, Espeon 92, Gardevoir 94","Species, Item, Moves"
+703,Koga,Pokémon League › Pokémon League Koga Room,"Glimmora 92, Toxtricity (Low Key) 92, Sneasler 92, Naganadel 92, Iron Moth 92, Venusaur 94","Glimmora 92, Toxtricity (Low Key) 92, Sneasler 92, Naganadel 92, Iron Moth 92, Victreebel 94","Species, Item, Moves"
+704,Bruno,Pokémon League › Pokémon League Bruno Room,"Kommo-o 92, Iron Hands 92, Annihilape 92, Iron Valor 92, Blaziken 92, Lucario 94","Iron Valor 92, Iron Hands 92, Quaquaval 92, Passimian 92, Blaziken 92, Falinks 94","Species, Item, Moves"
+706,Proton,Radio Tower › Goldenrod Radio Tower 4F,"Typhlosion 36, Galarian Weezing 36, Skorupi 39, Hisuian Avalugg 36, Meganium 38","Hippowdon 45, Mandibuzz 45, Ceruledge 45, Tyrantrum 45, Tinkaton 45, Barbaracle 46","Species, Level, Item, Moves"
+712,Falkner,Saffron Fighting Dojo,"Dragonite 90, Salamence 90, Archeops 90, Gyarados 90, Crobat 90, Pidgeot 90","Zapdos 90, Landorus (Therian) 90, Celesteela 90, Tornadus 90, Rayquaza 92, Staraptor 92","Species, Level, Item, Moves"
+713,Bugsy,Saffron Fighting Dojo,"Volcarona 90, Golisopod 90, Centskorch 90, Yanmega 90, Shuckle 90, Scizor 90","Kleavor 90, Genesect 90, Buzzwole 90, Pheromosa 90, Pinsir 92, Golisopod 92","Species, Level, Item, Moves"
+714,Whitney,Saffron Fighting Dojo,"Slaking 90, Florges 90, Ursaluna 90, Togekiss 90, Snorlax 90, Lopunny 90","Regigigas 90, Galarian Weezing 90, Slaking 90, Ursaluna (Bloodmoon) 90, Floette (Eternal Flower) 92, Magearna 92","Species, Level, Item, Moves"
+715,Morty,Saffron Fighting Dojo,"Dragapult 90, Gholdengo 90, Basclegion 90, Annihilape 90, Hisuian Typhlosion 90, Gengar 90","Gholdengo 90, Necrozma (Dawn Wings) 90, Marshadow 90, Spectrier 90, FluttrMane 92, Froslass 92","Species, Level, Item, Moves"
+716,Pryce,Saffron Fighting Dojo,"Baxcalibur 90, Lapras 90, Vanilluxe 90, Walrein 90, Mamoswine 90, Abomasnow 90","IronBundle 90, Alolan Ninetales 90, Glastrier 90, Regice 90, Froslass 92, Crabomnabl 92","Species, Level, Item, Moves"
+717,Jasmine,Saffron Fighting Dojo,"Metagross 90, Archaludon 90, Hisuian Goodra 90, Melmetal 90, Kingambit 90, Steelix 90","Melmetal 90, Dialga 90, Magearna 90, Jirachi 90, Heatran 92, Aggron 92","Species, Level, Item, Moves"
+718,Chuck,Saffron Fighting Dojo,"Kommo-o 90, Sirfetch’d 90, Annihilape 90, Infernape 90, Blaziken 90, Lucario 90","Iron Valor 90, Gallade 90, Urshifu 90, Urshifu (Rapid Strike) 90, Lucario 92, Lucario 92","Species, Level, Item, Moves"
+719,Clair,Saffron Fighting Dojo,"Dragonite 90, Salamence 90, Garchomp 90, Hydreigon 90, Goodra 90, Charizard 90","Koraidon 90, WalkngWake 90, Miraidon 90, Reshiram 90, Salamence 92, Garchomp 92","Species, Level, Item, Moves"
+720,Brock,Saffron Fighting Dojo,"Kleavor 90, Tyranitar 90, Archeops 90, Hisuian Arcanine 90, Rhyperior 90, Aerodactyl 90","Gigalith 90, Stakataka 90, Regirock 90, IronThorns 90, Diancie 92, Tyranitar 92","Species, Level, Item, Moves"
+721,Misty,Saffron Fighting Dojo,"Kingdra 90, Milotic 90, Lapras 90, Swampert 90, Blastoise 90, Gyarados 90","Volcanion 90, Palkia 90, Kyogre 90, Basclegion 90, Swampert 92, Blastoise 92","Species, Level, Item, Moves"
+722,Lt. Surge,Saffron Fighting Dojo,"SandyShock 90, Electivire 90, Magnezone 90, Jolteon 90, Luxray 90, Ampharos 90","Tapu Koko 90, IronThorns 90, Iron Hands 90, Miraidon 90, Zeraora 92, Raichu 92","Species, Level, Item, Moves"
+723,Erika,Saffron Fighting Dojo,"Hydrapple 90, Tangrowth 90, Gogoat 90, Exeggutor 90, Sceptile 90, Venusaur 90","Rillaboom 90, Shaymin (Sky) 90, Serperior 90, Mewscarada 90, Meganium 92, Sceptile 92","Species, Level, Item, Moves"
+724,Janine,Saffron Fighting Dojo,"Crobat 90, Venusaur 90, Glimmora 90, Tentacruel 90, Roserade 90, Beedrill 90","Sneasler 90, Scolipede 90, Naganadel 90, Glimmora 90, Gengar 92, Dragalge 92","Species, Level, Item, Moves"
+725,Sabrina,Saffron Fighting Dojo,"Metagross 90, ScreamTail 90, Espeon 90, Delphox 90, Exeggutor 90, Alakazam 90","Solgaleo 90, Tapu Lele 90, Lunala 90, Hoopa (Unbound) 90, Mewtwo 90, Mewtwo 90","Species, Item, Moves"
+726,Blaine,Saffron Fighting Dojo,"Torkoal 90, Iron Moth 90, Arcanine 90, Volcarona 90, Hisuian Typhlosion 90, Charizard 90","Blacefalon 90, Coalossal 90, Chi-Yu 90, Groudon 90, Heatran 92, Charizard 92","Species, Level, Item, Moves"
+727,Blue,Saffron Fighting Dojo,"Pidgeot 90, Slaking 90, Blastoise 90, Tyranitar 90, Salamence 90, Metagross 90","Kyogre 90, Volcanion 90, Xerneas 90, Groudon 90, Darkrai 92, Rayquaza 92","Species, Level, Item, Moves"
+728,Charlotte,Olivine City › Olivine Pokémon Center 1F,"Marshtomp 30, Herdier 31, Gallade 34, Kadabra 30","Kadabra 35, Weezing 35, Vigoroth 35, Gallade 34","Species, Level, Item, Moves"
+729,Duff & Eda,Route 47,"Vanillish 34, Alolan Vulpix 35, Galarian Mr. Mime 35, Mr. Mime 35","Alolan Ninetales 38, Vanillish 39, Galarian Mr. Mime 38, Mr. Mime 38","Species, Level, Item, Moves"
+730,Thom & Kae,Route 47,"Lickitung 35, Hariyama 35, Darmanitan 36, Galarian Darmanitan 36","Lickilicky 37, Hariyama 37, Darmanitan 38, Galarian Darmanitan 38","Species, Level, Item, Moves"
+731,Devin,Route 47,"Thwackey 34, Swinub 32, Carkol 33, Pupitar 36, Gligar 36","Piloswine 39, Coalossal 39, Pupitar 40, Forretress 40","Species, Level, Item, Moves"
+732,Grant,Route 47,"Cinderace 35, Incineroar 34, Gligar 34, Azumarill 35","Gliscor 38, Golbat 37, Electabuzz 38, Absol 38","Species, Level, Item, Moves"
+733,Lance,Dragon’s Den,"Kommo-o 85, Hisuian Goodra 85, Dragonite 85","Koraidon 85, Regidrago 85, Rayquaza 85","Species, Item, Moves"
+734,Clair,Dragon’s Den,"Baxcalibur 85, Goodra 85, Garchomp 85","WalkngWake 85, Miraidon 85, Zygarde (10 Power Construct) 85","Species, Item, Moves"
+735,Silver,Dragon’s Den,"Togekiss 84, Rhyperior 84, Sceptile 85","Ampharos 83, Magmortar 83, Meganium 85","Species, Level, Item, Moves"
+736,Silver,Dragon’s Den,"Gardevoir 84, Walrein 84, Blaziken 85","Jumpluff 83, Kingdra 83, Hisuian Typhlosion 87","Species, Level, Item, Moves"
+737,Silver,Dragon’s Den,"Iron Valor 84, Salazzle 84, Swampert 85","Electivire 83, Crobat 84, Feraligatr 85","Species, Level, Item, Moves"
+738,Falkner,Violet City › Violet Gym,"Bombirdier 16, Emolga 16, Squawkbily 16, Flamigo 16, Cramorant 16, Skarmory 18","Bombirdier 16, Emolga 16, Squawkbily 16, Flamigo 16, Cramorant 16, Skarmory 18","Item, Moves"
+739,Bugsy,Azalea Town › Azalea Gym,"Shuckle 22, Heracross 22, Frosmoth 22, Araquanid 22, Vespiquen 22, Scizor 24","Shuckle 22, Heracross 22, Frosmoth 22, Araquanid 22, Vespiquen 22, Scizor 24","Item, Moves"
+740,Whitney,Goldenrod City › Goldenrod Gym,"Bewear 27, Snorlax 27, Kecleon 27, Cinccino 27, Maushold 27, Drampa 29","Indeedee 27, Wigglytuff 27, Bewear 27, Snorlax 27, Maushold 27, Drampa 29","Species, Item, Moves"
+741,Morty,Ecruteak City › Ecruteak Gym,"Annihilape 32, FluttrMane 32, Basclegion 32, Ceruledge 32, Gholdengo 32, Absol 34","Annihilape 32, FluttrMane 32, Basclegion 32, Ceruledge 32, Gholdengo 32, Absol 34","Item, Moves"
+742,Chuck,Cianwood City › Cianwood Gym,"Great Tusk 36, Iron Valor 36, Sneasler 36, Tauros (Blaze) 36, Gallade 36, Lucario 38","Sneasler 36, Quaquaval 36, Iron Valor 36, Tauros (Blaze) 36, Gallade 36, Lucario 38","Species, Item, Moves"
+743,Jasmine,Olivine City › Olivine Gym,"Corviknite 40, Archaludon 40, IronTreads 40, Tinkaton 40, Gholdengo 40, Aggron 42","IronTreads 41, Corviknite 41, Archaludon 41, Tinkaton 41, Gholdengo 41, Aggron 42","Species, Level, Item, Moves"
+744,Pryce,Mahogany Town › Mahogany Gym Leader Room,"Vanilluxe 42, Mamoswine 42, Glaceon 43, Alolan Ninetales 43, Walrein 44, Froslass 45","Vanilluxe 44, Mamoswine 44, Glaceon 44, Alolan Ninetales 44, Walrein 44, Froslass 45","Level, Moves"
+745,Clair,Blackthorn City › Blackthorn Gym,"RoarinMoon 46, Archaludon 46, Kommo-o 46, Haxorus 46, Hydrapple 46, Garchomp 48","Dragapult 51, Dracovish 51, Archaludon 50, Baxcalibur 51, Dragonite 51, Garchomp 52","Species, Level, Item, Moves"
+746,Will,Pokémon League › Pokémon League Will Room,"Espeon 65, Armarouge 65, ScreamTail 65, Galarian Slowbro 65, Malamar 65, Metagross 66","Espeon 64, Armarouge 64, ScreamTail 64, Galarian Slowbro 64, Malamar 64, Metagross 65","Level, Item"
+747,Koga,Pokémon League › Pokémon League Koga Room,"Drapion 66, Iron Moth 66, Sneasler 66, Scolipede 66, Naganadel 66, Gengar 67","Glimmora 65, Alolan Muk 65, Overqwil 65, Iron Moth 65, Naganadel 65, Gengar 66","Species, Level, Item, Moves"
+748,Bruno,Pokémon League › Pokémon League Bruno Room,"Blaziken 67, Iron Valor 67, Great Tusk 67, Iron Hands 67, Gallade 67, Staraptor 68","Iron Valor 67, Great Tusk 67, Machamp 67, Pawmot 67, Gallade 67, Staraptor 68","Species, Item, Moves"
+749,Karen,Pokémon League › Pokémon League Karen Room,"Iron Neck 68, Hydreigon 68, Incineroar 68, BruteBonet 68, Kingambit 68, Tyranitar 70","BruteBonet 68, RoarinMoon 68, Iron Neck 68, Mewscarada 68, Tyranitar 69, Greninja 70","Species, Level, Item, Moves"
+750,Lance,Pokémon League › Pokémon League Lance Room,"Garchomp 70, WalkngWake 70, GouginFire 70, RagingBolt 70, Baxcalibur 70, Salamence 72","Garchomp 72, WalkngWake 72, GouginFire 72, RagingBolt 72, Baxcalibur 72, Salamence 74",Level
+751,Brock,Pewter City › Pewter Gym,"Tyranitar 82, IronBolder 82, Regirock 82, IronThorns 82, Garganacl 82, Diancie 82","IronBolder 84, Tyranitar 84, Regirock 84, IronThorns 84, Garganacl 84, Diancie 86","Species, Level, Item, Moves"
+752,Misty,Cerulean City › Cerulean Gym,"Kyogre 76, Palkia 76, Volcanion 76, Tapu Fini 76, Manaphy 76, Swampert 76","Volcanion 78, Kyogre 78, Palkia 78, Tapu Fini 78, Manaphy 78, Starmie 80","Species, Level, Item, Moves"
+753,Lt. Surge,Vermilion City › Vermilion Gym,"Regieleki 72, Tapu Koko 72, Miraidon 72, Zekrom 72, SandyShock 72, Zeraora 72","Tapu Koko 74, Regieleki 74, Miraidon 74, Zekrom 74, SandyShock 74, Zeraora 74","Species, Level, Item, Moves"
+754,Erika,Celadon City › Celadon Gym,"Tapu Bulu 78, Celebi 78, Kartana 78, Shaymin (Sky) 78, Ogerpon (Hearthflame Mask) 78, Meganium 78","Tapu Bulu 80, Celebi 80, Kartana 80, Shaymin (Sky) 80, Ogerpon (Cornerstone Mask) 80, Meganium 82","Species, Level, Item, Moves"
+755,Janine,Fuchsia City › Fuchsia Gym,"Nihilego 80, Iron Moth 80, Pecharunt 80, Eternatus 80, Okidogi 80, Gengar 80","Glimmora 82, Pecharunt 82, Nihilego 82, Eternatus 82, Okidogi 82, Venusaur 84","Species, Level, Item, Moves"
+756,Sabrina,Saffron City › Saffron Gym,"Tapu Lele 74, Necrozma 74, Lugia 74, Deoxys (Attack) 74, Jirachi 74, Latias 74","Deoxys (Defense) 76, Tapu Lele 76, Necrozma (Dusk Mane) 76, Lugia 76, Hoopa 76, Latias 78","Species, Level, Item, Moves"
+757,Blaine,Seafoam Islands › Seafoam Islands Cinnabar Gym,"Groudon 84, Ho-oh 84, Heatran 84, Reshiram 84, GouginFire 84, Charizard 84","Groudon 86, Ho-oh 86, Reshiram 86, GouginFire 86, Chi-Yu 86, Heatran 88","Species, Level, Item, Moves"
+758,Blue,Viridian City › Viridian Gym,"Marshadow 86, Kyurem 86, Zygarde (10 Power Construct) 86, Yveltal 86, Xerneas 86, Floette 86","Kyurem (Black) 88, Kyurem (White) 88, Terapagos (Terastal) 88, Yveltal 88, Xerneas 88, Floette (Eternal Flower) 90","Species, Level, Item, Moves"
+760,Koga,Pokémon League › Pokémon League Koga Room,"Munkidori 95, Glimmora 95, Eternatus 95, Fezanditi 95, Pecharunt 95, Venusaur 96","Munkidori 95, Glimmora 95, Eternatus 95, Fezanditi 95, Pecharunt 95, Venusaur 96","Item, Moves"
+761,Bruno,Pokémon League › Pokémon League Bruno Room,"Koraidon 95, Zamazenta 95, Marshadow 95, Galarian Zapdos 95, Urshifu (Rapid Strike) 95, Mewtwo 96","Zamazenta 95, Koraidon 95, Marshadow 95, Galarian Zapdos 95, Urshifu (Rapid Strike) 95, Mewtwo 96","Species, Item, Moves"
+762,Karen,Pokémon League › Pokémon League Karen Room,"Darkrai 95, Galarian Moltres 95, Chien-Pao 95, Urshifu 95, Guzzlord 95, Tyranitar 96","Galarian Moltres 95, Chien-Pao 95, Guzzlord 95, Greninja (Battle Bond) 95, Urshifu 95, Darkrai 96","Species, Item, Moves"
+763,Lance,Pokémon League › Pokémon League Lance Room,"Koraidon 96, Miraidon 96, Giratina (Origin) 96, Dialga 96, Latios 97, Rayquaza 98","Koraidon 98, Dialga 98, Miraidon 98, Giratina (Origin) 98, Latios 99, Rayquaza 99","Species, Level, Item, Moves"
+764,Leaf,Sprout Tower 2F,,"Nidoran♀ 8, Abra 9, Bulbasaur 10",New record
+765,Leaf,Route 39,,"Nidorina 29, Kadabra 30, Vulpix 29, Staryu 30, Tauros 29, Ivysaur 31",New record
+766,Leaf,Route 47,,"Nidoqueen 37, Alakazam 37, Ninetales 37, Starmie 37, Tauros 37, Venusaur 38",New record
+767,Leaf,"Blue’s house, Pallet Town",,"Nidoqueen 84, Alakazam 85, Ninetales 84, Starmie 85, Tauros 84, Venusaur 86",New record
+768,Red,Sprout Tower 3F,,"Pidgey 10, Pichu 11, Charmander 12",New record
+769,Red,Ecruteak Bell Tower Barrier Station,,"Pidgeotto 27, Pikachu 28, Exeggcute 27, Munchlax 28, Charmeleon 29",New record
+770,Red,Mount Mortar 1F Entrance,,"Pidgeot 38, Raichu 39, Exeggutor 38, Snorlax 39, Lapras 38, Charizard 40",New record
+771,Red,"Red’s house, Pallet Town",,"Pidgeot 84, Raichu 85, Exeggutor 84, Snorlax 85, Lapras 84, Charizard 86",New record
+772,Blue,Sprout Tower 1F,,"Nidoran♂ 7, Gastly 8, Oddish 7, Rhyhorn 7, Squirtle 9",New record
+773,Blue,Olivine Lighthouse 1F,,"Nidorino 31, Haunter 32, Gloom 31, Rhydon 32, Growlithe 31, Wartortle 33",New record
+774,Blue,Route 42,,"Nidoking 38, Gengar 40, Vileplume 38, Rhydon 39, Arcanine 38, Blastoise 40",New record
+775,Blue,,,"Nidoking 84, Gengar 85, Vileplume 84, Rhyperior 85, Arcanine 84, Blastoise 86",New record
+776,Lyra,Route 31 Violet gate,,"Mareep 6, Magby 7, Togepi 6, Teddiursa 7, Chikorita 8",New record
+777,Lyra,Route 34,,"Flaaffy 21, Galarian Corsola 22, Magby 21, Togetic 22, Stantler 21, Bayleef 23",New record
+778,Lyra,Goldenrod Tunnel,,"Ampharos 44, Cursola 45, Magmortar 45, Togekiss 45, Wyrdeer 44, Meganium 46",New record
+779,Lyra,Vermilion Gym,,"Ampharos 66, Cursola 67, Magmortar 66, Togekiss 67, Wyrdeer 66, Meganium 68",New record
+780,Ethan,Route 31 Violet gate,,"Hoppip 6, Horsea 7, Teddiursa 6, Cyndaquil 8",New record
+781,Ethan,Route 34,,"Aipom 21, Skiploom 22, Horsea 21, Teddiursa 22, Scyther 21, Quilava 23",New record
+782,Ethan,Goldenrod Tunnel,,"Ambipom 44, Jumpluff 45, Kingdra 45, Ursaluna 45, Scizor 44, Hisuian Typhlosion 46",New record
+783,Ethan,Vermilion Gym,,"Ambipom 66, Jumpluff 67, Kingdra 66, Ursaluna 67, Scizor 66, Hisuian Typhlosion 68",New record
+784,May,Ruins of Alph chamber,,"Ralts 12, Budew 13, Galarian Zigzagoon 12, Torchic 14",New record
+785,May,Route 39 Moomoo Farm Stable,,"Kirlia 29, Roselia 30, Swablu 29, Galarian Linoone 30, Feebas 29, Combusken 31",New record
+786,May,Blackthorn Gym,,"Gardevoir 47, Roserade 47, Altaria 47, Obstagoon 47, Milotic 46, Blaziken 48",New record
+787,May,Route 9,,"Gardevoir 76, Roserade 77, Altaria 76, Obstagoon 77, Milotic 76, Blaziken 78",New record
+788,Brandon,Ruins of Alph chamber,,"Trapinch 12, Spheal 13, Plusle 12, Taillow 12, Treecko 14",New record
+789,Brandon,Olivine,,"Plusle 31, Vibrava 32, Swellow 31, Sealeo 32, Numel 30, Grovyle 33",New record
+790,Brandon,Ice Path B2F,,"Plusle 47, Flygon 46, Swellow 46, Walrein 45, Camerupt 46, Sceptile 47",New record
+791,Brandon,Cerulean,,"Plusle 76, Flygon 77, Swellow 76, Walrein 77, Camerupt 76, Sceptile 78",New record
+792,Wally,Ruins of Alph chamber,,"Aron 12, Slakoth 13, Minun 12, Shroomish 13, Mudkip 14",New record
+793,Wally,Olivine Pokemart,,"Minun 32, Lairon 33, Breloom 32, Vigoroth 33, Torkoal 32, Marshtomp 34",New record
+794,Wally,Blackthorn,,"Minun 48, Aggron 47, Breloom 47, Slaking 47, Torkoal 47, Swampert 48",New record
+795,Wally,Route 24,,"Minun 76, Aggron 77, Breloom 76, Slaking 77, Torkoal 76, Swampert 78",New record
+796,Dawn,Violet Route 36 gate,,"Swinub 11, Riolu 12, Combee 12, Piplup 13",New record
+797,Dawn,Goldenrod Bike Shop,,"Vespiquen 24, Buneary 25, Piloswine 25, Tangela 25, Riolu 24, Prinplup 25",New record
+798,Dawn,Route 48,,"Vespiquen 38, Lopunny 38, Mamoswine 37, Tangrowth 38, Lucario 38, Empoleon 39",New record
+799,Dawn,Saffron Gym,,"Vespiquen 73, Lopunny 74, Tangrowth 74, Mamoswine 73, Lucario 73, Empoleon 75",New record
+800,Lucas,Route 32 Ruins Of Alph gate,,"Magnemite 11, Starly 12, Chimchar 13",New record
+801,Lucas,Olivine Lighthouse 3F,,"Hippopotas 32, Snover 33, Magneton 32, Skorupi 33, Staravia 32, Monferno 34",New record
+802,Lucas,Route 43 Mahogany gate,,"Hippowdon 39, Abomasnow 40, Magnezone 39, Drapion 40, Staraptor 41, Infernape 41",New record
+803,Lucas,Route 8,,"Hippowdon 73, Abomasnow 74, Magnezone 73, Drapion 74, Staraptor 73, Infernape 75",New record
+804,Barry,Route 31,,"Shinx 5, Buizel 5, Duskull 6, Turtwig 7",New record
+805,Barry,Azalea Ilex Forest gate,,"Luxio 20, Duskull 21, Buizel 21, Ralts 19, Gligar 20, Grotle 22",New record
+806,Barry,Cliff Edge Gate,,"Luxray 36, Dusknoir 36, Floatzel 36, Gallade 36, Gliscor 36, Torterra 37",New record
+807,Barry,Lavender Radio Station,,"Luxray 73, Dusknoir 74, Floatzel 73, Gallade 74, Gliscor 73, Torterra 75",New record
+808,Hilda,Cave off Route 36,,"Sewaddle 12, Tympole 13, Pawniard 12, Gothita 13, Tepig 14",New record
+809,Hilda,Olivine Lighthouse 5F,,"Swadloon 32, Palpitoad 33, Minccino 32, Bisharp 33, Gothorita 32, Pignite 34",New record
+810,Hilda,Ice Path 1F,,"Leavanny 47, Seismitoad 47, Cinccino 46, Kingambit 46, Gothitelle 46, Emboar 47",New record
+811,Hilda,Route 10 South,,"Leavanny 74, Seismitoad 75, Cinccino 74, Kingambit 75, Gothitelle 74, Emboar 76",New record
+812,Hilbert,Cave off Route 36,,"Axew 12, Roggenrola 13, Timburr 12, Drilbur 13, Oshawott 14",New record
+813,Hilbert,Olivine Lighthouse Exterior,,"Fraxure 32, Boldore 33, Galarian Darumaka 32, Gurdurr 33, Excadrill 32, Dewott 34",New record
+814,Hilbert,Ice Path B1F,,"Haxorus 46, Gigalith 46, Galarian Darmanitan 46, Conkeldurr 45, Excadrill 46, Samurott 47",New record
+815,Hilbert,Rock Tunnel 1F,,"Haxorus 74, Gigalith 75, Galarian Darmanitan 74, Conkeldurr 75, Excadrill 74, Samurott 76",New record
+816,Hugh,Cave off Route 36,,"Lillipup 12, Sandile 13, Klink 12, Venipede 13, Snivy 14",New record
+817,Hugh,Route 38,,"Herdier 29, Darumaka 30, Krokorok 29, Klang 30, Whirlipede 29, Servine 31",New record
+818,Hugh,Ice Path 1F,,"Stoutland 46, Darmanitan 47, Krookodile 46, Klinklang 47, Scolipede 46, Serperior 48",New record
+819,Hugh,Route 10,,"Stoutland 74, Darmanitan 75, Krookodile 74, Klinklang 75, Scolipede 74, Serperior 76",New record
+820,Serena,Violet,,"Spewpa 9, Honedge 9, Dedenne 8, Fennekin 10",New record
+821,Serena,Route 34 Ilex Forest gate,,"Vivillon 20, Dedenne 21, Honedge 20, Skiddo 21, Hawlucha 20, Braixen 22",New record
+822,Serena,Route 43,,"Vivillon 39, Dedenne 39, Aegislash 39, Gogoat 39, Hawlucha 39, Delphox 40",New record
+823,Serena,Route 6 Saffron gate,,"Vivillon 70, Dedenne 71, Aegislash 70, Gogoat 71, Hawlucha 70, Delphox 72",New record
+824,Calem,Violet Pokémon School,,"Fletchling 10, Espurr 11, Froakie 12",New record
+825,Calem,Route 36,,"Flechinder 25, Meowstic 26, Skrelp 25, Litleo 26, Klefki 25, Frogadier 27",New record
+826,Calem,Route 44,,"Talonflame 45, Meowstic 45, Dragalge 45, Pyroar 45, Klefki 45, Greninja 46",New record
+827,Calem,Route 8 Saffron gate,,"Talonflame 70, Meowstic 71, Dragalge 70, Pyroar 71, Klefki 70, Greninja 72",New record
+828,Shauna,Route 36 Ruins Of Alph gate,,"Flabébé 14, Chespin 15",New record
+829,Shauna,Goldenrod Department Store 6F,,"Floette 23, Helioptile 24, Inkay 23, Clauncher 24, Noibat 23, Quilladin 25",New record
+830,Shauna,Mahogany Gym Room 1,,"Florges 41, Heliolisk 41, Malamar 40, Clawitzer 41, Noivern 41, Chesnaught 42",New record
+831,Shauna,Route 7 Saffron gate,,"Florges 70, Heliolisk 71, Malamar 70, Clawitzer 71, Noivern 70, Chesnaught 72",New record
+832,Selene,Violet Gym,,"Bounsweet 12, Rockruff 13, Popplio 14",New record
+833,Selene,Route 35 National Park Pokéathlon gate,,"Steenee 24, Lycanroc 25, Sandygast 24, Togedemaru 25, Drampa 24, Brionne 26",New record
+834,Selene,Ice Path B1F,,"Tsareena 45, Lycanroc 46, Palossand 45, Togedemaru 47, Drampa 45, Primarina 47",New record
+835,Selene,Route 19 Fuchsia gate,,"Tsareena 82, Lycanroc 83, Palossand 82, Togedemaru 83, Drampa 82, Primarina 84",New record
+836,Elio,Violet Gym,,"Grubbin 12, Rockruff 13, Rowlet 14",New record
+837,Elio,Route 34 / Goldenrod gate,,"Charjabug 22, Lycanroc (Dusk) 23, Mudbray 22, Mareanie 23, Crabrawler 22, Dartrix 24",New record
+838,Elio,Route 44,,"Vikavolt 46, Lycanroc (Dusk) 46, Mudsdale 46, Toxapex 46, Crabomnabl 46, Decidueye 47",New record
+839,Elio,Route 19 Route 12 gate,,"Vikavolt 82, Lycanroc (Dusk) 83, Mudsdale 82, Toxapex 83, Crabomnabl 82, Decidueye 84",New record
+840,Hau,Violet Gym,,"Pikipek 12, Rockruff 13, Litten 14",New record
+841,Hau,Route 35 Goldenrod gate,,"Trumbeak 24, Lycanroc (Midnight) 25, Fomantis 24, Mimikyu 25, Wimpod 24, Torracat 26",New record
+842,Hau,Ice Path 1F,,"Toucannon 45, Lycanroc (Midnight) 46, Lurantis 45, Mimikyu 46, Golisopod 45, Incineroar 47",New record
+843,Hau,Pewter,,"Toucannon 82, Lycanroc (Midnight) 83, Lurantis 82, Mimikyu 83, Golisopod 82, Incineroar 84",New record
+844,Gloria,Violet Pokémon School,,"Rolycoly 10, Hatenna 11, Grookey 12",New record
+845,Gloria,Route 37,,"Carkol 26, Morpeko 27, Snom 26, Hattrem 27, Duraludon 26, Thwackey 28",New record
+846,Gloria,Interior off Route 44,,"Coalossal 44, Morpeko 45, Frosmoth 44, Hatterene 45, Archaludon 44, Rillaboom 46",New record
+847,Gloria,Route 5 Saffron gate,,"Coalossal 80, Morpeko 81, Frosmoth 80, Hatterene 81, Archaludon 80, Rillaboom 82",New record
+848,Victor,Violet Pokémon School,,"Dottler 10, Chewtle 11, Scorbunny 12",New record
+849,Victor,Route 36 National Park gate,,"Dottler 25, Applin 26, Drednaw 25, Impidimp 25, Falinks 25, Raboot 27",New record
+850,Victor,Ice Path 1F,,"Orbeetle 45, Flapple 46, Drednaw 45, Grimmsnarl 46, Falinks 45, Cinderace 47",New record
+851,Victor,Route 18,,"Orbeetle 79, Flapple 80, Drednaw 79, Grimmsnarl 80, Falinks 79, Cinderace 81",New record
+852,Hop,Route 29 Route 46 gate,,"Rookidee 4, Sobble 6",New record
+853,Hop,Ilex Forest,,"Corvsquire 20, Applin 19, Yamper 20, Sizzlipede 21, Scyther 20, Drizzile 22",New record
+854,Hop,Cianwood,,"Corviknite 34, Appletun 34, Boltund 34, Centskorch 34, Kleavor 33, Inteleon 35",New record
+855,Hop,Fuchsia Gym,,"Corviknite 80, Appletun 81, Boltund 80, Centskorch 81, Kleavor 80, Inteleon 82",New record
+856,Lyra,Route 31 Violet gate,,"Hoppip 6, Horsea 7, Teddiursa 6, Cyndaquil 8",New record
+857,Lyra,Route 31 Violet gate,,"Elekid 6, Zubat 7, Porygon 6, Oddish 7, Totodile 8",New record
+858,Lyra,Route 34,,"Aipom 21, Skiploom 22, Horsea 21, Teddiursa 22, Scyther 21, Quilava 23",New record
+859,Lyra,Route 34,,"Elekid 22, Golbat 23, Porygon 22, Houndour 23, Gloom 22, Croconaw 23",New record
+860,Lyra,Goldenrod Tunnel,,"Ambipom 44, Jumpluff 45, Kingdra 45, Ursaluna 45, Scizor 44, Hisuian Typhlosion 46",New record
+861,Lyra,Goldenrod Tunnel,,"Electivire 45, Crobat 45, Porygon-Z 44, Houndoom 45, Bellossom 44, Feraligatr 46",New record
+862,Lyra,Vermilion Gym,,"Ambipom 66, Jumpluff 67, Kingdra 66, Ursaluna 67, Scizor 66, Hisuian Typhlosion 68",New record
+863,Lyra,Vermilion Gym,,"Electivire 66, Crobat 67, Porygon-Z 66, Houndoom 67, Bellossom 66, Feraligatr 68",New record
+864,Ethan,Route 31 Violet gate,,"Mareep 6, Magby 7, Togepi 6, Teddiursa 7, Chikorita 8",New record
+865,Ethan,Route 31 Violet gate,,"Elekid 6, Zubat 7, Porygon 6, Oddish 7, Totodile 8",New record
+866,Ethan,Route 34,,"Flaaffy 21, Galarian Corsola 22, Magby 21, Togetic 22, Stantler 21, Bayleef 23",New record
+867,Ethan,Route 34,,"Elekid 22, Golbat 23, Porygon 22, Houndour 23, Gloom 22, Croconaw 23",New record
+868,Ethan,Goldenrod Tunnel,,"Ampharos 44, Cursola 45, Magmortar 45, Togekiss 45, Wyrdeer 44, Meganium 46",New record
+869,Ethan,Goldenrod Tunnel,,"Electivire 45, Crobat 45, Porygon-Z 44, Houndoom 45, Bellossom 44, Feraligatr 46",New record
+870,Ethan,Vermilion Gym,,"Ampharos 66, Cursola 67, Magmortar 66, Togekiss 67, Wyrdeer 66, Meganium 68",New record
+871,Ethan,Vermilion Gym,,"Electivire 66, Crobat 67, Porygon-Z 66, Houndoom 67, Bellossom 66, Feraligatr 68",New record
+872,Lyra,,,"Ursaluna (Bloodmoon) 52, Togekiss 52, Meganium 53",New record
+873,Lyra,,,"Kingdra 51, Scizor 51, Hisuian Typhlosion 53",New record
+874,Lyra,,,"Electivire 51, Porygon-Z 52, Feraligatr 53",New record
+875,Ethan,,,"Ursaluna (Bloodmoon) 52, Togekiss 52, Meganium 53",New record
+876,Ethan,,,"Kingdra 51, Scizor 51, Hisuian Typhlosion 53",New record
+877,Ethan,,,"Electivire 51, Porygon-Z 52, Feraligatr 53",New record
+878,Silver,,,"Ursaluna (Bloodmoon) 54, Togekiss 54, Meganium 55",New record
+879,Silver,,,"Kingdra 53, Scizor 53, Hisuian Typhlosion 55",New record
+880,Silver,,,"Electivire 53, Porygon-Z 54, Feraligatr 55",New record
+881,Hop,,,"Corviknite 35, Appletun 34, Boltund 34, Centskorch 34, Kleavor 33, Inteleon 35",New record
+882,Barry,,,"Luxray 41, Dusknoir 42, Floatzel 41, Gallade 42, Gliscor 41, Torterra 43",New record
+883,Leaf,,,"Nidoqueen 40, Alakazam 41, Ninetales 40, Starmie 41, Tauros 40, Venusaur 42",New record
+884,Red,,,"Pidgeot 40, Raichu 41, Exeggutor 40, Snorlax 41, Lapras 40, Charizard 42",New record
+885,Blue,,,"Nidoking 43, Gengar 44, Vileplume 43, Rhydon 44, Arcanine 43, Blastoise 45",New record
+886,Dawn,,,"Vespiquen 41, Lopunny 42, Mamoswine 42, Tangrowth 42, Lucario 41, Empoleon 43",New record
+887,Lucas,,,"Hippowdon 41, Abomasnow 42, Magnezone 41, Drapion 42, Staraptor 43, Infernape 43",New record
+888,Serena,,,"Vivillon 42, Dedenne 43, Aegislash 42, Gogoat 43, Hawlucha 42, Delphox 44",New record
+889,Shauna,,,"Florges 42, Heliolisk 43, Malamar 42, Clawitzer 43, Noivern 42, Chesnaught 44",New record
+890,Calem,,,"Talonflame 43, Meowstic 44, Dragalge 43, Pyroar 44, Klefki 43, Greninja 45",New record
+891,Gloria,,,"Coalossal 43, Morpeko 44, Frosmoth 43, Hatterene 44, Archaludon 43, Rillaboom 45",New record
+892,Elio,,,"Vikavolt 44, Lycanroc (Dusk) 45, Mudsdale 44, Toxapex 45, Crabomnabl 44, Decidueye 46",New record
+893,Victor,,,"Orbeetle 44, Flapple 45, Drednaw 44, Grimmsnarl 45, Falinks 44, Cinderace 46",New record
+894,Hau,,,"Toucannon 45, Lycanroc (Midnight) 46, Lurantis 45, Mimikyu 46, Golisopod 45, Incineroar 47",New record
+895,Selene,,,"Tsareena 45, Lycanroc 46, Palossand 45, Togedemaru 46, Drampa 45, Primarina 47",New record
+896,Brandon,,,"Plusle 46, Flygon 47, Swellow 46, Walrein 47, Camerupt 46, Sceptile 48",New record
+897,Hilbert,,,"Haxorus 46, Gigalith 47, Galarian Darmanitan 46, Conkeldurr 47, Excadrill 46, Samurott 48",New record
+898,Hilda,,,"Leavanny 47, Seismitoad 48, Cinccino 47, Kingambit 48, Gothitelle 47, Emboar 49",New record
+899,Hugh,,,"Stoutland 47, Darmanitan 48, Krookodile 47, Klinklang 48, Scolipede 47, Serperior 49",New record
+900,May,,,"Gardevoir 48, Roserade 49, Altaria 48, Obstagoon 49, Milotic 48, Blaziken 50",New record
+901,Wally,,,"Minun 48, Aggron 49, Breloom 48, Slaking 49, Torkoal 48, Swampert 50",New record
+902,Yuki,Ecruteak Dance Theater,,"Alolan Ninetales 50, Glaceon 50, Froslass 50, Mamoswine 50, Cloyster 50, Abomasnow 52",New record
+903,Wakaba,Ecruteak Dance Theater,,"Rillaboom 50, Leafeon 50, Ferrothorn 50, Gogoat 50, Hisuian Lilligant 50, Scovillain 52",New record
+904,Hana,Ecruteak Dance Theater,,"Galarian Weezing 50, Sylveon 50, Togekiss 50, Mimikyu 50, Tinkaton 50, Altaria 52",New record
+905,Calem,Route 27,,"Talonflame 57, Dragalge 57, Greninja 58",New record
+906,Victor,Route 27,,"Grimmsnarl 57, Falinks 57, Cinderace 58",New record
+907,Barry,Route 26 Rest House,,"Gliscor 57, Gallade 57, Torterra 58",New record
+908,Elio,Route 26 Rest House,,"Mudsdale 57, Crabomnabl 57, Decidueye 58",New record
+909,Dawn,Route 26 Rest House,,"Lopunny 57, Lucario 57, Empoleon 58",New record
+910,Serena,Route 26 Rest House,,"Hawlucha 57, Aegislash 57, Delphox 58",New record
+911,Shauna,Route 26 Rest House,,"Florges 57, Malamar 57, Chesnaught 58",New record
+912,Hau,Route 26 Rest House,,"Lurantis 57, Golisopod 57, Incineroar 58",New record
+913,Leaf,Route 26,,"Ninetales 57, Alakazam 57, Venusaur 58",New record
+914,May,Route 26,,"Roserade 57, Obstagoon 57, Blaziken 58",New record
+915,Lucas,Route 26,,"Hippowdon 57, Staraptor 57, Infernape 58",New record
+916,Blue,Route 26,,"Rhyperior 57, Gengar 57, Blastoise 58",New record
+917,Red,Route 22 Pokémon League Reception Gate,,"Lapras 57, Snorlax 57, Charizard 58",New record
+918,Hilda,Route 22 Pokémon League Reception Gate,,"Seismitoad 57, Gothitelle 57, Emboar 58",New record
+919,Hilbert,Victory Road 1F,,"Gigalith 57, Excadrill 57, Samurott 58",New record
+920,Gloria,Victory Road 1F,,"Hatterene 57, Coalossal 57, Rillaboom 58",New record
+921,Ethan,Victory Road 1F,,"Electivire 57, Porygon-Z 57, Feraligatr 58",New record
+922,Ethan,Victory Road 1F,,"Ursaluna (Bloodmoon) 57, Togekiss 57, Meganium 58",New record
+923,Ethan,Victory Road 1F,,"Kingdra 57, Scizor 58, Hisuian Typhlosion 58",New record
+924,Lyra,Victory Road 1F,,"Electivire 57, Porygon-Z 57, Feraligatr 58",New record
+925,Lyra,Victory Road 1F,,"Ursaluna (Bloodmoon) 57, Togekiss 57, Meganium 58",New record
+926,Lyra,Victory Road 1F,,"Kingdra 57, Scizor 58, Hisuian Typhlosion 58",New record
+927,Brandon,Victory Road 1F,,"Camerupt 57, Walrein 57, Sceptile 58",New record
+928,Hugh,Victory Road 2F,,"Stoutland 57, Scolipede 57, Serperior 58",New record
+929,Selene,Victory Road 2F,,"Palossand 57, Drampa 57, Primarina 58",New record
+930,Wally,Victory Road 2F,,"Slaking 57, Aggron 57, Swampert 58",New record
+931,Hop,Victory Road 2F,,"Galarian Weezing 58, Centskorch 58, Inteleon 59",New record

@@ -39,3 +39,8 @@ HG-Engine/data/PokeFormDataTbl.c text eol=lf
 *.pdsts binary
 *.meta binary
 *.mtx binary
+
+# Keep candidate hashes stable across platforms.
+Docs/Preview-v1.1.0/** text eol=lf
+Docs/Preview-v1.1.0/*.zip binary
+HG-Engine/preview-v1.1.0/** text eol=lf
