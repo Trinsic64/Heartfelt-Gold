@@ -1,0 +1,428 @@
+Area,Source,Item,Qty,X,Y,Header
+Route 29,Ground,Lucky Egg,1,654,386,33
+Cherrygrove City,Hidden,Nugget,1,572,390,67
+Cherrygrove City,Hidden,Nugget,1,522,388,67
+Dark Cave (Route 31 entrance),Local pickup,Black Augurite,1,10,13,176
+Dark Cave (Route 31 entrance),Ground,Black Flute,1,17,25,176
+Dark Cave (Route 31 entrance),Hidden,Max Ether,1,59,26,176
+Violet City,Ground,Lucky Punch,1,504,237,73
+Violet City,Hidden,Poke Ball,1,481,241,73
+Violet City,Ground,Pp Max,1,459,229,73
+Sprout Tower 3F,Ground,Amulet Coin,1,11,27,156
+Sprout Tower,Ground,Focus Sash,1,24,16,110
+Route 32,Hidden,Great Ball,1,460,432,36
+Route 32,Ground,Life Orb,1,456,365,36
+Route 32,Ground,Repel,1,456,337,36
+Route 32,Ground,Shell Bell,1,475,439,36
+Route 32,Ground,Tm009,1,451,401,36
+Ruins of Alph (Outside),Hidden,Big Mushroom,1,418,314,113
+Ruins of Alph,Ground,Charcoal,1,8,8,326
+Ruins of Alph,Ground,Energy Powder,1,8,8,324
+Ruins of Alph,Ground,Energy Root,1,8,8,325
+Ruins of Alph,Ground,Heal Powder,1,4,8,324
+Ruins of Alph,Ground,Heal Powder,1,4,8,325
+Ruins of Alph,Ground,Leppa Berry,1,8,12,326
+Ruins of Alph,Ground,Leppa Berry,1,4,12,327
+Ruins of Alph,Ground,Life Orb,1,4,12,326
+Ruins of Alph (Outside),Ground,Max Elixir,1,418,273,113
+Ruins of Alph,Ground,Max Revive,1,8,12,325
+Ruins of Alph,Ground,Mystic Water,1,8,12,327
+Ruins of Alph,Ground,Oran Berry,1,4,12,324
+Ruins of Alph,Ground,Pecha Berry,1,8,12,324
+Ruins of Alph (Outside),Hidden,Rare Candy,1,422,263,113
+Ruins of Alph,Ground,Revival Herb,1,4,8,326
+Ruins of Alph,Ground,Sitrus Berry,1,4,12,325
+Ruins of Alph (Outside),Ground,Smoke Ball,1,435,274,113
+Ruins of Alph,Ground,Stardust,1,4,8,327
+Ruins of Alph,Ground,Star Piece,1,8,8,327
+Ruins of Alph (Outside),Hidden,Tiny Mushroom,1,424,278,113
+Union Cave 1F,Hidden,Big Pearl,1,3,74,99
+Azalea Town,Hidden,Full Heal,1,421,469,74
+Slowpoke Well 1F,Local pickup,Froslassite,1,34,5,177
+Slowpoke Well 1F,Hidden,Full Heal,1,36,19,177
+Ilex Forest,Hidden,Big Mushroom,1,10,32,117
+Ilex Forest,Hidden,Ether,1,33,14,117
+Ilex Forest,Ground,Full Heal,1,20,30,117
+Ilex Forest,Hidden,Full Heal,1,39,12,117
+Ilex Forest,Ground,Max Revive,1,42,73,117
+Route 34,Ground,Nugget,1,364,438,38
+Ilex Forest,Ground,Pp Max,1,47,16,117
+Route 34,Hidden,Rare Candy,1,363,436,38
+Ilex Forest,Hidden,Repel,1,28,26,117
+Ilex Forest,Ground,Soothe Bell,1,18,36,117
+Ilex Forest,Hidden,Tiny Mushroom,1,50,30,117
+Route 34,Ground,Tm063,1,372,390,38
+Goldenrod City,Ground,Amulet Coin,1,27,3,200
+Goldenrod City,Hidden,Antidote,1,20,11,200
+Goldenrod City,Ground,Burn Heal,1,12,4,200
+Goldenrod City,Ground,Ether,1,17,23,200
+Goldenrod City,Hidden,Paralyze Heal,1,1,9,200
+Goldenrod City,Hidden,Super Potion,1,13,14,200
+Goldenrod City,Ground,Tm078,1,2,15,183
+Goldenrod City,Ground,Ultra Ball,1,24,22,200
+Route 35,Ground,Kings Rock,1,375,277,39
+Route 35,Ground,Tm066,1,380,317,39
+National Park (Bug Catching Contest),Hidden,Full Heal,1,53,78,487
+National Park,Ground,Max Revive,1,81,16,96
+National Park (Bug Catching Contest),Ground,Max Revive,1,81,16,487
+Pokéathlon Dome,Hidden,Pp Up,1,52,16,280
+Pokéathlon Dome,Hidden,Protein,1,20,34,280
+National Park,Ground,Soothe Bell,1,77,33,96
+National Park (Bug Catching Contest),Ground,Soothe Bell,1,77,33,487
+National Park,Ground,Tm028,1,24,58,96
+National Park (Bug Catching Contest),Ground,Tm028,1,24,58,487
+Route 36,Ground,Quick Claw,1,393,237,40
+Ecruteak City,Hidden,Ether,1,379,146,78
+Ecruteak City,Hidden,Hyper Potion,1,385,170,78
+Ecruteak City,Hidden,Ultra Ball,1,365,164,78
+Route 42,Ground,Tm065,1,430,169,44
+Dark Cave (Route 31 entrance),Ground,Dire Hit,1,46,51,176
+Route 46,Local pickup,Love Sweet,1,611,344,48
+Dark Cave (Route 31 entrance),Ground,Max Revive,1,56,43,176
+Dark Cave (Route 31 entrance),Ground,Pp Max,1,51,15,176
+Route 46,Hidden,Pp Max,1,640,341,48
+Burned Tower 1F,Ground,Hp Up,1,7,26,7
+Burned Tower 1F,Ground,Rare Candy,1,15,9,7
+Burned Tower B1F,Ground,Tm012,1,5,6,217
+Burned Tower 1F,Hidden,Ultra Ball,1,8,24,7
+Union Cave B2F,Hidden,Calcium,1,4,59,154
+Union Cave B2F,Ground,Dark Stone,1,17,73,154
+Union Cave B2F,Ground,Elixir,1,25,43,154
+Union Cave B1F,Hidden,Revive,1,24,15,153
+Slowpoke Well B2F,Ground,Tm018,1,25,9,181
+Union Cave B1F,Ground,Tm039,1,13,44,153
+Union Cave B2F,Hidden,Ultra Ball,1,3,81,154
+Union Cave B1F,Ground,X Defense,1,27,30,153
+Route 38,Ground,Choice Scarf,1,347,175,42
+Route 38,Hidden,Hp Up,1,291,175,42
+Route 38,Ground,Lax Incense,1,297,186,42
+Route 39,Hidden,Pp Up,1,259,176,43
+Route 39,Ground,Tm060,1,257,187,43
+Olivine City,Hidden,Full Heal,1,285,231,77
+Olivine City,Hidden,Pearl,1,13,16,330
+Olivine City,Hidden,Protein,1,23,26,330
+Olivine City,Hidden,Rare Candy,1,309,256,77
+Olivine City,Ground,Tm057,1,309,250,77
+Lighthouse,Ground,Ether,1,14,13,222
+Lighthouse,Hidden,Hyper Potion,1,5,14,222
+Lighthouse,Ground,Super Repel,1,11,3,224
+Lighthouse,Ground,Tm087,1,2,13,223
+Lighthouse,Ground,Rare Candy,1,2,2,221
+Lighthouse,Ground,Super Potion,1,15,8,225
+Route 40,Ground,Tm088,1,251,301,94
+Route 41,Hidden,Stardust,1,243,336,95
+Cianwood City,Hidden,Stardust,1,189,357,75
+Cliff Edge Gate,Hidden,Big Pearl,1,40,25,279
+Route 47,Ground,Full Restore,1,108,384,151
+Route 48,Ground,Nugget,1,75,336,152
+Frontier Access,Hidden,Rare Candy,1,24,21,411
+Route 47,Ground,Reveal Glass,1,146,375,151
+Route 47,Ground,Revive,1,117,395,151
+Route 47,Hidden,Stardust,1,81,396,151
+Cliff Cave,Hidden,Ultra Ball,1,9,30,342
+Route 47,Ground,Wave Incense,1,76,399,151
+Route 47,Ground,White Flute,1,77,366,151
+Route 42,Ground,Assault Vest,1,472,176,44
+Route 42,Ground,Dubious Disc,1,477,166,44
+Mt. Mortar (Central room),Hidden,Ether,1,43,20,250
+Mt. Mortar (Central room),Ground,Full Incense,1,73,47,250
+Mt. Mortar B1F,Ground,Full Restore,1,52,64,252
+Mt. Mortar B1F,Ground,Garchompite,1,11,58,252
+Mt. Mortar (Central room),Ground,Iron,1,29,20,250
+Mt. Mortar (Central room),Ground,Iron Ball,1,51,31,250
+Mt. Mortar (Central room),Ground,Max Elixir,1,37,52,250
+Mt. Mortar B1F,Ground,Max Ether,1,46,45,252
+Mt. Mortar (Central room),Ground,Max Potion,1,51,43,250
+Mt. Mortar (Central room),Hidden,Max Repel,1,54,68,250
+Mt. Mortar (Central room),Ground,Max Revive,1,67,54,250
+Mt. Mortar (Central room),Ground,Max Revive,1,23,36,250
+Mt. Mortar B1F,Hidden,Max Revive,1,33,15,252
+Mt. Mortar (Central room),Ground,Nugget,1,67,28,250
+Mt. Mortar (Central room),Hidden,Nugget,1,61,71,250
+Mt. Mortar B1F,Ground,Pp Up,1,36,66,252
+Mt. Mortar (Central room),Ground,Protector,1,38,75,250
+Mt. Mortar B1F,Ground,Rare Candy,1,40,39,252
+Mt. Mortar (Central room),Hidden,Rare Candy,1,34,74,250
+Mt. Mortar (Central room),Hidden,Ultra Ball,1,60,37,250
+Mt. Mortar B1F,Hidden,Ultra Ball,1,17,73,252
+Route 43,Ground,Max Ether,1,532,138,45
+Lake of Rage,Ground,Choice Band,1,538,77,88
+Lake of Rage,Ground,Choice Specs,1,555,56,88
+Lake of Rage,Ground,Dawn Stone,1,555,56,88
+Lake of Rage,Hidden,Full Restore,1,511,82,88
+Lake of Rage,Hidden,Max Potion,1,542,37,88
+Lake of Rage,Ground,Red Flute,1,489,73,88
+Lake of Rage,Ground,Tm043,1,506,34,88
+Lake of Rage,Ground,Tm057,1,498,47,88
+Team Rocket HQ,Ground,Full Heal,1,49,15,249
+Team Rocket HQ,Hidden,Full Heal,1,20,29,248
+Team Rocket HQ,Ground,Guard Spec,1,40,22,247
+Team Rocket HQ,Ground,Hyper Potion,1,52,11,247
+Team Rocket HQ,Ground,Nugget,1,30,28,247
+Team Rocket HQ,Ground,Pp Max,1,27,18,249
+Team Rocket HQ,Ground,Protein,1,11,24,249
+Team Rocket HQ,Hidden,Revive,1,53,16,247
+Team Rocket HQ,Ground,Tm046,1,12,18,248
+Team Rocket HQ,Ground,Tm049,1,32,4,249
+Team Rocket HQ,Ground,X Sp Atk,1,13,24,249
+Radio Tower,Ground,Ultra Ball,1,25,7,188
+Goldenrod City,Ground,Full Heal,1,7,4,201
+Goldenrod City,Ground,Max Ether,1,28,23,202
+Goldenrod City,Hidden,Max Potion,1,12,11,202
+Goldenrod City,Hidden,Revive,1,27,13,202
+Goldenrod City,Ground,Tm082,1,21,15,202
+Goldenrod City,Ground,Ultra Ball,1,6,7,202
+Route 44,Ground,Absolite,1,564,177,46
+Route 44,Ground,Choice Specs,1,607,162,46
+Route 44,Hidden,Elixir,1,613,171,46
+Route 44,Ground,Max Revive,1,593,172,46
+Ice Path B2F,Hidden,Carbos,1,26,26,238
+Ice Path 1F,Ground,Full Restore,1,53,15,120
+Ice Path B2F,Ground,Full Restore,1,5,12,238
+Ice Path B1F,Ground,Glalitite,1,13,48,237
+Ice Path 1F,Ground,Hm07,1,47,10,120
+Ice Path B2F,Ground,Max Elixir,1,15,15,238
+Ice Path 1F,Hidden,Max Potion,1,17,18,120
+Ice Path B3F,Ground,Never Melt Ice,1,12,13,239
+Ice Path 1F,Ground,Pp Max,1,53,35,120
+Ice Path B1F,Hidden,Revive,1,15,47,237
+Ice Path B2F,Ground,Tm072,1,57,24,238
+Bellchime Trail,Hidden,Big Mushroom,1,39,20,6
+Bellchime Trail,Hidden,Big Mushroom,1,23,7,6
+Bell Tower 4F,Ground,Escape Rope,1,6,21,334
+Bell Tower 3F,Ground,Full Heal,1,6,25,333
+Whirl Islands B1F,Ground,Full Restore,1,26,27,242
+Whirl Islands B2F,Ground,Full Restore,1,29,25,243
+Bell Tower 8F,Ground,Full Restore,1,6,6,338
+Bell Tower 5F,Hidden,Full Restore,1,24,20,335
+Bell Tower 9F,Ground,Hp Up,1,15,6,339
+Whirl Islands B2F,Ground,Max Elixir,1,25,30,243
+Bell Tower 6F,Ground,Max Elixir,1,13,16,336
+Bell Tower 8F,Ground,Max Elixir,1,17,14,338
+Bell Tower 3F,Hidden,Max Potion,1,16,8,333
+Whirl Islands B2F,Ground,Max Revive,1,25,17,243
+Bell Tower 7F,Ground,Max Revive,1,23,7,337
+Whirl Islands 1F,Ground,Metronome,1,22,47,121
+Whirl Islands B1F,Ground,Nugget,1,41,14,242
+Bell Tower 8F,Ground,Nugget,1,19,24,338
+Whirl Islands B1F,Ground,Pp Up,1,19,36,242
+Bell Tower 4F,Ground,Pp Up,1,25,24,334
+Bell Tower 6F,Local pickup,Raichunite Y,1,6,7,336
+Whirl Islands B1F,Ground,Rare Candy,1,70,39,242
+Bell Tower 5F,Ground,Rare Candy,1,14,19,335
+Whirl Islands B3F,Ground,Rare Candy,1,14,27,486
+Whirl Islands 1F,Hidden,Rare Candy,1,47,44,121
+Whirl Islands B1F,Hidden,Revive,1,72,20,242
+Whirl Islands 1F,Ground,Scope Lens,1,48,21,121
+Whirl Islands B1F,Hidden,Super Repel,1,67,8,242
+Bell Tower 4F,Ground,Ultra Ball,1,22,18,334
+Whirl Islands B1F,Hidden,Ultra Ball,1,63,45,242
+Dragons Den,Ground,Dragon Fang,1,50,34,253
+Mt. Mortar (Room above waterfall),Ground,Elixir,1,16,24,251
+Mt. Mortar (Room above waterfall),Ground,Escape Rope,1,45,15,251
+Mt. Mortar (Room above waterfall),Hidden,Full Heal,1,16,18,251
+Mt. Mortar (Room above waterfall),Ground,Full Restore,1,45,38,251
+Mt. Mortar (Room above waterfall),Hidden,Full Restore,1,53,29,251
+Mt. Mortar (Room above waterfall),Hidden,Hyper Potion,1,42,48,251
+Dragons Den,Ground,Max Elixir,1,7,33,253
+Dragons Den,Hidden,Max Elixir,1,32,49,253
+Dragons Den,Hidden,Max Potion,1,8,22,253
+Mt. Mortar (Waterfall room),Ground,Max Revive,1,67,30,119
+Mt. Mortar (Waterfall room),Ground,Pp Max,1,34,20,119
+Dragons Den,Ground,Pp Max,1,42,16,253
+Mt. Mortar (Room above waterfall),Ground,Pp Up,1,27,14,251
+Mt. Mortar (Room above waterfall),Ground,Rare Candy,1,6,55,251
+Dragons Den,Hidden,Revive,1,14,12,253
+Dragons Den,Local pickup,Scroll Of Darkness,1,29,3,253
+Dragons Den,Local pickup,Scroll Of Waters,1,27,3,253
+Mt. Mortar (Room above waterfall),Ground,Tm040,1,29,34,251
+Dark Cave (Route 45 entrance),Ground,Amulet Coin,1,42,44,123
+Dark Cave (Route 45 entrance),Hidden,Elixir,1,48,16,123
+Route 45,Ground,Galladite,1,662,242,47
+Route 45,Ground,Light Clay,1,653,269,47
+Route 45,Ground,Nugget,1,647,282,47
+Route 45,Ground,Pp Max,1,645,226,47
+Route 45,Hidden,Pp Up,1,649,289,47
+Dark Cave (Route 45 entrance),Ground,Tm054,1,14,49,123
+Route 45,Ground,Zoom Lens,1,645,302,47
+Route 27,Hidden,Big Mushroom,1,882,396,31
+Route 27,Ground,Destiny Knot,1,843,394,31
+Route 26,Ground,Focus Sash,1,910,314,30
+Route 27,Hidden,Nugget,1,890,408,31
+Route 27,Ground,Pp Max,1,783,407,31
+Tohjo Falls,Ground,Pp Up,1,23,12,126
+Route 27,Hidden,Revive,1,858,394,31
+Route 27,Ground,Tm002,1,793,407,31
+Victory Road 1F,Ground,Bright Powder,1,35,33,124
+Victory Road 1F,Hidden,Full Heal,1,26,35,124
+Victory Road 2F,Ground,Full Restore,1,44,24,178
+Victory Road 3F,Hidden,Hyper Potion,1,59,40,179
+Victory Road 1F,Ground,Life Orb,1,42,40,124
+Victory Road 2F,Ground,Lucarionite,1,31,36,178
+Victory Road 3F,Local pickup,Lucarionite Z,1,46,19,179
+Victory Road 1F,Hidden,Max Potion,1,18,33,124
+Victory Road 1F,Ground,Max Revive,1,34,14,124
+Victory Road 2F,Hidden,Max Revive,1,15,27,178
+Victory Road 2F,Hidden,Pp Up,1,28,38,178
+Victory Road 3F,Ground,Rare Candy,1,25,15,179
+Victory Road 2F,Ground,Tm026,1,13,24,178
+Victory Road 3F,Ground,Tm079,1,33,36,179
+Victory Road 2F,Hidden,Ultra Ball,1,57,42,178
+Victory Road 3F,Hidden,Zinc,1,43,18,179
+Vermilion City,Hidden,Big Pearl,1,1315,335,54
+Vermilion City,Hidden,Full Heal,1,1324,306,54
+Vermilion City,Hidden,Heart Scale,1,1318,323,54
+Vermilion City,Hidden,Iron,1,26,20,387
+Vermilion City,Ground,Luck Incense,1,1321,328,54
+Vermilion City,Hidden,Pearl,1,1312,336,54
+Vermilion City,Hidden,Pearl,1,1313,335,54
+Route 11,Hidden,Revive,1,1371,292,19
+Vermilion City,Ground,Sticky Barb,1,1336,327,54
+Route 11,Ground,Tm086,1,1393,292,19
+Route 6,Ground,Tm062,1,1291,282,14
+Route 13,Hidden,Calcium,1,1386,377,21
+Route 12,Hidden,Elixir,1,1415,302,20
+Route 8,Ground,Tm041,1,1358,248,16
+Route 12,Ground,Yellow Flute,1,1411,347,20
+Route 10,Hidden,Carbos,1,1418,183,18
+Rock Tunnel B1F,Hidden,Hp Up,1,25,34,452
+Rock Tunnel 1F,Ground,Max Elixir,1,7,27,108
+Rock Tunnel B1F,Ground,Max Elixir,1,15,31,452
+Rock Tunnel B1F,Ground,Max Revive,1,33,33,452
+Rock Tunnel B1F,Ground,Pp Up,1,31,21,452
+Rock Tunnel B1F,Ground,Revive,1,24,5,452
+Rock Tunnel 1F,Ground,Tm056,1,24,20,108
+Route 10 (Cave Ground),Ground,Tm069,1,1411,205,388
+Route 9,Ground,Choice Band,1,1356,154,17
+Route 9,Hidden,Ether,1,1422,140,17
+Route 9,Ground,Full Restore,1,1413,154,17
+Route 9,Ground,Light Clay,1,1376,143,17
+Route 9,Ground,Tm091,1,1415,136,17
+Cerulean City,Hidden,Nugget,1,1298,110,52
+Route 25,Ground,Flame Orb,1,1380,36,29
+Route 25,Hidden,Revive,1,1327,41,29
+Route 5,Hidden,Full Restore,1,5,14,532
+Route 7,Ground,Mental Herb,1,1263,226,15
+Celadon City,Ground,Tm067,1,1195,226,55
+Route 17,Hidden,Max Elixir,1,1129,390,25
+Route 17,Hidden,Max Ether,1,1133,355,25
+Route 15,Ground,Pp Up,1,1263,423,23
+Route 15,Ground,Rose Incense,1,1290,434,23
+Fuchsia City,Hidden,Nugget,1,1232,413,56
+Kanto,Hidden,Rare Candy,1,910,209,58
+Digletts Cave,Hidden,Calcium,1,3,44,106
+"Route 2 (South, below Viridian Forest)",Ground,Elixir,1,1045,212,10
+"Route 2 (North, above Viridian Forest)",Ground,Full Restore,1,1053,129,414
+Digletts Cave,Hidden,Max Revive,1,28,60,106
+Digletts Cave,Ground,Pp Max,1,10,58,106
+Digletts Cave,Ground,Rock Incense,1,23,75,106
+Viridian Forest,Hidden,Big Mushroom,1,12,46,147
+Viridian Forest,Hidden,Big Mushroom,1,47,46,147
+Viridian Forest,Ground,Blue Flute,1,42,32,147
+Viridian Forest,Ground,Dire Hit,1,23,17,147
+Viridian Forest,Hidden,Full Restore,1,26,41,147
+Viridian Forest,Hidden,Max Ether,1,11,71,147
+Viridian Forest,Ground,Rare Candy,1,20,49,147
+Viridian Forest,Ground,Tm077,1,50,60,147
+Pewter City,Hidden,Guard Spec,1,1068,108,51
+Pewter City,Hidden,Max Revive,1,1038,119,51
+Pewter City,Hidden,Pp Up,1,1035,101,51
+Pewter City,Ground,Wise Glasses,1,1029,91,51
+Route 3,Ground,Big Root,1,1132,120,11
+Route 3,Hidden,Hyper Potion,1,1160,105,11
+Route 3,Hidden,Star Piece,1,1100,116,11
+Route 3,Hidden,Star Piece,1,1095,121,11
+Mt. Moon (Outside Clefairy active),Hidden,Max Revive,1,36,2,513
+Mt. Moon 1F,Hidden,Revive,1,24,7,107
+Route 4,Hidden,Big Mushroom,1,1251,123,12
+Route 4,Ground,Rare Candy,1,1254,107,12
+Route 4,Hidden,Ultra Ball,1,1219,109,12
+Viridian City,Hidden,Nugget,1,1053,247,50
+Route 21,Hidden,Rare Candy,1,1033,481,93
+Route 21,Hidden,Stardust,1,1044,412,93
+Route 21,Hidden,Stardust,1,1031,419,93
+Route 21,Hidden,Stardust,1,1042,439,93
+Route 20,Hidden,Deep Sea Scale,1,1107,485,92
+Cinnabar Island,Hidden,Iron,1,1044,506,57
+Cinnabar Island,Ground,Magmarizer,1,1045,497,57
+Cinnabar Island,Hidden,Star Piece,1,1041,493,57
+Seafoam Islands B3F,Ground,Big Pearl,1,21,11,455
+Seafoam Islands 1F,Hidden,Escape Rope,1,56,19,146
+Seafoam Islands B1F,Ground,Full Restore,1,29,9,453
+Seafoam Islands B1F,Ground,Grip Claw,1,22,4,453
+Seafoam Islands B1F,Hidden,Ice Heal,1,19,17,453
+Seafoam Islands B3F,Hidden,Max Revive,1,38,27,455
+Seafoam Islands B2F,Hidden,Pearl,1,5,7,454
+Seafoam Islands B2F,Hidden,Pearl,1,42,18,454
+Seafoam Islands B2F,Ground,Pp Up,1,19,25,454
+Seafoam Islands B3F,Hidden,Rare Candy,1,10,9,455
+Seafoam Islands B3F,Ground,Revive,1,21,22,455
+Seafoam Islands B4F,Ground,Tm013,1,42,8,456
+Seafoam Islands B4F,Ground,Ultra Ball,1,29,4,456
+Seafoam Islands B4F,Hidden,Zinc,1,27,22,456
+Route 19,Hidden,Big Pearl,1,1210,505,91
+Route 19,Hidden,Max Elixir,1,1209,460,91
+Route 19,Hidden,Pearl,1,1207,467,91
+Route 19,Hidden,Pearl,1,1198,468,91
+Route 19,Hidden,Revive,1,1210,456,91
+Route 19,Ground,Tm055,1,1209,504,91
+Cerulean Cave B1F,Hidden,Big Pearl,1,45,39,450
+Cerulean Cave B2F,Ground,Black Sludge,1,57,39,451
+Mt. Silver (Mountainside),Ground,Charizardite X,1,27,46,460
+Mt. Silver 3F,Ground,Charizardite Y,1,17,37,463
+Mt. Silver 1F,Hidden,Dire Hit,1,45,45,122
+Cerulean Cave B2F,Ground,Electirizer,1,58,8,451
+Mt. Silver (Expert Belt room),Ground,Expert Belt,1,5,5,461
+Cerulean Cave B1F,Hidden,Full Heal,1,56,24,450
+Mt. Silver 1F,Ground,Full Restore,1,54,15,122
+Cerulean Cave 1F,Ground,Full Restore,1,21,43,145
+Cerulean Cave 1F,Hidden,Hyper Potion,1,4,40,145
+"Mt. Silver (Top, snowy area)",Hidden,Hyper Potion,1,20,40,459
+Mt. Silver (Moltres room),Hidden,Hyper Potion,1,2,1,462
+Mt. Silver 3F,Hidden,Iron,1,38,2,463
+Cerulean Cave 1F,Ground,Max Elixir,1,43,18,145
+Mt. Silver 3F,Ground,Max Elixir,1,17,11,463
+"Mt. Silver (Top, snowy area)",Hidden,Max Ether,1,23,12,459
+Mt. Silver 3F,Hidden,Max Potion,1,2,19,463
+Cerulean Cave B2F,Ground,Max Revive,1,31,6,451
+Mt. Silver 3F,Ground,Max Revive,1,25,7,463
+Cerulean Cave B2F,Hidden,Max Revive,1,14,12,451
+Mt. Silver 4F,Hidden,Max Revive,1,24,2,464
+Cerulean Cave B2F,Ground,Mewtwonite Y,1,56,16,451
+Cerulean Cave 1F,Ground,Nugget,1,9,18,145
+Cerulean Cave B2F,Hidden,Nugget,1,39,11,451
+Cerulean Cave B1F,Ground,Odd Incense,1,39,33,450
+Cerulean Cave B2F,Ground,Pp Max,1,28,26,451
+Mt. Silver 3F,Ground,Pp Max,1,37,17,463
+Cerulean Cave B1F,Ground,Pp Up,1,8,25,450
+Cerulean Cave B1F,Ground,Pp Up,1,12,32,450
+Cerulean Cave B1F,Hidden,Pp Up,1,55,40,450
+Cerulean Cave B1F,Hidden,Protein,1,6,18,450
+"Mt. Silver (Top, snowy area)",Ground,Pure Incense,1,31,40,459
+Cerulean Cave B2F,Ground,Rare Candy,1,5,32,451
+"Mt. Silver (Top, snowy area)",Ground,Rare Candy,1,10,40,459
+Route 28,Hidden,Rare Candy,1,874,262,32
+Cerulean Cave 1F,Hidden,Rare Candy,1,60,44,145
+"Mt. Silver (Top, snowy area)",Hidden,Rare Candy,1,28,41,459
+Mt. Silver (Outside),Ground,Reaper Cloth,1,808,277,90
+Mt. Silver 1F,Hidden,Revive,1,45,17,122
+Cerulean Cave 1F,Hidden,Revive,1,24,36,145
+Cerulean Cave 1F,Ground,Sea Incense,1,24,6,145
+Cerulean Cave B1F,Ground,Tm024,1,56,17,450
+Route 28,Ground,Tm035,1,865,264,32
+Mt. Silver (Mountainside),Ground,Tm076,1,15,45,460
+Mt. Silver 1F,Hidden,Ultra Ball,1,10,39,122
+Cerulean Cave B1F,Hidden,Ultra Ball,1,44,23,450
+Cerulean Cave B2F,Hidden,Ultra Ball,1,26,19,451
+Mt. Silver (Moltres room),Hidden,Ultra Ball,1,18,1,462
+Cerulean Cave B1F,Hidden,Zinc,1,53,30,450
+Mysterious Cave,Ground,Dna Splicers Fuse,1,13,7,592
+Mysterious Cave,Ground,Dna Splicers Unfuse,1,19,7,592
+Flower Paradise,Ground,Gracidea,1,980,497,620
+Ultra Space,Ground,N Lunarizer Fuse,1,13,11,617
+Ultra Space,Ground,N Lunarizer Unfuse,1,19,11,617
+Ultra Space,Ground,N Solarizer Fuse,1,13,11,616
+Ultra Space,Ground,N Solarizer Unfuse,1,19,11,616
+Ultra Space,Local pickup,Reins Of Unity Fuse,1,13,11,611
+Ultra Space,Local pickup,Reins Of Unity Unfuse,1,19,11,611
+Mysterious Cave,Ground,Zygarde Cube,1,12,15,609

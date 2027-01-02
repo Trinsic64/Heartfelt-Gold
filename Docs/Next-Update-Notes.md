@@ -1,14 +1,9 @@
-# Changes queued for the next Heartfelt Gold patch
+# Next update · Heartfelt Gold v1.1.0
 
-These source changes were made after the Pokémon Heartfelt Gold v1.0.0 patch. The Cyclizar encounters are included in the v1.0.1 patch. In-game encounter checks are still pending.
+[Draft release notes](../RELEASE-NOTES-HEARTFELT-v1.1.0.md) · [Preview guide and CSVs](Preview-v1.1.0/README.md) · [Remaining tests](Preview-v1.1.0/Testing.md)
 
-## Cyclizar wild encounters
+The preview covers the v56 world and updated trainer and encounter data. Use the [published guide](https://trinsic64.github.io/Heartfelt-Gold/) for v1.0.15.
 
-In response to [issue #9](https://github.com/Trinsic64/Heart-Gold-Retiled/issues/9), Cyclizar has been added to the grass encounter table at **morning, day, and night** in both areas below:
+## Earlier update · v1.0.1
 
-| Area | Level | Share of grass encounters, after a battle triggers |
-| --- | ---: | ---: |
-| Whirl Islands B3F, ledge overlooking Lugia's room | 39 | 6% |
-| Route 24 | 68 | 8% |
-
-The [encounter source](../HG-Engine/data/Encounters.c) has two Cyclizar slots in each area's morning, day, and night table. The public [Wild Encounter Guide](Guides/Wild-Encounter-Guide.md) still describes the v1.0.0 build and needs an update.
+The Cyclizar change originally tracked here shipped in [v1.0.1](../RELEASE-NOTES-HEARTFELT-v1.0.1.md). The current preview lists encounters by area and time in [Wild.csv](Preview-v1.1.0/Wild.csv).

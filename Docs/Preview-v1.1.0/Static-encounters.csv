@@ -1,0 +1,92 @@
+Pokémon,Level,Area,Approach,v1.0.15 level,Header,Bank
+Regirock,14,Ancient Cavern,Ruins of Alph,10,540,965
+Regice,14,Ancient Cavern,Ruins of Alph,10,541,967
+Registeel,14,Ancient Cavern,Ruins of Alph,10,542,969
+Poipole,16,Ultra Space,Route 32,10,565,1015
+Cobalion,16,Sacred Grove,Route 36,16,543,971
+Terrakion,16,Sacred Grove,Route 36,16,543,971
+Virizion,16,Sacred Grove,Route 36,16,543,971
+Keldeo,18,Sacred Grove,Route 36,18,543,971
+Heatran,18,Mt. Mortar,Mt. Mortar,18,557,999
+Kubfu,20,Mysterious Cave,Union Cave,14,562,1009
+Volcanion,20,Mt. Mortar,Mt. Mortar,20,559,1003
+Azelf,21,Union Cave,Union Cave,12,545,973
+Uxie,21,Union Cave,Union Cave,12,546,975
+Mesprit,21,Union Cave,Union Cave,12,547,977
+Meltan,21,Ultra Space,Route 33,12,566,1017
+Kartana,24,Ultra Space,Route 35,16,568,1021
+Stakataka,24,Ultra Space,Route 36,16,569,1023
+Buzzwole,28,Ultra Space,Route 42,18,571,1027
+Pheromosa,28,Ultra Space,Route 39,18,572,1029
+Meloetta,30,Mt. Mortar,Mt. Mortar,15,558,1001
+Nihilego,30,Ultra Space,Route 38,18,570,1025
+Marshadow,30,Ultra Space,Route 34,20,567,1019
+Type: Null,30,Ultra Space,Route 40,21,573,1031
+Spectrier,30,Route 42,Route 42,26,44,252
+Blacefalon,32,Ultra Space,Route 43,21,577,1039
+Victini,32,Liberty Garden,Liberty Garden,24,556,997
+Xurkitree,32,Ultra Space,Cianwood City,24,574,1033
+Necrozma,32,Ultra Space,Lake of Rage,26,578,1041
+Guzzlord,32,Ultra Space,Route 47,28,575,1035
+Tapu Koko,35,Ultra Space,Cliff Cave,30,622,1129
+Tapu Lele,35,Ultra Space,Cliff Cave,30,623,1131
+Tapu Fini,35,Ultra Space,Cliff Cave,30,625,1135
+Tapu Bulu,35,Ultra Space,Cliff Cave,30,624,1133
+Celesteela,36,Ultra Space,Route 44,20,576,1037
+Regieleki,36,Ancient Cavern,Ruins of Alph,24,563,1011
+Regidrago,36,Ancient Cavern,Ruins of Alph,24,564,1013
+Darkrai,36,Newmoon Island,Route 40,25,549,981
+Cresselia,36,Fullmoon Island,Route 40,25,550,983
+Glastrier,36,Route 44,Route 44,26,46,257
+Zarude,36,Ultra Space,Lake of Rage,30,612,1109
+Phione,36,Route 47,Route 47,30,151,260
+Zeraora,36,Ultra Space,Route 47,32,610,1105
+Regigigas,40,Ancient Temple,Ancient Temple,21,561,1007
+Iron Leaves,40,Ultra Space,Route 45,30,579,1043
+Iron Boulder,40,Ultra Space,Route 45,30,580,1045
+Iron Crown,40,Ultra Space,Route 45,30,581,1047
+Calyrex,40,Ultra Space,Blackthorn City,30,611,1107
+Mew,50,Faraway Island,Vermilion City,50,548,979
+Walking Wake,55,Ultra Space,Route 27,32,582,1049
+Gouging Fire,55,Ultra Space,Route 27,32,583,1051
+Raging Bolt,55,Ultra Space,Route 27,32,584,1053
+Koraidon,65,Ultra Space,Route 16,65,587,1059
+Miraidon,65,Ultra Space,Route 18,65,588,1061
+Suicune,70,Burned Tower B1F,Ecruteak City,40,217,24
+Manaphy,70,Route 21,Route 21,65,93,961
+Suicune,70,Route 25,Route 25,65,29,216
+Latias,70,North Island,Route 25,70,551,985
+Latios,70,South Island,Route 14,70,552,987
+Hoopa,70,Ultra Space,Route 3,70,585,1055
+Magearna,70,Ultra Space,Route 7,70,586,1057
+Wo-Chien,70,Mysterious Cave,Rock Tunnel,70,594,1073
+Chien-Pao,70,Mysterious Cave,Rock Tunnel,70,595,1075
+Ting-Lu,70,Mysterious Cave,Rock Tunnel,70,596,1077
+Chi-Yu,70,Mysterious Cave,Rock Tunnel,70,597,1079
+Okidogi,70,Mysterious Cave,Rock Tunnel,70,598,1081
+Munkidori,70,Mysterious Cave,Rock Tunnel,70,599,1083
+Fezandipiti,70,Mysterious Cave,Rock Tunnel,70,600,1085
+Ogerpon,70,Mysterious Cave,Rock Tunnel,70,601,1087
+Pecharunt,70,Mysterious Cave,Rock Tunnel,70,603,1091
+Genesect,70,Ultra Space,Route 8,70,615,1115
+Celebi,72,Ultra Space,Route 10,72,618,1121
+Diancie,72,Ultra Space,Route 12,72,619,1123
+Shaymin,72,Flower Paradise,Not established,72,620,1125
+Deoxys,72,Birth Island,Not established,72,621,1127
+Zekrom,72,Mysterious Cave,Rock Tunnel,72,591,1067
+Reshiram,72,Mysterious Cave,Rock Tunnel,72,593,1071
+Jirachi,75,Ultra Space,Route 25,75,614,1113
+Solgaleo,75,Ultra Space,Route 9,75,616,1117
+Lunala,75,Ultra Space,Route 9,75,617,1119
+Kyurem,75,Mysterious Cave,Rock Tunnel,75,592,1069
+Terapagos,76,Mysterious Cave,Rock Tunnel,76,602,1089
+Dialga,85,Spear Pillar,Mt. Silver Cave,85,590,1065
+Palkia,85,Spear Pillar,Mt. Silver Cave,85,590,1065
+Zacian,85,Mysterious Cave,Mt. Silver Cave,85,604,1093
+Zamazenta,85,Mysterious Cave,Mt. Silver Cave,85,605,1095
+Xerneas,85,Mysterious Cave,Mt. Silver Cave,85,607,1099
+Yveltal,85,Mysterious Cave,Mt. Silver Cave,85,608,1101
+Giratina,90,Spear Pillar,Mt. Silver Cave,90,590,1065
+Eternatus,90,Mysterious Cave,Mt. Silver Cave,90,606,1097
+Zygarde,90,Mysterious Cave,Mt. Silver Cave,90,609,1103
+Arceus,92,Hall of Origin,Mt. Silver Cave,92,613,1111

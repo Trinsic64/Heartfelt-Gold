@@ -1,0 +1,70 @@
+{
+  "version": "v1.1.0",
+  "status": "Unreleased preview",
+  "baseline": "v1.0.15",
+  "engineBase": "0592ef5f3c7d36dcbfc4d63e5b2d000549ef4dc8",
+  "engineLocalChanges": true,
+  "build": "20270102T123837Z-02285d",
+  "world": "dbfc92fc69e9e7dc7edf414063146210948040a22ab54d5259cd8dc3a2722129",
+  "cleanUS": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+  "localOnly": {
+    "Heartfelt-Gold-Zoomed-Out": {
+      "sha256": "4b57935faa0f6c7fb61fc40bd586b3ca5297998fc519d568d032b1426a885f38",
+      "bytes": 213634528
+    },
+    "Heartfelt-Gold-Zoomed-In": {
+      "sha256": "9fb07205d252917aa7f26f9ee22b1f515d92731441550d4b4b52a988c2b859f7",
+      "bytes": 213634528
+    }
+  },
+  "sources": {
+    "HG-Engine/preview-v1.1.0/data/Trainers.c": "9a69478dd524f72c67798e9e975ccce7cc1ec4fad7661a1c69f6d943e56db74f",
+    "HG-Engine/preview-v1.1.0/data/Encounters.c": "4be385c5f9b27dc24fb4f20e445076003818d20f455ee02ba98d4ee337cafd11",
+    "HG-Engine/data/BabyMons.c": "226911d66743f60a41eafa99e11fe50c92c08571c51ae35b7c7a8a675f55a140",
+    "HG-Engine/preview-v1.1.0/data/BaseExperienceTable.c": "97ec8389614b732c0e5351cc5ec1ee0bee7605afd19d83f8b1d87d7889000422",
+    "HG-Engine/preview-v1.1.0/data/HiddenItems.c": "87e2d99d0b32bcb32d6eea4cad1756e0d719f8ebae7090be58839e6af2ffa7cc",
+    "HG-Engine/preview-v1.1.0/data/itemdata/itemdata.c": "464c7e0722b84a0e317474d5688d8cefde126a1f73dc0d172ffe68f1023be5c9",
+    "HG-Engine/preview-v1.1.0/data/Headbutt.c": "4f99dbbec0186e66ac8872e43ff406a14125e0bbe1944da7e15eb4afabe085a9",
+    "HG-Engine/data/SafariEncounters.c": "c6985a2777a58a731ee4ba3c9e596f939c0814a93671ef80e2d7a13f00a1bbde",
+    "HG-Engine/data/PokedexArea.c": "a793e627916cf1a2536bb66092b98eda081af1246607ff3a02db34338960e759",
+    "HG-Engine/src/field/mart.c": "d3a2fc7e60579b2c1cfacfb3d5120362d906fa43658073bc74464f25863f91d1",
+    "HG-Engine/preview-v1.1.0/armips/include/config.s": "d278191f708c4896e4a83dc2f61590293c2942e9c9c35c1cb68da2efa71047c8",
+    "HG-Engine/preview-v1.1.0/data/learnsets/learnsets.json": "cc5a3f55c910259d61dd2375aa5237a5f9c4033e746e402c327b5f2989c4a055",
+    "HG-Engine/preview-v1.1.0/data/HiddenAbilityTable.c": "5e9597cf702ca0c68937b7ada70cb55d48a075c2e97a3bdb556ebe2f4e4a61c0",
+    "HG-Engine/preview-v1.1.0/data/Species.c": "89c2419b10a96e176e6186a0dec07313902969d960208c390da89d211941d6a5",
+    "HG-Engine/preview-v1.1.0/data/PokeFormDataTbl.c": "52d68408edac0a6861754b17c3afc73f290658e7a7ec8a5de45a08aa3a83b8b4",
+    "HG-Engine/preview-v1.1.0/src/battle/mega.c": "93d8c6418b9d37ec14c2913d49c69ad0d1e5f19b14421d5bb43ab3e562f3540d",
+    "HG-Engine/preview-v1.1.0/src/starters.c": "d98595572ad5385fe4557963abcd284293667fef5acfc769f6216226ad98251e",
+    "HG-Engine/preview-v1.1.0/data/Evolutions.c": "6136d6e2c0b0c018f23d63ac7e83a126090971ed1ca9d077674473d78629bf68",
+    "HG-Engine/preview-v1.1.0/data/Moves.c": "d13aeb905f4e45e232198751277530de805dffa65081f66eb5cdd9288a412151",
+    "HG-Engine/preview-v1.1.0/include/config.h": "d7821227b487e620b29e50bb2d33d60c6e2018c5fd9d6c0a7568829bf883402d",
+    "HG-Engine/preview-v1.1.0/src/field/enemy_party.c": "d6a493b2cfe9d65f30109e760c4a60b64d049b2c3da8d2e3dcc7bfe0186c544e",
+    "HG-Engine/preview-v1.1.0/src/field/encounter_check.c": "10255d86459cb099e01b26c29b8cc45a4912e63559ad6d2504b7ba506d1c254b",
+    "HG-Engine/preview-v1.1.0/include/trainer_data.h": "611e0d9fc7682e747fd48271c66b8e4fca49b9169bbfc37da9ef40f041a0a61e",
+    "HG-Engine/data/PokedexSort.c": "22473ad32993b2911ab6b2bd91cc6ec3b1155b03b5cbde8f29f926479bc8461d",
+    "HG-Engine/data/FormToSpeciesMapping.c": "f38526f10e15a3d900d22d36dea04fb4135c27f6914cfbcd2fadd16149387504",
+    "HG-Engine/data/MachineMoves.c": "4274b3fec0f15f0a7880f16724180d2f2d2337018c0e849600ea787e5823e682",
+    "HG-Engine/include/constants/encounter_tables.h": "6e692394996d9d1ba6d20840dfda3af7422285195b9636ab16d76b8cd42faff5",
+    "HG-Engine/src/field/move_tutor.c": "14fe3ecd5126291267ed5dc3c2099f2aecc095c4c30935a7008bb459a7a4a956",
+    "HG-Engine/preview-v1.1.0/scripts/generate_pokedex_area.py": "5ad6d95385a8b67cfde9f1589fced92826587fd6bfcba0865019340abc74a4c7",
+    "HG-Engine/preview-v1.1.0/include/constants/species.h": "2b0a3e0e36263f202e2f35c5e4fdf03f9c3721d87a3ae0af06020a4996f05213",
+    "HG-Engine/preview-v1.1.0/data/generated/PokedexAreaLists.inc": "725c17566c9b56a76be0743a40d22540449945b743c95dd140de82ff98d0a6bc",
+    "HG-Engine/include/constants/pokedex.h": "7e72c34c8e0b2b7624623460527eb7723c6b788601410c0528c29615125cba7d"
+  },
+  "files": {
+    "Area-index.csv": "982443a50fe583f2c71d4fd4f00c4fb931a7d5c83338e81105d4f5ea1606998c",
+    "Bonus-battles.csv": "4141c09b3802f2bbb582e2247c40fc361ab7bc6d5daa4e5c8323e2a0223bd53d",
+    "Encounter-changes.csv": "f3d51e464a4b2271b4da431e98325b87b1c5541942f49e88ea823911d7d84e6e",
+    "Evolutions.csv": "5ee5b5f35c9114fde5f144b68f4c89d9c99cc80a7a71f2cbc7df4f8ed36625d0",
+    "Marts.csv": "15db994092d37871d98c051ee7bee2e6d0848a76794a7745df09be821982a738",
+    "Pickups.csv": "d5a5479922fb2646d8272335439b1ef702a1e8ac98d194eac74933a899ca04b6",
+    "Pokedex.csv": "59edc1a88da88a71228819fa72dbec76f717317f574196ff88c284f87873b337",
+    "Rivals.csv": "deeae9ba0b9bdeae31adefd2ef94af49d1e44afd9027693aabe30f9e1bfc7929",
+    "Static-encounters.csv": "a65b39978eeae83c0e82df9e6abf55b6a899703b83b2c832500ac16eeedfc0cf",
+    "Story.csv": "34a3fcfc020a5785c976d85dc137990bd938ae85fef95d69f1c0e65f4f8e2b16",
+    "Trainer-changes.csv": "5bb2e664e391970bfe20b4de579031a3bb2d2901406764a4e99fe5e94bda5eda",
+    "Trainers.csv": "b52bf4266cce47b21769d46365306a85080ec4f7ed0005d3f6e733d03fc68bd6",
+    "Wild.csv": "dbcf104b2d2cb29930c95e7264094599b3b968c243742e1e03f824fd69279f2e",
+    "Habitats.csv": "bf1f7b26d6cfe55b2221b7198a4509c54d9a82772d0e162c9d469d9382db7041"
+  }
+}

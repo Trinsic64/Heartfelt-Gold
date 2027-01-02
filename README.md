@@ -7,6 +7,12 @@ There are still some awkward or glitchy tiles, but the project is playable and r
 > [!IMPORTANT]
 > This repository contains patch files and mapping resources only. It does **not** contain a Nintendo DS ROM, a DSPRE project, or an extracted ROM. You must supply your own legally obtained copy of Pokémon HeartGold.
 
+## v1.1.0 preview
+
+[Read the update notes](RELEASE-NOTES-HEARTFELT-v1.1.0.md) or [browse the preview guide](Docs/Preview-v1.1.0/README.md) for five rival rounds, new trainer teams, revised encounters and optional Gym and League rewards. The preview contains story spoilers.
+
+**v1.1.0 is in testing.** The downloads and online player guide below are for v1.0.15.
+
 ## Screenshots
 
 <p align="center">

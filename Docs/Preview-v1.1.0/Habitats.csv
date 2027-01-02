@@ -1,0 +1,2429 @@
+Dex,Pokémon,Area,Regular times,Special,Species
+1,Bulbasaur,Violet City,"Morning, Day, Night",,BULBASAUR
+2,Ivysaur,Violet City,,Headbutt,IVYSAUR
+3,Venusaur,Mt. Silver Cave,"Morning, Day, Night",,VENUSAUR
+3,Venusaur,Pallet Town,"Morning, Day, Night",Headbutt,VENUSAUR
+4,Charmander,Azalea Town,"Morning, Day, Night",,CHARMANDER
+5,Charmeleon,Azalea Town,,Headbutt,CHARMELEON
+5,Charmeleon,Burned Tower,"Morning, Day, Night",,CHARMELEON
+6,Charizard,Mt. Silver Cave,"Morning, Day, Night",,CHARIZARD
+6,Charizard,Pallet Town,"Morning, Day, Night",Headbutt,CHARIZARD
+7,Squirtle,Cherrygrove City,"Morning, Day, Night",,SQUIRTLE
+8,Wartortle,Cherrygrove City,,Headbutt,WARTORTLE
+9,Blastoise,Mt. Silver Cave,"Morning, Day, Night",,BLASTOISE
+9,Blastoise,Pallet Town,"Morning, Day, Night",Headbutt,BLASTOISE
+9,Blastoise,Route 28,"Morning, Day, Night",,BLASTOISE
+10,Caterpie,Route 29,"Morning, Day, Night",,CATERPIE
+11,Metapod,Route 30,"Morning, Day, Night",Headbutt,METAPOD
+11,Metapod,Route 47,,Headbutt,METAPOD
+12,Butterfree,Route 32,"Morning, Day, Night",,BUTTERFREE
+12,Butterfree,Route 47,,Headbutt,BUTTERFREE
+12,Butterfree,Vermilion City,"Morning, Day, Night",Headbutt,BUTTERFREE
+13,Weedle,Route 29,"Morning, Day, Night",,WEEDLE
+14,Kakuna,Route 30,"Morning, Day, Night",Headbutt,KAKUNA
+15,Beedrill,Mt. Silver,"Morning, Day, Night",Headbutt,BEEDRILL
+15,Beedrill,Route 32,"Morning, Day, Night",,BEEDRILL
+15,Beedrill,Vermilion City,"Morning, Day, Night",Headbutt,BEEDRILL
+16,Pidgey,Route 46,"Morning, Day, Night",Headbutt,PIDGEY
+17,Pidgeotto,Route 39,"Morning, Day, Night",Headbutt,PIDGEOTTO
+18,Pidgeot,Bell Tower,"Morning, Day, Night",,PIDGEOT
+18,Pidgeot,Cerulean City,"Morning, Day, Night",Headbutt,PIDGEOT
+18,Pidgeot,Mt. Silver,"Morning, Day, Night",,PIDGEOT
+19,Rattata,Sprout Tower,"Morning, Day, Night",,RATTATA
+20,Raticate,Route 11,"Morning, Day, Night",Headbutt,RATICATE
+20,Raticate,Route 39,"Morning, Day, Night",,RATICATE
+21,Spearow,Route 32,"Morning, Day, Night",,SPEAROW
+21,Spearow,Route 33,,Headbutt,SPEAROW
+22,Fearow,Route 42,"Morning, Day, Night",Headbutt,FEAROW
+22,Fearow,Route 7,"Morning, Day, Night",Headbutt,FEAROW
+23,Ekans,Ilex Forest,"Morning, Day, Night",,EKANS
+24,Arbok,Dark Cave,"Morning, Day, Night",,ARBOK
+24,Arbok,Route 11,"Morning, Day, Night",,ARBOK
+25,Pikachu,Route 8,"Morning, Day, Night",Headbutt,PIKACHU
+26,Raichu,Mt. Silver Cave,"Morning, Day, Night",,RAICHU
+26,Raichu,Pallet Town,"Morning, Day, Night",Headbutt,RAICHU
+26,Raichu,Route 27,"Morning, Day, Night",Headbutt,RAICHU
+27,Sandshrew,Ice Path,"Morning, Day, Night",,SANDSHREW
+27,Sandshrew,Ruins of Alph,"Morning, Day, Night",,SANDSHREW
+28,Sandslash,Ice Path,"Morning, Day, Night",,SANDSLASH
+28,Sandslash,Mt. Moon,"Morning, Day, Night",,SANDSLASH
+28,Sandslash,Mt. Mortar,"Morning, Day, Night",,SANDSLASH
+29,Nidoran♀,Ruins of Alph,"Morning, Day, Night",,NIDORAN_F
+30,Nidorina,Burned Tower,"Morning, Day, Night",,NIDORINA
+31,Nidoqueen,Mt. Moon,"Morning, Day, Night",,NIDOQUEEN
+31,Nidoqueen,Whirl Islands,"Morning, Day, Night",,NIDOQUEEN
+32,Nidoran♂,Ruins of Alph,"Morning, Day, Night",,NIDORAN_M
+33,Nidorino,Burned Tower,"Morning, Day, Night",,NIDORINO
+34,Nidoking,Mt. Moon,"Morning, Day, Night",,NIDOKING
+34,Nidoking,Whirl Islands,"Morning, Day, Night",,NIDOKING
+35,Clefairy,Slowpoke Well,"Morning, Day, Night",,CLEFAIRY
+36,Clefable,Bell Tower,"Morning, Day, Night",,CLEFABLE
+36,Clefable,Mt. Silver,"Morning, Day, Night",Headbutt,CLEFABLE
+36,Clefable,Route 16,"Morning, Day, Night",Headbutt,CLEFABLE
+37,Vulpix,Burned Tower,"Morning, Day, Night",,VULPIX
+37,Vulpix,Ice Path,"Morning, Day, Night",,VULPIX
+38,Ninetales,Ice Path,"Morning, Day, Night",,NINETALES
+38,Ninetales,Route 27,"Morning, Day, Night",Headbutt,NINETALES
+38,Ninetales,Seafoam Islands,"Morning, Day, Night",,NINETALES
+39,Jigglypuff,Union Cave,"Morning, Day, Night",,JIGGLYPUFF
+40,Wigglytuff,Blackthorn City,"Morning, Day, Night",,WIGGLYTUFF
+40,Wigglytuff,Route 8,"Morning, Day, Night",,WIGGLYTUFF
+41,Zubat,Union Cave,"Morning, Day, Night",,ZUBAT
+42,Golbat,Union Cave,"Morning, Day, Night",,GOLBAT
+43,Oddish,Route 31,"Morning, Day, Night",,ODDISH
+44,Gloom,Route 39,"Morning, Day, Night",Headbutt,GLOOM
+45,Vileplume,Route 18,"Morning, Day, Night",Headbutt,VILEPLUME
+45,Vileplume,Route 39,"Morning, Day, Night",Headbutt,VILEPLUME
+46,Paras,Ruins of Alph,"Morning, Day, Night",,PARAS
+47,Parasect,Route 6,"Morning, Day, Night",Headbutt,PARASECT
+48,Venonat,Route 31,"Morning, Day, Night",,VENONAT
+49,Venomoth,Route 11,"Morning, Day, Night",,VENOMOTH
+49,Venomoth,Route 42,"Morning, Day, Night",,VENOMOTH
+50,Diglett,Slowpoke Well,"Morning, Day, Night",,DIGLETT
+51,Dugtrio,Diglett’s Cave,"Morning, Day, Night",,DUGTRIO
+51,Dugtrio,Mt. Mortar,"Morning, Day, Night",,DUGTRIO
+52,Meowth,Route 39,"Morning, Day, Night",Headbutt,MEOWTH
+53,Persian,Lake of Rage,"Morning, Day, Night",,PERSIAN
+53,Persian,Route 5,"Morning, Day, Night",Headbutt,PERSIAN
+54,Psyduck,Ecruteak City,"Morning, Day, Night",,PSYDUCK
+54,Psyduck,Route 42,"Morning, Day, Night",,PSYDUCK
+54,Psyduck,Union Cave,"Morning, Day, Night",,PSYDUCK
+55,Golduck,Blackthorn City,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Cerulean Cave,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Cianwood City,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Cliff Edge Gate,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Ecruteak City,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Mt. Mortar,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Pallet Town,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Route 10,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Route 13,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Route 30,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Route 4,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Route 47,"Morning, Day, Night",,GOLDUCK
+55,Golduck,Violet City,"Morning, Day, Night",,GOLDUCK
+56,Mankey,Route 36,"Morning, Day, Night",Headbutt,MANKEY
+57,Primeape,Whirl Islands,"Morning, Day, Night",,PRIMEAPE
+58,Growlithe,Burned Tower,"Morning, Day, Night",,GROWLITHE
+58,Growlithe,Route 36,"Morning, Day, Night",Headbutt,GROWLITHE
+59,Arcanine,Burned Tower,"Morning, Day, Night",,ARCANINE
+59,Arcanine,Cerulean Cave,"Morning, Day, Night",,ARCANINE
+59,Arcanine,Victory Road,"Morning, Day, Night",,ARCANINE
+60,Poliwag,Union Cave,"Morning, Day, Night",,POLIWAG
+61,Poliwhirl,Blackthorn City,"Morning, Day, Night",,POLIWHIRL
+61,Poliwhirl,Cliff Edge Gate,"Morning, Day, Night",,POLIWHIRL
+61,Poliwhirl,Ecruteak City,"Morning, Day, Night",,POLIWHIRL
+61,Poliwhirl,Route 35,"Morning, Day, Night",,POLIWHIRL
+61,Poliwhirl,Route 45,Night,,POLIWHIRL
+61,Poliwhirl,Tohjo Falls,"Morning, Day, Night",,POLIWHIRL
+61,Poliwhirl,Whirl Islands,Night,,POLIWHIRL
+62,Poliwrath,Celadon City,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Cerulean Cave,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Dark Cave,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Mt. Silver Cave,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Route 10,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Route 21,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Route 45,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Route 6,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Slowpoke Well,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Union Cave,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Viridian City,"Morning, Day, Night",,POLIWRATH
+62,Poliwrath,Whirl Islands,"Morning, Day, Night",,POLIWRATH
+63,Abra,Ruins of Alph,"Morning, Day, Night",,ABRA
+64,Kadabra,Olivine City,"Morning, Day, Night",,KADABRA
+65,Alakazam,Bell Tower,"Morning, Day, Night",,ALAKAZAM
+65,Alakazam,Mt. Silver,"Morning, Day, Night",Headbutt,ALAKAZAM
+65,Alakazam,Route 3,"Morning, Day, Night",Headbutt,ALAKAZAM
+66,Machop,Slowpoke Well,"Morning, Day, Night",,MACHOP
+67,Machoke,Whirl Islands,"Morning, Day, Night",,MACHOKE
+68,Machamp,Route 1,"Morning, Day, Night",Headbutt,MACHAMP
+68,Machamp,Whirl Islands,"Morning, Day, Night",,MACHAMP
+69,Bellsprout,Sprout Tower,"Morning, Day, Night",,BELLSPROUT
+70,Weepinbell,Cianwood City,"Morning, Day, Night",,WEEPINBELL
+71,Victreebel,Mt. Silver Cave,"Morning, Day, Night",,VICTREEBEL
+71,Victreebel,Route 16 (new grass),"Morning, Day, Night",Headbutt,VICTREEBEL
+71,Victreebel,Route 42,"Morning, Day, Night",Headbutt,VICTREEBEL
+72,Tentacool,Olivine City,"Morning, Day, Night",,TENTACOOL
+72,Tentacool,Route 40,"Morning, Day, Night",,TENTACOOL
+73,Tentacruel,Fuchsia City,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Mt. Mortar,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Mt. Silver Cave,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,New Bark Town,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 12,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 20,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 30,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 35,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 6,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Route 9,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Seafoam Islands,"Morning, Day, Night",,TENTACRUEL
+73,Tentacruel,Whirl Islands,"Morning, Day, Night",,TENTACRUEL
+75,Graveler,Union Cave,"Morning, Day, Night",,GRAVELER
+76,Golem,Rock Tunnel,"Morning, Day, Night",,GOLEM
+76,Golem,Whirl Islands,"Morning, Day, Night",,GOLEM
+77,Ponyta,Burned Tower,"Morning, Day, Night",,PONYTA
+77,Ponyta,Route 43,"Morning, Day, Night",Headbutt,PONYTA
+78,Rapidash,Bell Tower,"Morning, Day, Night",,RAPIDASH
+78,Rapidash,Route 26,"Morning, Day, Night",,RAPIDASH
+78,Rapidash,Route 3,"Morning, Day, Night",,RAPIDASH
+79,Slowpoke,Dark Cave,"Morning, Day, Night",,SLOWPOKE
+79,Slowpoke,Mt. Mortar,Night,,SLOWPOKE
+79,Slowpoke,Mt. Silver Cave,"Morning, Day, Night",,SLOWPOKE
+79,Slowpoke,Route 44,Night,,SLOWPOKE
+79,Slowpoke,Slowpoke Well,"Morning, Day, Night",,SLOWPOKE
+79,Slowpoke,Violet City,"Morning, Day, Night",,SLOWPOKE
+80,Slowbro,Celadon City,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Cliff Edge Gate,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Dark Cave,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Fuchsia City,"Morning, Day, Night",Headbutt,SLOWBRO
+80,Slowbro,Mt. Silver,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Mt. Silver Cave,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Pallet Town,Night,,SLOWBRO
+80,Slowbro,Route 22,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Route 26,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Route 42,"Morning, Day, Night",Headbutt,SLOWBRO
+80,Slowbro,Route 44,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Route 45,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Route 6,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Route 9,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Slowpoke Well,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Union Cave,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Viridian City,"Morning, Day, Night",,SLOWBRO
+80,Slowbro,Whirl Islands,"Morning, Day, Night",,SLOWBRO
+81,Magnemite,Union Cave,"Morning, Day, Night",,MAGNEMITE
+82,Magneton,Mt. Mortar,"Morning, Day, Night",,MAGNETON
+83,Farfetch’d,Route 24,"Morning, Day, Night",,FARFETCHD
+83,Farfetch’d,Route 38,"Morning, Day, Night",Headbutt,FARFETCHD
+84,Doduo,Olivine City,"Morning, Day, Night",,DODUO
+85,Dodrio,Bell Tower,"Morning, Day, Night",,DODRIO
+85,Dodrio,Route 16 (new grass),"Morning, Day, Night",Headbutt,DODRIO
+86,Seel,Cianwood City,"Morning, Day, Night",,SEEL
+86,Seel,Dark Cave,"Morning, Day, Night",,SEEL
+86,Seel,Route 40,"Morning, Day, Night",,SEEL
+87,Dewgong,Celadon City,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Cinnabar Island,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Mt. Mortar,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Mt. Silver Cave,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 21,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 27,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 31,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 32,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 41,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 44,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Route 6,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Seafoam Islands,Night,,DEWGONG
+87,Dewgong,Tohjo Falls,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Vermilion City,"Morning, Day, Night",,DEWGONG
+87,Dewgong,Viridian City,"Morning, Day, Night",,DEWGONG
+88,Grimer,Burned Tower,"Morning, Day, Night",,GRIMER
+89,Muk,Mt. Moon,"Morning, Day, Night",,MUK
+89,Muk,Whirl Islands,"Morning, Day, Night",,MUK
+90,Shellder,Lake of Rage,"Morning, Day, Night",,SHELLDER
+90,Shellder,Mt. Silver Cave,"Morning, Day, Night",,SHELLDER
+90,Shellder,Route 41,"Morning, Day, Night",,SHELLDER
+91,Cloyster,Cinnabar Island,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Fuchsia City,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Mt. Mortar,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Mt. Silver Cave,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Pallet Town,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 10,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 21,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 27,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 32,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 34,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Route 44,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Tohjo Falls,"Morning, Day, Night",,CLOYSTER
+91,Cloyster,Whirl Islands,"Morning, Day, Night",,CLOYSTER
+92,Gastly,Slowpoke Well,"Morning, Day, Night",,GASTLY
+93,Haunter,Cliff Cave,"Morning, Day, Night",,HAUNTER
+94,Gengar,Bell Tower,"Morning, Day, Night",,GENGAR
+94,Gengar,Mt. Moon,"Morning, Day, Night",,GENGAR
+94,Gengar,Mt. Silver Cave,"Morning, Day, Night",,GENGAR
+95,Onix,Ruins of Alph,"Morning, Day, Night",,ONIX
+96,Drowzee,Slowpoke Well,"Morning, Day, Night",,DROWZEE
+97,Hypno,Bell Tower,"Morning, Day, Night",,HYPNO
+97,Hypno,Route 18,"Morning, Day, Night",,HYPNO
+98,Krabby,Route 31,"Morning, Day, Night",,KRABBY
+98,Krabby,Violet City,"Morning, Day, Night",,KRABBY
+99,Kingler,Cerulean City,"Morning, Day, Night",,KINGLER
+99,Kingler,Cianwood City,"Morning, Day, Night",,KINGLER
+99,Kingler,Ecruteak City,"Morning, Day, Night",,KINGLER
+99,Kingler,Lake of Rage,"Morning, Day, Night",,KINGLER
+99,Kingler,Mt. Mortar,"Morning, Day, Night",,KINGLER
+99,Kingler,Mt. Silver Cave,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 10,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 12,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 19,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 24,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 25,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 30,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 41,"Morning, Day, Night",,KINGLER
+99,Kingler,Route 6,"Morning, Day, Night",,KINGLER
+100,Voltorb,Route 37,"Morning, Day, Night",Headbutt,VOLTORB
+101,Electrode,Olivine City,"Morning, Day, Night",,ELECTRODE
+101,Electrode,Route 10,"Morning, Day, Night",,ELECTRODE
+102,Exeggcute,Cherrygrove City,,Headbutt,EXEGGCUTE
+102,Exeggcute,Ilex Forest,"Morning, Day, Night",,EXEGGCUTE
+102,Exeggcute,National Park,,Headbutt,EXEGGCUTE
+102,Exeggcute,Route 38,,Headbutt,EXEGGCUTE
+102,Exeggcute,Safari Zone Gate,,Headbutt,EXEGGCUTE
+103,Exeggutor,Route 26,"Morning, Day, Night",Headbutt,EXEGGUTOR
+104,Cubone,Ruins of Alph,"Morning, Day, Night",,CUBONE
+105,Marowak,Mt. Mortar,"Morning, Day, Night",,MAROWAK
+105,Marowak,Route 10,"Morning, Day, Night",,MAROWAK
+106,Hitmonlee,Ice Path,"Morning, Day, Night",,HITMONLEE
+106,Hitmonlee,Pewter City,"Morning, Day, Night",,HITMONLEE
+107,Hitmonchan,Ice Path,"Morning, Day, Night",,HITMONCHAN
+107,Hitmonchan,Pewter City,"Morning, Day, Night",Headbutt,HITMONCHAN
+108,Lickitung,Union Cave,"Morning, Day, Night",,LICKITUNG
+109,Koffing,Union Cave,"Morning, Day, Night",,KOFFING
+110,Weezing,Bell Tower,"Morning, Day, Night",,WEEZING
+110,Weezing,Mt. Moon,"Morning, Day, Night",,WEEZING
+111,Rhyhorn,Union Cave,"Morning, Day, Night",,RHYHORN
+112,Rhydon,Whirl Islands,"Morning, Day, Night",,RHYDON
+113,Chansey,Ilex Forest,"Morning, Day, Night",Headbutt,CHANSEY
+114,Tangela,Route 47,"Morning, Day, Night",Headbutt,TANGELA
+115,Kangaskhan,Bell Tower,"Morning, Day, Night",,KANGASKHAN
+115,Kangaskhan,Celadon City,"Morning, Day, Night",Headbutt,KANGASKHAN
+115,Kangaskhan,Mt. Silver Cave,"Morning, Day, Night",,KANGASKHAN
+116,Horsea,Ecruteak City,"Morning, Day, Night",,HORSEA
+116,Horsea,Ilex Forest,"Morning, Day, Night",,HORSEA
+116,Horsea,Route 42,"Morning, Day, Night",,HORSEA
+116,Horsea,Union Cave,"Morning, Day, Night",,HORSEA
+116,Horsea,Violet City,"Morning, Day, Night",,HORSEA
+117,Seadra,Blackthorn City,"Morning, Day, Night",,SEADRA
+117,Seadra,Dark Cave,"Morning, Day, Night",,SEADRA
+117,Seadra,Ecruteak City,"Morning, Day, Night",,SEADRA
+117,Seadra,Ilex Forest,"Morning, Day, Night",,SEADRA
+117,Seadra,Mt. Mortar,"Morning, Day, Night",,SEADRA
+117,Seadra,Route 45,"Morning, Day, Night",,SEADRA
+118,Goldeen,Mt. Silver Cave,"Morning, Day, Night",,GOLDEEN
+118,Goldeen,Route 30,"Morning, Day, Night",,GOLDEEN
+119,Seaking,Cerulean Cave,"Morning, Day, Night",,SEAKING
+119,Seaking,Cianwood City,"Morning, Day, Night",,SEAKING
+119,Seaking,Cliff Edge Gate,"Morning, Day, Night",,SEAKING
+119,Seaking,Mt. Moon,"Morning, Day, Night",,SEAKING
+119,Seaking,Mt. Mortar,"Morning, Day, Night",,SEAKING
+119,Seaking,Mt. Silver Cave,"Morning, Day, Night",,SEAKING
+119,Seaking,New Bark Town,"Morning, Day, Night",,SEAKING
+119,Seaking,Pallet Town,"Morning, Day, Night",,SEAKING
+119,Seaking,Route 25,"Morning, Day, Night",,SEAKING
+119,Seaking,Route 27,"Morning, Day, Night",,SEAKING
+119,Seaking,Route 41,"Morning, Day, Night",,SEAKING
+119,Seaking,Route 6,"Morning, Day, Night",,SEAKING
+119,Seaking,Vermilion City,"Morning, Day, Night",,SEAKING
+119,Seaking,Violet City,"Morning, Day, Night",,SEAKING
+119,Seaking,Whirl Islands,"Morning, Day, Night",,SEAKING
+120,Staryu,Cherrygrove City,"Morning, Day, Night",,STARYU
+120,Staryu,Route 34,"Morning, Day, Night",,STARYU
+120,Staryu,Ruins of Alph,"Morning, Day, Night",,STARYU
+120,Staryu,Slowpoke Well,"Morning, Day, Night",,STARYU
+121,Starmie,Cerulean Cave,"Morning, Day, Night",,STARMIE
+121,Starmie,Cliff Edge Gate,"Morning, Day, Night",,STARMIE
+121,Starmie,Mt. Mortar,"Morning, Day, Night",,STARMIE
+121,Starmie,Mt. Silver,"Morning, Day, Night",,STARMIE
+121,Starmie,Mt. Silver Cave,"Morning, Day, Night",,STARMIE
+121,Starmie,Pallet Town,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 10,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 24,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 26,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 27,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 32,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 41,"Morning, Day, Night",,STARMIE
+121,Starmie,Route 43,"Morning, Day, Night",,STARMIE
+121,Starmie,Vermilion City,"Morning, Day, Night",,STARMIE
+121,Starmie,Violet City,"Morning, Day, Night",,STARMIE
+121,Starmie,Whirl Islands,"Morning, Day, Night",,STARMIE
+122,Mr. Mime,Ice Path,"Morning, Day, Night",,MR_MIME
+122,Mr. Mime,Route 15,"Morning, Day, Night",,MR_MIME
+124,Jynx,Ice Path,"Morning, Day, Night",,JYNX
+124,Jynx,Seafoam Islands,"Morning, Day, Night",,JYNX
+125,Electabuzz,Route 45,"Morning, Day, Night",Headbutt,ELECTABUZZ
+126,Magmar,Route 45,"Morning, Day, Night",Headbutt,MAGMAR
+127,Pinsir,Mt. Silver Cave,"Morning, Day, Night",,PINSIR
+127,Pinsir,Route 37,"Morning, Day, Night",Headbutt,PINSIR
+127,Pinsir,Viridian Forest,"Morning, Day, Night",Headbutt,PINSIR
+128,Tauros,Route 4,"Morning, Day, Night",Headbutt,TAUROS
+128,Tauros,Route 47,"Morning, Day, Night",Headbutt,TAUROS
+129,Magikarp,Dark Cave,"Morning, Day, Night",,MAGIKARP
+129,Magikarp,Route 32,"Morning, Day, Night",,MAGIKARP
+129,Magikarp,Union Cave,"Morning, Day, Night",,MAGIKARP
+130,Gyarados,Cerulean Cave,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Ilex Forest,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Lake of Rage,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Mt. Moon,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Mt. Mortar,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Mt. Silver Cave,"Morning, Day, Night",,GYARADOS
+130,Gyarados,New Bark Town,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Olivine City,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Route 26,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Route 28,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Route 43,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Union Cave,"Morning, Day, Night",,GYARADOS
+130,Gyarados,Vermilion City,"Morning, Day, Night",,GYARADOS
+131,Lapras,Blackthorn City,"Morning, Day, Night",,LAPRAS
+131,Lapras,Cerulean Cave,"Morning, Day, Night",,LAPRAS
+131,Lapras,Cerulean City,"Morning, Day, Night",,LAPRAS
+131,Lapras,Cherrygrove City,"Morning, Day, Night",,LAPRAS
+131,Lapras,Olivine City,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 21,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 24,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 25,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 31,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 41,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 44,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 47,"Morning, Day, Night",,LAPRAS
+131,Lapras,Route 6,"Morning, Day, Night",,LAPRAS
+131,Lapras,Viridian City,"Morning, Day, Night",,LAPRAS
+132,Ditto,Route 13,"Morning, Day, Night",Headbutt,DITTO
+132,Ditto,Ruins of Alph,"Morning, Day, Night",,DITTO
+133,Eevee,Cianwood City,"Morning, Day, Night",,EEVEE
+133,Eevee,Route 45,,Headbutt,EEVEE
+133,Eevee,Route 8,"Morning, Day, Night",Headbutt,EEVEE
+134,Vaporeon,Celadon City,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Cherrygrove City,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Lake of Rage,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Mt. Moon,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,New Bark Town,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 1,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 10,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 22,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 28,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 30,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 31,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Route 6,"Morning, Day, Night",,VAPOREON
+134,Vaporeon,Union Cave,"Morning, Day, Night",,VAPOREON
+135,Jolteon,Viridian City,"Morning, Day, Night",Headbutt,JOLTEON
+136,Flareon,Cinnabar Island,"Morning, Day, Night",,FLAREON
+137,Porygon,Route 48,"Morning, Day, Night",Headbutt,PORYGON
+138,Omanyte,Mt. Silver Cave,"Morning, Day, Night",,OMANYTE
+138,Omanyte,Route 30,"Morning, Day, Night",,OMANYTE
+138,Omanyte,Union Cave,"Morning, Day, Night",,OMANYTE
+139,Omastar,Cerulean Cave,"Morning, Day, Night",,OMASTAR
+139,Omastar,Cerulean City,"Morning, Day, Night",,OMASTAR
+139,Omastar,Dark Cave,"Morning, Day, Night",,OMASTAR
+139,Omastar,Mt. Mortar,"Morning, Day, Night",,OMASTAR
+139,Omastar,Mt. Silver Cave,"Morning, Day, Night",,OMASTAR
+139,Omastar,New Bark Town,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 12,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 13,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 21,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 26,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 27,"Morning, Day, Night",,OMASTAR
+139,Omastar,Route 40,"Morning, Day, Night",,OMASTAR
+140,Kabuto,Ruins of Alph,"Morning, Day, Night",,KABUTO
+140,Kabuto,Union Cave,"Morning, Day, Night",,KABUTO
+140,Kabuto,Whirl Islands,"Morning, Day, Night",,KABUTO
+141,Kabutops,Blackthorn City,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Cerulean Cave,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Cliff Edge Gate,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Fuchsia City,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Ilex Forest,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Mt. Mortar,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Route 24,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Route 30,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Route 43,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Route 9,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Viridian City,"Morning, Day, Night",,KABUTOPS
+141,Kabutops,Whirl Islands,"Morning, Day, Night",,KABUTOPS
+142,Aerodactyl,Mt. Mortar,"Morning, Day, Night",,AERODACTYL
+142,Aerodactyl,Mt. Silver Cave,"Morning, Day, Night",,AERODACTYL
+142,Aerodactyl,Seafoam Islands,"Morning, Day, Night",,AERODACTYL
+143,Snorlax,Bell Tower,"Morning, Day, Night",,SNORLAX
+143,Snorlax,Pallet Town,"Morning, Day, Night",Headbutt,SNORLAX
+147,Dratini,Cliff Edge Gate,"Morning, Day, Night",,DRATINI
+147,Dratini,Dragon’s Den,"Morning, Day, Night",,DRATINI
+147,Dratini,Mt. Mortar,"Morning, Day, Night",,DRATINI
+147,Dratini,Route 47,"Morning, Day, Night",Headbutt,DRATINI
+147,Dratini,Union Cave,"Morning, Day, Night",,DRATINI
+148,Dragonair,Dragon’s Den,"Morning, Day, Night",,DRAGONAIR
+148,Dragonair,Mt. Mortar,"Morning, Day, Night",,DRAGONAIR
+148,Dragonair,Route 35,"Morning, Day, Night",,DRAGONAIR
+148,Dragonair,Ruins of Alph,"Morning, Day, Night",,DRAGONAIR
+148,Dragonair,Tohjo Falls,"Morning, Day, Night",,DRAGONAIR
+148,Dragonair,Union Cave,"Morning, Day, Night",,DRAGONAIR
+149,Dragonite,Mt. Silver Cave,"Morning, Day, Night",,DRAGONITE
+149,Dragonite,Victory Road,"Morning, Day, Night",,DRAGONITE
+152,Chikorita,Violet City,"Morning, Day, Night",,CHIKORITA
+153,Bayleef,Violet City,,Headbutt,BAYLEEF
+154,Meganium,Mt. Silver Cave,"Morning, Day, Night",,MEGANIUM
+154,Meganium,Route 22,"Morning, Day, Night",Headbutt,MEGANIUM
+155,Cyndaquil,Azalea Town,"Morning, Day, Night",,CYNDAQUIL
+156,Quilava,Azalea Town,,Headbutt,QUILAVA
+157,Typhlosion,Route 28,"Morning, Day, Night",Headbutt,TYPHLOSION
+157,Typhlosion,Tohjo Falls,"Morning, Day, Night",,TYPHLOSION
+158,Totodile,Cherrygrove City,"Morning, Day, Night",,TOTODILE
+159,Croconaw,Cherrygrove City,,Headbutt,CROCONAW
+160,Feraligatr,Mt. Silver Cave,"Morning, Day, Night",,FERALIGATR
+160,Feraligatr,Route 28,"Morning, Day, Night",,FERALIGATR
+161,Sentret,Route 46,"Morning, Day, Night",,SENTRET
+162,Furret,Route 8,"Morning, Day, Night",,FURRET
+162,Furret,Ruins of Alph,"Morning, Day, Night",,FURRET
+163,Hoothoot,Route 26,,Headbutt,HOOTHOOT
+163,Hoothoot,Route 27,,Headbutt,HOOTHOOT
+163,Hoothoot,Route 46,"Morning, Day, Night",,HOOTHOOT
+163,Hoothoot,Route 8,,Headbutt,HOOTHOOT
+163,Hoothoot,Safari Zone Gate,,Headbutt,HOOTHOOT
+164,Noctowl,Celadon City,"Morning, Day, Night",Headbutt,NOCTOWL
+164,Noctowl,Route 47,"Morning, Day, Night",Headbutt,NOCTOWL
+165,Ledyba,Ilex Forest,"Morning, Day, Night",,LEDYBA
+166,Ledian,Ilex Forest,"Morning, Day, Night",,LEDIAN
+166,Ledian,Vermilion City,"Morning, Day, Night",,LEDIAN
+167,Spinarak,Ruins of Alph,"Morning, Day, Night",,SPINARAK
+167,Spinarak,Safari Zone Gate,,Headbutt,SPINARAK
+168,Ariados,Route 11,"Morning, Day, Night",Headbutt,ARIADOS
+168,Ariados,Route 35,"Morning, Day, Night",,ARIADOS
+169,Crobat,Bell Tower,Morning,,CROBAT
+169,Crobat,Mt. Moon,"Morning, Day, Night",,CROBAT
+170,Chinchou,Cianwood City,"Morning, Day, Night",,CHINCHOU
+170,Chinchou,Ruins of Alph,"Morning, Day, Night",,CHINCHOU
+170,Chinchou,Union Cave,"Morning, Day, Night",,CHINCHOU
+170,Chinchou,Violet City,"Morning, Day, Night",,CHINCHOU
+171,Lanturn,Cerulean Cave,"Morning, Day, Night",,LANTURN
+171,Lanturn,Mt. Moon,"Morning, Day, Night",,LANTURN
+171,Lanturn,Mt. Mortar,"Morning, Day, Night",,LANTURN
+171,Lanturn,Pallet Town,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 13,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 24,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 27,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 30,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 31,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 41,"Morning, Day, Night",,LANTURN
+171,Lanturn,Route 42,"Morning, Day, Night",,LANTURN
+171,Lanturn,Tohjo Falls,"Morning, Day, Night",,LANTURN
+171,Lanturn,Whirl Islands,"Morning, Day, Night",,LANTURN
+172,Pichu,Route 30,"Morning, Day, Night",Headbutt,PICHU
+173,Cleffa,Route 31,"Morning, Day, Night",Headbutt,CLEFFA
+174,Igglybuff,Route 31,"Morning, Day, Night",Headbutt,IGGLYBUFF
+175,Togepi,Route 31,"Morning, Day, Night",Headbutt,TOGEPI
+176,Togetic,Mahogany Town,"Morning, Day, Night",,TOGETIC
+177,Natu,Sprout Tower,"Morning, Day, Night",,NATU
+178,Xatu,Ecruteak City,"Morning, Day, Night",,XATU
+178,Xatu,Route 16 (new grass),"Morning, Day, Night",Headbutt,XATU
+179,Mareep,Route 32,"Morning, Day, Night",Headbutt,MAREEP
+180,Flaaffy,National Park,"Morning, Day, Night",Headbutt,FLAAFFY
+181,Ampharos,Lake of Rage,"Morning, Day, Night",Headbutt,AMPHAROS
+181,Ampharos,Mt. Silver Cave,"Morning, Day, Night",,AMPHAROS
+181,Ampharos,Viridian City,"Morning, Day, Night",Headbutt,AMPHAROS
+182,Bellossom,Route 18,"Morning, Day, Night",Headbutt,BELLOSSOM
+182,Bellossom,Route 39,"Morning, Day, Night",Headbutt,BELLOSSOM
+183,Marill,Slowpoke Well,"Morning, Day, Night",,MARILL
+183,Marill,Violet City,"Morning, Day, Night",,MARILL
+184,Azumarill,Cerulean Cave,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Cerulean City,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Cianwood City,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Mt. Moon,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Mt. Silver Cave,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Route 25,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Route 28,Night,,AZUMARILL
+184,Azumarill,Route 31,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Route 35,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Route 4,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Route 9,"Morning, Day, Night",,AZUMARILL
+184,Azumarill,Tohjo Falls,"Morning, Day, Night",,AZUMARILL
+185,Sudowoodo,Cliff Cave,"Morning, Day, Night",,SUDOWOODO
+185,Sudowoodo,Route 11,"Morning, Day, Night",,SUDOWOODO
+186,Politoed,Cerulean City,"Morning, Day, Night",,POLITOED
+186,Politoed,Dark Cave,"Morning, Day, Night",,POLITOED
+186,Politoed,Ilex Forest,"Morning, Day, Night",,POLITOED
+186,Politoed,Mt. Moon,"Morning, Day, Night",,POLITOED
+186,Politoed,Mt. Silver Cave,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 22,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 24,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 25,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 34,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 45,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 6,"Morning, Day, Night",,POLITOED
+186,Politoed,Route 9,"Morning, Day, Night",,POLITOED
+186,Politoed,Slowpoke Well,"Morning, Day, Night",,POLITOED
+187,Hoppip,Route 29,"Morning, Day, Night",Headbutt,HOPPIP
+188,Skiploom,Route 34,"Morning, Day, Night",,SKIPLOOM
+189,Jumpluff,Celadon City,"Morning, Day, Night",Headbutt,JUMPLUFF
+189,Jumpluff,Route 43,"Morning, Day, Night",Headbutt,JUMPLUFF
+190,Aipom,Route 38,"Morning, Day, Night",Headbutt,AIPOM
+191,Sunkern,Route 31,"Morning, Day, Night",,SUNKERN
+192,Sunflora,Route 34,"Morning, Day, Night",,SUNFLORA
+192,Sunflora,Route 8,"Morning, Day, Night",,SUNFLORA
+193,Yanma,Olivine City,"Morning, Day, Night",,YANMA
+194,Wooper,Route 32,"Morning, Day, Night",,WOOPER
+194,Wooper,Ruins of Alph,"Morning, Day, Night",,WOOPER
+194,Wooper,Violet City,"Morning, Day, Night",,WOOPER
+195,Quagsire,Blackthorn City,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Cerulean Cave,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Ecruteak City,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Mt. Moon,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Olivine City,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Route 12,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Route 13,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Route 25,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Route 32,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Route 44,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Ruins of Alph,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Union Cave,"Morning, Day, Night",,QUAGSIRE
+195,Quagsire,Vermilion City,"Morning, Day, Night",,QUAGSIRE
+196,Espeon,Mt. Moon,"Morning, Day, Night",,ESPEON
+197,Umbreon,Mt. Moon,"Morning, Day, Night",,UMBREON
+198,Murkrow,Cianwood City,"Morning, Day, Night",,MURKROW
+199,Slowking,Blackthorn City,"Morning, Day, Night",,SLOWKING
+199,Slowking,Cerulean Cave,"Morning, Day, Night",,SLOWKING
+199,Slowking,Dragon’s Den,"Morning, Day, Night",,SLOWKING
+199,Slowking,Fuchsia City,"Morning, Day, Night",Headbutt,SLOWKING
+199,Slowking,Mt. Moon,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 12,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 24,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 32,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 34,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 42,"Morning, Day, Night",Headbutt,SLOWKING
+199,Slowking,Route 44,"Morning, Day, Night",,SLOWKING
+199,Slowking,Route 9,"Morning, Day, Night",,SLOWKING
+199,Slowking,Slowpoke Well,"Morning, Day, Night",,SLOWKING
+199,Slowking,Union Cave,"Morning, Day, Night",,SLOWKING
+200,Misdreavus,Union Cave,"Morning, Day, Night",,MISDREAVUS
+201,Unown,Route 7,"Morning, Day, Night",Headbutt,UNOWN
+201,Unown,Ruins of Alph,"Morning, Day, Night",,UNOWN
+202,Wobbuffet,Route 6,"Morning, Day, Night",Headbutt,WOBBUFFET
+202,Wobbuffet,Ruins of Alph,"Morning, Day, Night",,WOBBUFFET
+203,Girafarig,Ruins of Alph,"Morning, Day, Night",,GIRAFARIG
+204,Pineco,Route 8,,Headbutt,PINECO
+204,Pineco,Safari Zone Gate,,Headbutt,PINECO
+204,Pineco,Union Cave,"Morning, Day, Night",,PINECO
+205,Forretress,Route 18,"Morning, Day, Night",Headbutt,FORRETRESS
+205,Forretress,Whirl Islands,"Morning, Day, Night",,FORRETRESS
+206,Dunsparce,Ice Path,"Morning, Day, Night",,DUNSPARCE
+207,Gligar,Union Cave,"Morning, Day, Night",,GLIGAR
+208,Steelix,Mt. Mortar,"Morning, Day, Night",,STEELIX
+208,Steelix,Mt. Silver Cave,"Morning, Day, Night",,STEELIX
+209,Snubbull,Sprout Tower,"Morning, Day, Night",,SNUBBULL
+210,Granbull,Celadon City,"Morning, Day, Night",Headbutt,GRANBULL
+210,Granbull,Route 48,"Morning, Day, Night",Headbutt,GRANBULL
+211,Qwilfish,Blackthorn City,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Cerulean Cave,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Cherrygrove City,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Fuchsia City,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Ilex Forest,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,New Bark Town,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Pallet Town,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 13,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 25,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 30,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 32,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 4,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Route 44,"Morning, Day, Night",,QWILFISH
+211,Qwilfish,Slowpoke Well,"Morning, Day, Night",,QWILFISH
+212,Scizor,Mt. Silver Cave,"Morning, Day, Night",,SCIZOR
+212,Scizor,Viridian Forest,"Morning, Day, Night",Headbutt,SCIZOR
+213,Shuckle,Diglett’s Cave,"Morning, Day, Night",,SHUCKLE
+213,Shuckle,Rock Tunnel,"Morning, Day, Night",,SHUCKLE
+213,Shuckle,Route 34,"Morning, Day, Night",,SHUCKLE
+214,Heracross,Mt. Silver Cave,"Morning, Day, Night",Headbutt,HERACROSS
+214,Heracross,Route 15,"Morning, Day, Night",Headbutt,HERACROSS
+214,Heracross,Route 37,"Morning, Day, Night",,HERACROSS
+214,Heracross,Route 45,,Headbutt,HERACROSS
+214,Heracross,Route 47,,Headbutt,HERACROSS
+215,Sneasel,Slowpoke Well,"Morning, Day, Night",,SNEASEL
+216,Teddiursa,Ecruteak City,"Morning, Day, Night",Headbutt,TEDDIURSA
+217,Ursaring,Blackthorn City,"Morning, Day, Night",,URSARING
+218,Slugma,Burned Tower,"Morning, Day, Night",,SLUGMA
+219,Magcargo,Blackthorn City,"Morning, Day, Night",,MAGCARGO
+219,Magcargo,Rock Tunnel,"Morning, Day, Night",,MAGCARGO
+220,Swinub,Union Cave,"Morning, Day, Night",,SWINUB
+221,Piloswine,Ice Path,"Morning, Day, Night",,PILOSWINE
+222,Corsola,Cinnabar Island,"Morning, Day, Night",,CORSOLA
+222,Corsola,Dark Cave,"Morning, Day, Night",,CORSOLA
+222,Corsola,Fuchsia City,"Morning, Day, Night",,CORSOLA
+222,Corsola,Mt. Moon,"Morning, Day, Night",,CORSOLA
+222,Corsola,New Bark Town,"Morning, Day, Night",,CORSOLA
+222,Corsola,Route 10,"Morning, Day, Night",,CORSOLA
+222,Corsola,Route 31,"Morning, Day, Night",,CORSOLA
+222,Corsola,Route 6,"Morning, Day, Night",,CORSOLA
+222,Corsola,Ruins of Alph,"Morning, Day, Night",,CORSOLA
+223,Remoraid,Ecruteak City,"Morning, Day, Night",,REMORAID
+223,Remoraid,Route 35,"Morning, Day, Night",,REMORAID
+223,Remoraid,Slowpoke Well,"Morning, Day, Night",,REMORAID
+224,Octillery,Cerulean City,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Cinnabar Island,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Mt. Moon,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Mt. Mortar,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 22,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 27,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 30,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 31,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 4,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 40,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 42,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 43,"Morning, Day, Night",,OCTILLERY
+224,Octillery,Route 9,"Morning, Day, Night",,OCTILLERY
+225,Delibird,Route 16 (new grass),"Morning, Day, Night",Headbutt,DELIBIRD
+225,Delibird,Route 44,"Morning, Day, Night",,DELIBIRD
+226,Mantine,Cinnabar Island,"Morning, Day, Night",,MANTINE
+226,Mantine,Ilex Forest,"Morning, Day, Night",,MANTINE
+226,Mantine,Mt. Silver Cave,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 10,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 12,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 27,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 30,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 34,"Morning, Day, Night",,MANTINE
+226,Mantine,Route 41,"Morning, Day, Night",,MANTINE
+226,Mantine,Seafoam Islands,"Morning, Day, Night",,MANTINE
+226,Mantine,Tohjo Falls,"Morning, Day, Night",,MANTINE
+226,Mantine,Vermilion City,"Morning, Day, Night",,MANTINE
+226,Mantine,Whirl Islands,"Morning, Day, Night",,MANTINE
+227,Skarmory,Ice Path,"Morning, Day, Night",,SKARMORY
+227,Skarmory,Mt. Silver Cave,"Morning, Day, Night",,SKARMORY
+227,Skarmory,Route 9,"Morning, Day, Night",,SKARMORY
+228,Houndour,Burned Tower,"Morning, Day, Night",,HOUNDOUR
+229,Houndoom,Mt. Mortar,"Morning, Day, Night",,HOUNDOOM
+229,Houndoom,Mt. Silver Cave,"Morning, Day, Night",,HOUNDOOM
+229,Houndoom,Route 21,"Morning, Day, Night",Headbutt,HOUNDOOM
+230,Kingdra,Celadon City,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Cerulean Cave,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Cerulean City,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Dark Cave,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Dragon’s Den,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Lake of Rage,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Mt. Mortar,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Route 13,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Route 21,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Route 32,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Route 47,"Morning, Day, Night",,KINGDRA
+230,Kingdra,Viridian City,"Morning, Day, Night",,KINGDRA
+231,Phanpy,Dark Cave,"Morning, Day, Night",,PHANPY
+232,Donphan,Mt. Mortar,"Morning, Day, Night",,DONPHAN
+232,Donphan,Rock Tunnel,"Morning, Day, Night",,DONPHAN
+233,Porygon2,Route 48,"Morning, Day, Night",Headbutt,PORYGON2
+234,Stantler,Route 33,"Morning, Day, Night",Headbutt,STANTLER
+235,Smeargle,Route 10,"Morning, Day, Night",,SMEARGLE
+235,Smeargle,Ruins of Alph,"Morning, Day, Night",,SMEARGLE
+236,Tyrogue,Route 33,"Morning, Day, Night",Headbutt,TYROGUE
+237,Hitmontop,Ice Path,"Morning, Day, Night",,HITMONTOP
+237,Hitmontop,Pewter City,"Morning, Day, Night",Headbutt,HITMONTOP
+238,Smoochum,Sprout Tower,"Morning, Day, Night",,SMOOCHUM
+239,Elekid,Route 36,"Morning, Day, Night",Headbutt,ELEKID
+240,Magby,Route 36,"Morning, Day, Night",Headbutt,MAGBY
+241,Miltank,Bell Tower,"Morning, Day, Night",,MILTANK
+241,Miltank,Route 2 (north),"Morning, Day, Night",Headbutt,MILTANK
+242,Blissey,Ice Path,"Morning, Day, Night",,BLISSEY
+242,Blissey,Route 10,"Morning, Day, Night",,BLISSEY
+246,Larvitar,Dark Cave,"Morning, Day, Night",,LARVITAR
+246,Larvitar,New Bark Town,,Headbutt,LARVITAR
+247,Pupitar,Ice Path,"Morning, Day, Night",,PUPITAR
+248,Tyranitar,Mt. Silver Cave,"Morning, Day, Night",,TYRANITAR
+248,Tyranitar,Victory Road,"Morning, Day, Night",,TYRANITAR
+252,Treecko,Violet City,"Morning, Day, Night",,TREECKO
+253,Grovyle,Violet City,,Headbutt,GROVYLE
+254,Sceptile,Mt. Silver Cave,"Morning, Day, Night",,SCEPTILE
+254,Sceptile,Route 22,"Morning, Day, Night",Headbutt,SCEPTILE
+255,Torchic,Azalea Town,"Morning, Day, Night",,TORCHIC
+256,Combusken,Azalea Town,,Headbutt,COMBUSKEN
+257,Blaziken,Mt. Silver Cave,"Morning, Day, Night",,BLAZIKEN
+257,Blaziken,Route 19,"Morning, Day, Night",,BLAZIKEN
+258,Mudkip,Cherrygrove City,"Morning, Day, Night",,MUDKIP
+259,Marshtomp,Cherrygrove City,,Headbutt,MARSHTOMP
+260,Swampert,Mt. Silver Cave,"Morning, Day, Night",,SWAMPERT
+260,Swampert,Route 28,"Morning, Day, Night",,SWAMPERT
+261,Poochyena,Sprout Tower,"Morning, Day, Night",,POOCHYENA
+262,Mightyena,Olivine City,"Morning, Day, Night",,MIGHTYENA
+262,Mightyena,Route 24,"Morning, Day, Night",,MIGHTYENA
+263,Zigzagoon,Route 33,"Morning, Day, Night",,ZIGZAGOON
+264,Linoone,Route 48,"Morning, Day, Night",Headbutt,LINOONE
+264,Linoone,Route 8,"Morning, Day, Night",,LINOONE
+265,Wurmple,Pewter City,,Headbutt,WURMPLE
+265,Wurmple,Route 32,"Morning, Day, Night",,WURMPLE
+267,Beautifly,Route 32,"Morning, Day, Night",Headbutt,BEAUTIFLY
+267,Beautifly,Vermilion City,"Morning, Day, Night",Headbutt,BEAUTIFLY
+269,Dustox,Route 32,"Morning, Day, Night",Headbutt,DUSTOX
+269,Dustox,Vermilion City,"Morning, Day, Night",Headbutt,DUSTOX
+270,Lotad,Cherrygrove City,"Morning, Day, Night",,LOTAD
+270,Lotad,Route 29,"Morning, Day, Night",,LOTAD
+271,Lombre,Ilex Forest,"Morning, Day, Night",,LOMBRE
+271,Lombre,Union Cave,"Morning, Day, Night",,LOMBRE
+272,Ludicolo,Cerulean Cave,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Dark Cave,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Fuchsia City,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Ilex Forest,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Mt. Moon,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Mt. Mortar,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Pallet Town,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 10,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 12,Night,,LUDICOLO
+272,Ludicolo,Route 21,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 32,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 34,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 41,"Morning, Day, Night",,LUDICOLO
+272,Ludicolo,Route 42,"Morning, Day, Night",,LUDICOLO
+273,Seedot,Route 46,"Morning, Day, Night",Headbutt,SEEDOT
+274,Nuzleaf,Route 38,"Morning, Day, Night",Headbutt,NUZLEAF
+275,Shiftry,Route 16,"Morning, Day, Night",Headbutt,SHIFTRY
+275,Shiftry,Route 48,"Morning, Day, Night",,SHIFTRY
+276,Taillow,Cherrygrove City,,Headbutt,TAILLOW
+276,Taillow,Route 46,"Morning, Day, Night",,TAILLOW
+277,Swellow,Route 25,"Morning, Day, Night",Headbutt,SWELLOW
+277,Swellow,Route 42,"Morning, Day, Night",Headbutt,SWELLOW
+278,Wingull,Route 30,"Morning, Day, Night",,WINGULL
+279,Pelipper,Cerulean Cave,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Fuchsia City,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Mt. Moon,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Olivine City,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Route 13,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Route 24,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Route 25,"Morning, Day, Night",Headbutt,PELIPPER
+279,Pelipper,Route 4,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Route 40,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Route 43,"Morning, Day, Night",,PELIPPER
+279,Pelipper,Viridian City,"Morning, Day, Night",,PELIPPER
+280,Ralts,Route 46,"Morning, Day, Night",Headbutt,RALTS
+281,Kirlia,Olivine City,"Morning, Day, Night",,KIRLIA
+282,Gardevoir,Bell Tower,"Morning, Day, Night",,GARDEVOIR
+282,Gardevoir,Mt. Silver Cave,"Morning, Day, Night",,GARDEVOIR
+282,Gardevoir,Route 1,"Morning, Day, Night",Headbutt,GARDEVOIR
+283,Surskit,Route 30,"Morning, Day, Night",,SURSKIT
+283,Surskit,Union Cave,"Morning, Day, Night",,SURSKIT
+284,Masquerain,Route 38,"Morning, Day, Night",Headbutt,MASQUERAIN
+285,Shroomish,Route 46,"Morning, Day, Night",Headbutt,SHROOMISH
+286,Breloom,Route 38,"Morning, Day, Night",Headbutt,BRELOOM
+286,Breloom,Route 8,"Morning, Day, Night",,BRELOOM
+287,Slakoth,Route 25,,Headbutt,SLAKOTH
+287,Slakoth,Route 46,"Morning, Day, Night",,SLAKOTH
+288,Vigoroth,Cianwood City,"Morning, Day, Night",,VIGOROTH
+289,Slaking,Bell Tower,"Morning, Day, Night",,SLAKING
+289,Slaking,Route 28,"Morning, Day, Night",,SLAKING
+290,Nincada,Union Cave,"Morning, Day, Night",,NINCADA
+291,Ninjask,Route 35,"Morning, Day, Night",,NINJASK
+291,Ninjask,Route 7,"Morning, Day, Night",Headbutt,NINJASK
+292,Shedinja,Route 35,"Morning, Day, Night",Headbutt,SHEDINJA
+292,Shedinja,Vermilion City,"Morning, Day, Night",Headbutt,SHEDINJA
+293,Whismur,Union Cave,"Morning, Day, Night",,WHISMUR
+294,Loudred,Mt. Mortar,"Morning, Day, Night",,LOUDRED
+295,Exploud,Bell Tower,"Morning, Day, Night",,EXPLOUD
+295,Exploud,Route 4,"Morning, Day, Night",Headbutt,EXPLOUD
+296,Makuhita,Union Cave,"Morning, Day, Night",,MAKUHITA
+297,Hariyama,Mt. Mortar,"Morning, Day, Night",,HARIYAMA
+297,Hariyama,Rock Tunnel,"Morning, Day, Night",,HARIYAMA
+298,Azurill,Cherrygrove City,"Morning, Day, Night",,AZURILL
+298,Azurill,Dark Cave,"Morning, Day, Night",,AZURILL
+298,Azurill,Ruins of Alph,"Morning, Day, Night",,AZURILL
+299,Nosepass,Ruins of Alph,"Morning, Day, Night",,NOSEPASS
+299,Nosepass,Violet City,"Morning, Day, Night",,NOSEPASS
+300,Skitty,Route 31,"Morning, Day, Night",,SKITTY
+301,Delcatty,National Park,"Morning, Day, Night",,DELCATTY
+301,Delcatty,Route 6,"Morning, Day, Night",Headbutt,DELCATTY
+302,Sableye,Diglett’s Cave,"Morning, Day, Night",,SABLEYE
+302,Sableye,Mt. Silver Cave,"Morning, Day, Night",,SABLEYE
+303,Mawile,Mt. Silver Cave,"Morning, Day, Night",,MAWILE
+303,Mawile,Route 5,"Morning, Day, Night",Headbutt,MAWILE
+303,Mawile,Union Cave,"Morning, Day, Night",,MAWILE
+304,Aron,Dark Cave,"Day, Night",,ARON
+305,Lairon,Cliff Cave,"Morning, Day, Night",,LAIRON
+305,Lairon,Tohjo Falls,"Morning, Day, Night",,LAIRON
+306,Aggron,Mt. Silver Cave,"Morning, Day, Night",,AGGRON
+306,Aggron,Rock Tunnel,"Morning, Day, Night",,AGGRON
+306,Aggron,Route 3,"Morning, Day, Night",,AGGRON
+306,Aggron,Vermilion City,"Morning, Day, Night",,AGGRON
+306,Aggron,Victory Road,"Morning, Day, Night",,AGGRON
+307,Meditite,Ruins of Alph,"Morning, Day, Night",,MEDITITE
+308,Medicham,Bell Tower,"Morning, Day, Night",,MEDICHAM
+308,Medicham,Mt. Silver Cave,"Morning, Day, Night",,MEDICHAM
+308,Medicham,Route 6,"Morning, Day, Night",Headbutt,MEDICHAM
+309,Electrike,Route 32,"Morning, Day, Night",Headbutt,ELECTRIKE
+310,Manectric,Lake of Rage,"Morning, Day, Night",Headbutt,MANECTRIC
+310,Manectric,Mt. Silver,"Morning, Day, Night",,MANECTRIC
+310,Manectric,Route 10,"Morning, Day, Night",,MANECTRIC
+311,Plusle,Route 47,"Morning, Day, Night",,PLUSLE
+311,Plusle,Route 9,"Morning, Day, Night",,PLUSLE
+312,Minun,Route 47,"Morning, Day, Night",,MINUN
+312,Minun,Route 9,"Morning, Day, Night",,MINUN
+313,Volbeat,Route 10,"Morning, Day, Night",,VOLBEAT
+314,Illumise,Route 10,"Morning, Day, Night",,ILLUMISE
+315,Roselia,Olivine City,"Morning, Day, Night",,ROSELIA
+316,Gulpin,Route 36,"Morning, Day, Night",,GULPIN
+317,Swalot,Mt. Mortar,"Morning, Day, Night",,SWALOT
+317,Swalot,Route 17,"Morning, Day, Night",,SWALOT
+318,Carvanha,Dark Cave,"Morning, Day, Night",,CARVANHA
+318,Carvanha,Route 32,"Morning, Day, Night",,CARVANHA
+318,Carvanha,Union Cave,"Morning, Day, Night",,CARVANHA
+319,Sharpedo,Blackthorn City,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Fuchsia City,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Ilex Forest,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Mt. Moon,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Mt. Mortar,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Mt. Silver,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Mt. Silver Cave,Night,,SHARPEDO
+319,Sharpedo,Route 12,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 20,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 21,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 27,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 4,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 40,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 42,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Route 9,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Tohjo Falls,"Morning, Day, Night",,SHARPEDO
+319,Sharpedo,Union Cave,"Morning, Day, Night",,SHARPEDO
+320,Wailmer,Route 43,"Morning, Day, Night",,WAILMER
+320,Wailmer,Union Cave,"Morning, Day, Night",,WAILMER
+321,Wailord,Cherrygrove City,"Morning, Day, Night",,WAILORD
+321,Wailord,Cliff Edge Gate,"Morning, Day, Night",,WAILORD
+321,Wailord,Mt. Mortar,"Morning, Day, Night",,WAILORD
+321,Wailord,Pallet Town,"Morning, Day, Night",,WAILORD
+321,Wailord,Route 13,Night,,WAILORD
+321,Wailord,Route 19,"Morning, Day, Night",,WAILORD
+321,Wailord,Route 20,"Morning, Day, Night",,WAILORD
+321,Wailord,Route 30,"Morning, Day, Night",,WAILORD
+321,Wailord,Route 40,"Morning, Day, Night",,WAILORD
+321,Wailord,Route 6,Night,,WAILORD
+321,Wailord,Slowpoke Well,"Morning, Day, Night",,WAILORD
+321,Wailord,Vermilion City,"Morning, Day, Night",,WAILORD
+321,Wailord,Whirl Islands,"Morning, Day, Night",,WAILORD
+322,Numel,Burned Tower,"Morning, Day, Night",,NUMEL
+323,Camerupt,Dark Cave,"Morning, Day, Night",,CAMERUPT
+323,Camerupt,Diglett’s Cave,"Morning, Day, Night",,CAMERUPT
+323,Camerupt,Mt. Silver Cave,"Morning, Day, Night",,CAMERUPT
+324,Torkoal,Burned Tower,"Morning, Day, Night",,TORKOAL
+324,Torkoal,Cinnabar Island,"Morning, Day, Night",,TORKOAL
+325,Spoink,Ruins of Alph,"Morning, Day, Night",,SPOINK
+326,Grumpig,Ice Path,"Morning, Day, Night",,GRUMPIG
+326,Grumpig,Route 14,"Morning, Day, Night",Headbutt,GRUMPIG
+327,Spinda,Route 24,"Morning, Day, Night",,SPINDA
+327,Spinda,Route 38,"Morning, Day, Night",,SPINDA
+328,Trapinch,Slowpoke Well,"Morning, Day, Night",,TRAPINCH
+329,Vibrava,Blackthorn City,"Morning, Day, Night",,VIBRAVA
+330,Flygon,Victory Road,"Morning, Day, Night",,FLYGON
+331,Cacnea,Route 35,"Morning, Day, Night",Headbutt,CACNEA
+332,Cacturne,Lake of Rage,"Morning, Day, Night",Headbutt,CACTURNE
+332,Cacturne,Route 15,"Morning, Day, Night",Headbutt,CACTURNE
+333,Swablu,Route 39,"Morning, Day, Night",Headbutt,SWABLU
+334,Altaria,Bell Tower,"Morning, Day, Night",,ALTARIA
+334,Altaria,Celadon City,"Morning, Day, Night",Headbutt,ALTARIA
+334,Altaria,Mt. Silver,"Morning, Day, Night",,ALTARIA
+335,Zangoose,Lake of Rage,"Morning, Day, Night",Headbutt,ZANGOOSE
+335,Zangoose,Route 24,"Morning, Day, Night",,ZANGOOSE
+336,Seviper,Lake of Rage,"Morning, Day, Night",Headbutt,SEVIPER
+336,Seviper,Route 24,"Morning, Day, Night",,SEVIPER
+337,Lunatone,Bell Tower,"Morning, Day, Night",,LUNATONE
+337,Lunatone,Rock Tunnel,"Morning, Day, Night",,LUNATONE
+338,Solrock,Bell Tower,"Morning, Day, Night",,SOLROCK
+338,Solrock,Burned Tower,"Morning, Day, Night",,SOLROCK
+338,Solrock,Rock Tunnel,"Morning, Day, Night",,SOLROCK
+339,Barboach,Olivine City,"Morning, Day, Night",,BARBOACH
+339,Barboach,Route 35,"Morning, Day, Night",,BARBOACH
+339,Barboach,Ruins of Alph,"Morning, Day, Night",,BARBOACH
+340,Whiscash,Cerulean Cave,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Cherrygrove City,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Ecruteak City,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Fuchsia City,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Mt. Moon,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Mt. Silver Cave,"Morning, Day, Night",,WHISCASH
+340,Whiscash,New Bark Town,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 13,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 24,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 30,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 42,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 43,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Route 6,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Tohjo Falls,"Morning, Day, Night",,WHISCASH
+340,Whiscash,Whirl Islands,"Morning, Day, Night",,WHISCASH
+341,Corphish,Route 47,"Morning, Day, Night",,CORPHISH
+341,Corphish,Violet City,"Morning, Day, Night",,CORPHISH
+342,Crawdaunt,Cerulean Cave,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Cerulean City,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Cianwood City,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Cinnabar Island,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Cliff Edge Gate,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Mt. Silver Cave,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 10,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 12,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 24,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 27,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 31,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 34,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 4,"Morning, Day, Night",,CRAWDAUNT
+342,Crawdaunt,Route 40,"Morning, Day, Night",,CRAWDAUNT
+343,Baltoy,Ruins of Alph,"Morning, Day, Night",,BALTOY
+344,Claydol,Blackthorn City,"Morning, Day, Night",,CLAYDOL
+344,Claydol,Diglett’s Cave,"Morning, Day, Night",,CLAYDOL
+345,Lileep,Mt. Mortar,"Morning, Day, Night",,LILEEP
+346,Cradily,Mt. Mortar,"Morning, Day, Night",,CRADILY
+346,Cradily,Seafoam Islands,"Morning, Day, Night",,CRADILY
+347,Anorith,Ruins of Alph,"Morning, Day, Night",,ANORITH
+348,Armaldo,Mt. Mortar,"Morning, Day, Night",,ARMALDO
+348,Armaldo,Seafoam Islands,"Morning, Day, Night",,ARMALDO
+349,Feebas,Cliff Edge Gate,"Morning, Day, Night",,FEEBAS
+349,Feebas,Ilex Forest,"Morning, Day, Night",,FEEBAS
+349,Feebas,New Bark Town,"Morning, Day, Night",,FEEBAS
+349,Feebas,Route 47,"Morning, Day, Night",,FEEBAS
+349,Feebas,Slowpoke Well,"Morning, Day, Night",,FEEBAS
+349,Feebas,Union Cave,"Morning, Day, Night",,FEEBAS
+350,Milotic,Cerulean Cave,"Morning, Day, Night",,MILOTIC
+350,Milotic,Cliff Edge Gate,"Morning, Day, Night",,MILOTIC
+350,Milotic,Dragon’s Den,"Morning, Day, Night",,MILOTIC
+350,Milotic,Mt. Mortar,"Morning, Day, Night",,MILOTIC
+350,Milotic,Mt. Silver Cave,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 12,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 13,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 21,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 32,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 4,"Morning, Day, Night",,MILOTIC
+350,Milotic,Route 47,"Morning, Day, Night",,MILOTIC
+350,Milotic,Slowpoke Well,"Morning, Day, Night",,MILOTIC
+350,Milotic,Vermilion City,"Morning, Day, Night",,MILOTIC
+350,Milotic,Violet City,"Morning, Day, Night",,MILOTIC
+350,Milotic,Whirl Islands,"Morning, Day, Night",,MILOTIC
+351,Castform,Route 35,"Morning, Day, Night",,CASTFORM
+351,Castform,Route 7,"Morning, Day, Night",,CASTFORM
+352,Kecleon,Route 38,"Morning, Day, Night",,KECLEON
+352,Kecleon,Route 5,"Morning, Day, Night",Headbutt,KECLEON
+353,Shuppet,Ruins of Alph,"Morning, Day, Night",,SHUPPET
+354,Banette,Dark Cave,"Morning, Day, Night",,BANETTE
+354,Banette,Mt. Moon,"Morning, Day, Night",,BANETTE
+354,Banette,Mt. Silver Cave,"Morning, Day, Night",,BANETTE
+355,Duskull,Ruins of Alph,"Morning, Day, Night",,DUSKULL
+356,Dusclops,Dark Cave,"Morning, Day, Night",,DUSCLOPS
+357,Tropius,Celadon City,"Morning, Day, Night",,TROPIUS
+357,Tropius,Route 43,"Morning, Day, Night",Headbutt,TROPIUS
+358,Chimecho,Cliff Cave,"Morning, Day, Night",,CHIMECHO
+358,Chimecho,Mt. Silver Cave,"Morning, Day, Night",,CHIMECHO
+358,Chimecho,Route 13,"Morning, Day, Night",,CHIMECHO
+359,Absol,Bell Tower,"Morning, Day, Night",,ABSOL
+359,Absol,Mt. Silver Cave,"Morning, Day, Night",,ABSOL
+359,Absol,Route 13,"Morning, Day, Night",Headbutt,ABSOL
+360,Wynaut,Sprout Tower,"Morning, Day, Night",,WYNAUT
+361,Snorunt,Ice Path,"Morning, Day, Night",,SNORUNT
+362,Glalie,Mt. Silver Cave,"Morning, Day, Night",,GLALIE
+362,Glalie,Seafoam Islands,"Morning, Day, Night",,GLALIE
+362,Glalie,Whirl Islands,"Morning, Day, Night",,GLALIE
+363,Spheal,Route 26,Night,,SPHEAL
+363,Spheal,Route 43,Night,,SPHEAL
+363,Spheal,Route 44,"Morning, Day, Night",,SPHEAL
+363,Spheal,Route 47,Night,,SPHEAL
+364,Sealeo,Ecruteak City,"Morning, Day, Night",,SEALEO
+364,Sealeo,Route 34,"Morning, Day, Night",,SEALEO
+364,Sealeo,Route 35,"Morning, Day, Night",,SEALEO
+364,Sealeo,Route 44,"Morning, Day, Night",,SEALEO
+364,Sealeo,Ruins of Alph,"Morning, Day, Night",,SEALEO
+365,Walrein,Cerulean Cave,"Morning, Day, Night",,WALREIN
+365,Walrein,Cinnabar Island,"Morning, Day, Night",,WALREIN
+365,Walrein,Dark Cave,"Morning, Day, Night",,WALREIN
+365,Walrein,Lake of Rage,"Morning, Day, Night",,WALREIN
+365,Walrein,Mt. Mortar,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 12,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 19,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 20,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 22,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 26,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 32,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 42,"Morning, Day, Night",,WALREIN
+365,Walrein,Route 44,"Morning, Day, Night",,WALREIN
+365,Walrein,Whirl Islands,"Morning, Day, Night",,WALREIN
+366,Clamperl,Mt. Silver Cave,"Morning, Day, Night",,CLAMPERL
+366,Clamperl,Route 32,"Morning, Day, Night",,CLAMPERL
+366,Clamperl,Route 35,"Morning, Day, Night",,CLAMPERL
+366,Clamperl,Route 44,"Morning, Day, Night",,CLAMPERL
+367,Huntail,Blackthorn City,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Cerulean Cave,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Dragon’s Den,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Mt. Silver Cave,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Pallet Town,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Route 21,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Route 4,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Route 9,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Ruins of Alph,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Tohjo Falls,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Union Cave,"Morning, Day, Night",,HUNTAIL
+367,Huntail,Whirl Islands,"Morning, Day, Night",,HUNTAIL
+368,Gorebyss,Cerulean Cave,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Fuchsia City,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Mt. Mortar,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Mt. Silver Cave,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Olivine City,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Pallet Town,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Route 21,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Route 34,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Route 4,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Route 45,"Morning, Day, Night",,GOREBYSS
+368,Gorebyss,Route 6,"Morning, Day, Night",,GOREBYSS
+369,Relicanth,Blackthorn City,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Ilex Forest,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Mt. Moon,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Route 19,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Route 25,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Route 44,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Route 9,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Seafoam Islands,"Morning, Day, Night",,RELICANTH
+369,Relicanth,Vermilion City,"Morning, Day, Night",,RELICANTH
+370,Luvdisc,Cerulean Cave,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Dark Cave,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Mt. Moon,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Mt. Mortar,Night,,LUVDISC
+370,Luvdisc,New Bark Town,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Route 10,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Route 21,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Route 25,Night,,LUVDISC
+370,Luvdisc,Route 31,Night,,LUVDISC
+370,Luvdisc,Route 43,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Route 6,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Route 9,Night,,LUVDISC
+370,Luvdisc,Slowpoke Well,"Morning, Day, Night",,LUVDISC
+370,Luvdisc,Vermilion City,"Morning, Day, Night",,LUVDISC
+371,Bagon,Cianwood City,"Morning, Day, Night",,BAGON
+371,Bagon,New Bark Town,,Headbutt,BAGON
+372,Shelgon,Dragon’s Den,"Morning, Day, Night",,SHELGON
+373,Salamence,Mt. Silver Cave,"Morning, Day, Night",,SALAMENCE
+373,Salamence,Victory Road,"Morning, Day, Night",,SALAMENCE
+374,Beldum,Route 32,"Morning, Day, Night",Headbutt,BELDUM
+374,Beldum,Ruins of Alph,"Morning, Day, Night",,BELDUM
+374,Beldum,Violet City,"Morning, Day, Night",,BELDUM
+375,Metang,Bell Tower,"Morning, Day, Night",,METANG
+376,Metagross,Bell Tower,"Morning, Day, Night",,METAGROSS
+376,Metagross,Cerulean Cave,"Morning, Day, Night",,METAGROSS
+376,Metagross,Mt. Silver Cave,"Morning, Day, Night",,METAGROSS
+376,Metagross,Pewter City,"Morning, Day, Night",,METAGROSS
+387,Turtwig,Violet City,"Morning, Day, Night",,TURTWIG
+388,Grotle,Violet City,,Headbutt,GROTLE
+389,Torterra,Route 22,"Morning, Day, Night",Headbutt,TORTERRA
+390,Chimchar,Azalea Town,"Morning, Day, Night",,CHIMCHAR
+391,Monferno,Azalea Town,,Headbutt,MONFERNO
+392,Infernape,Cinnabar Island,"Morning, Day, Night",,INFERNAPE
+393,Piplup,Cherrygrove City,"Morning, Day, Night",,PIPLUP
+394,Prinplup,Cherrygrove City,,Headbutt,PRINPLUP
+395,Empoleon,Route 28,"Morning, Day, Night",,EMPOLEON
+396,Starly,Pewter City,,Headbutt,STARLY
+396,Starly,Route 32,"Morning, Day, Night",,STARLY
+397,Staravia,Route 39,"Morning, Day, Night",Headbutt,STARAVIA
+398,Staraptor,Bell Tower,"Morning, Day, Night",,STARAPTOR
+398,Staraptor,Mt. Silver,"Morning, Day, Night",Headbutt,STARAPTOR
+398,Staraptor,Route 25,"Morning, Day, Night",Headbutt,STARAPTOR
+399,Bidoof,Route 30,"Morning, Day, Night",,BIDOOF
+400,Bibarel,Fuchsia City,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Mt. Moon,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 12,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 21,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 25,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 47,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 48,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Route 6,"Morning, Day, Night",,BIBAREL
+400,Bibarel,Viridian City,"Morning, Day, Night",,BIBAREL
+401,Kricketot,Dark Cave,"Morning, Day, Night",,KRICKETOT
+402,Kricketune,Dark Cave,"Morning, Day, Night",,KRICKETUNE
+402,Kricketune,Vermilion City,"Morning, Day, Night",,KRICKETUNE
+403,Shinx,Route 32,"Morning, Day, Night",Headbutt,SHINX
+404,Luxio,Cianwood City,"Morning, Day, Night",,LUXIO
+405,Luxray,Route 26,"Morning, Day, Night",,LUXRAY
+406,Budew,Route 29,"Morning, Day, Night",Headbutt,BUDEW
+407,Roserade,Olivine City,"Morning, Day, Night",,ROSERADE
+407,Roserade,Route 2 (south),"Morning, Day, Night",Headbutt,ROSERADE
+408,Cranidos,Burned Tower,"Morning, Day, Night",,CRANIDOS
+408,Cranidos,Ruins of Alph,"Morning, Day, Night",,CRANIDOS
+409,Rampardos,Mt. Mortar,"Morning, Day, Night",,RAMPARDOS
+409,Rampardos,Seafoam Islands,"Morning, Day, Night",,RAMPARDOS
+410,Shieldon,Ruins of Alph,"Morning, Day, Night",,SHIELDON
+411,Bastiodon,Mt. Mortar,"Morning, Day, Night",,BASTIODON
+411,Bastiodon,Seafoam Islands,"Morning, Day, Night",,BASTIODON
+412,Burmy,Route 33,"Morning, Day, Night",Headbutt,BURMY
+412,Burmy,Route 38,,Headbutt,BURMY
+413,Wormadam,Route 9,"Morning, Day, Night",,WORMADAM
+414,Mothim,Route 9,"Morning, Day, Night",,MOTHIM
+415,Combee,National Park,"Morning, Day, Night",,COMBEE
+415,Combee,Route 25,,Headbutt,COMBEE
+416,Vespiquen,Route 16,"Morning, Day, Night",Headbutt,VESPIQUEN
+416,Vespiquen,Route 39,"Morning, Day, Night",Headbutt,VESPIQUEN
+417,Pachirisu,Cerulean City,"Morning, Day, Night",,PACHIRISU
+417,Pachirisu,Ecruteak City,"Morning, Day, Night",,PACHIRISU
+418,Buizel,Blackthorn City,"Morning, Day, Night",,BUIZEL
+418,Buizel,Ecruteak City,"Morning, Day, Night",,BUIZEL
+418,Buizel,Route 34,"Morning, Day, Night",,BUIZEL
+419,Floatzel,Cerulean Cave,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Fuchsia City,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Mt. Mortar,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Route 13,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Route 24,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Route 35,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Route 42,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Route 43,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Ruins of Alph,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Slowpoke Well,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Tohjo Falls,"Morning, Day, Night",,FLOATZEL
+419,Floatzel,Viridian City,"Morning, Day, Night",,FLOATZEL
+420,Cherubi,National Park,,Headbutt,CHERUBI
+420,Cherubi,Route 33,"Morning, Day, Night",,CHERUBI
+421,Cherrim,Route 42,"Morning, Day, Night",Headbutt,CHERRIM
+421,Cherrim,Route 8,"Morning, Day, Night",,CHERRIM
+422,Shellos,Ecruteak City,"Morning, Day, Night",,SHELLOS
+422,Shellos,Union Cave,"Morning, Day, Night",,SHELLOS
+423,Gastrodon,Cerulean Cave,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Cerulean City,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Cinnabar Island,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Cliff Edge Gate,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Dark Cave,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Fuchsia City,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Mt. Moon,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Mt. Silver Cave,Night,,GASTRODON
+423,Gastrodon,Olivine City,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 10,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 24,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 25,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 32,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 35,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 4,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Route 9,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Tohjo Falls,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Union Cave,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Viridian City,"Morning, Day, Night",,GASTRODON
+423,Gastrodon,Whirl Islands,"Morning, Day, Night",,GASTRODON
+424,Ambipom,Route 14,"Morning, Day, Night",Headbutt,AMBIPOM
+424,Ambipom,Route 44,"Morning, Day, Night",Headbutt,AMBIPOM
+425,Drifloon,Union Cave,"Morning, Day, Night",,DRIFLOON
+426,Drifblim,Bell Tower,"Morning, Day, Night",,DRIFBLIM
+426,Drifblim,Seafoam Islands,"Morning, Day, Night",,DRIFBLIM
+427,Buneary,National Park,"Morning, Day, Night",Headbutt,BUNEARY
+428,Lopunny,Cerulean City,"Morning, Day, Night",Headbutt,LOPUNNY
+428,Lopunny,Mt. Silver,"Morning, Day, Night",,LOPUNNY
+428,Lopunny,Route 44,"Morning, Day, Night",Headbutt,LOPUNNY
+429,Mismagius,Bell Tower,"Morning, Day, Night",,MISMAGIUS
+429,Mismagius,Seafoam Islands,"Morning, Day, Night",,MISMAGIUS
+430,Honchkrow,Bell Tower,"Morning, Day, Night",,HONCHKROW
+430,Honchkrow,Route 3,"Morning, Day, Night",,HONCHKROW
+431,Glameow,National Park,"Morning, Day, Night",Headbutt,GLAMEOW
+432,Purugly,Route 45,"Morning, Day, Night",,PURUGLY
+432,Purugly,Route 5,"Morning, Day, Night",,PURUGLY
+433,Chingling,Sprout Tower,"Morning, Day, Night",,CHINGLING
+434,Stunky,Union Cave,"Morning, Day, Night",,STUNKY
+435,Skuntank,Dark Cave,"Morning, Day, Night",,SKUNTANK
+435,Skuntank,Route 11,"Morning, Day, Night",Headbutt,SKUNTANK
+436,Bronzor,Ruins of Alph,"Morning, Day, Night",,BRONZOR
+437,Bronzong,Ice Path,"Morning, Day, Night",,BRONZONG
+437,Bronzong,Seafoam Islands,"Morning, Day, Night",,BRONZONG
+438,Bonsly,Dark Cave,"Morning, Day, Night",,BONSLY
+439,Mime Jr.,Sprout Tower,"Morning, Day, Night",,MIME_JR
+440,Happiny,Route 31,"Morning, Day, Night",Headbutt,HAPPINY
+441,Chatot,Lake of Rage,"Morning, Day, Night",,CHATOT
+441,Chatot,Route 25,"Morning, Day, Night",Headbutt,CHATOT
+442,Spiritomb,Bell Tower,"Morning, Day, Night",,SPIRITOMB
+442,Spiritomb,Pewter City,"Morning, Day, Night",Headbutt,SPIRITOMB
+443,Gible,New Bark Town,,Headbutt,GIBLE
+443,Gible,Ruins of Alph,"Morning, Day, Night",,GIBLE
+444,Gabite,Dragon’s Den,"Morning, Day, Night",,GABITE
+445,Garchomp,Mt. Silver Cave,"Morning, Day, Night",,GARCHOMP
+445,Garchomp,Victory Road,"Morning, Day, Night",,GARCHOMP
+446,Munchlax,National Park,"Morning, Day, Night",Headbutt,MUNCHLAX
+447,Riolu,Ecruteak City,"Morning, Day, Night",Headbutt,RIOLU
+448,Lucario,Bell Tower,"Morning, Day, Night",,LUCARIO
+448,Lucario,Mt. Silver Cave,"Morning, Day, Night",Headbutt,LUCARIO
+448,Lucario,Pallet Town,"Morning, Day, Night",,LUCARIO
+449,Hippopotas,Ruins of Alph,"Morning, Day, Night",,HIPPOPOTAS
+450,Hippowdon,Mahogany Town,"Morning, Day, Night",,HIPPOWDON
+450,Hippowdon,Route 21,"Morning, Day, Night",Headbutt,HIPPOWDON
+451,Skorupi,Union Cave,"Morning, Day, Night",,SKORUPI
+452,Drapion,Bell Tower,"Morning, Day, Night",,DRAPION
+452,Drapion,Seafoam Islands,"Morning, Day, Night",,DRAPION
+453,Croagunk,Cliff Cave,"Morning, Day, Night",,CROAGUNK
+454,Toxicroak,Whirl Islands,"Morning, Day, Night",,TOXICROAK
+455,Carnivine,Route 10,"Morning, Day, Night",,CARNIVINE
+455,Carnivine,Route 42,"Morning, Day, Night",,CARNIVINE
+456,Finneon,Route 40,"Morning, Day, Night",,FINNEON
+456,Finneon,Route 42,"Morning, Day, Night",,FINNEON
+457,Lumineon,Cerulean Cave,Night,,LUMINEON
+457,Lumineon,Cerulean City,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Cherrygrove City,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Cinnabar Island,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Mt. Moon,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Mt. Mortar,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Mt. Silver Cave,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Pallet Town,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Route 13,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Route 4,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Route 40,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Route 43,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Seafoam Islands,"Morning, Day, Night",,LUMINEON
+457,Lumineon,Whirl Islands,"Morning, Day, Night",,LUMINEON
+458,Mantyke,Ilex Forest,"Morning, Day, Night",,MANTYKE
+458,Mantyke,Mt. Silver Cave,"Morning, Day, Night",,MANTYKE
+458,Mantyke,Route 43,"Morning, Day, Night",,MANTYKE
+459,Snover,Ice Path,"Morning, Day, Night",,SNOVER
+460,Abomasnow,Ice Path,"Morning, Day, Night",,ABOMASNOW
+460,Abomasnow,Mt. Silver Cave,"Morning, Day, Night",,ABOMASNOW
+460,Abomasnow,Seafoam Islands,"Morning, Day, Night",,ABOMASNOW
+461,Weavile,Ice Path,"Morning, Day, Night",,WEAVILE
+461,Weavile,Seafoam Islands,"Morning, Day, Night",,WEAVILE
+462,Magnezone,Bell Tower,"Morning, Day, Night",,MAGNEZONE
+462,Magnezone,Pallet Town,"Morning, Day, Night",,MAGNEZONE
+463,Lickilicky,Cliff Cave,"Morning, Day, Night",,LICKILICKY
+463,Lickilicky,Viridian City,"Morning, Day, Night",Headbutt,LICKILICKY
+464,Rhyperior,Cerulean Cave,"Morning, Day, Night",,RHYPERIOR
+464,Rhyperior,Victory Road,"Morning, Day, Night",,RHYPERIOR
+465,Tangrowth,Route 22,"Morning, Day, Night",,TANGROWTH
+465,Tangrowth,Route 47,"Morning, Day, Night",Headbutt,TANGROWTH
+466,Electivire,Cerulean Cave,"Morning, Day, Night",,ELECTIVIRE
+466,Electivire,Victory Road,"Morning, Day, Night",,ELECTIVIRE
+467,Magmortar,Cerulean Cave,"Morning, Day, Night",,MAGMORTAR
+467,Magmortar,Victory Road,"Morning, Day, Night",,MAGMORTAR
+468,Togekiss,Mahogany Town,"Morning, Day, Night",,TOGEKISS
+468,Togekiss,Pallet Town,"Morning, Day, Night",,TOGEKISS
+469,Yanmega,Bell Tower,"Morning, Day, Night",,YANMEGA
+469,Yanmega,Viridian Forest,"Morning, Day, Night",,YANMEGA
+470,Leafeon,Viridian Forest,"Morning, Day, Night",Headbutt,LEAFEON
+471,Glaceon,Seafoam Islands,"Morning, Day, Night",,GLACEON
+472,Gliscor,Tohjo Falls,"Morning, Day, Night",,GLISCOR
+473,Mamoswine,Ice Path,"Morning, Day, Night",,MAMOSWINE
+473,Mamoswine,Route 26,"Morning, Day, Night",,MAMOSWINE
+474,Porygon-Z,Bell Tower,"Morning, Day, Night",,PORYGON_Z
+474,Porygon-Z,Cerulean Cave,"Morning, Day, Night",,PORYGON_Z
+475,Gallade,Bell Tower,"Morning, Day, Night",,GALLADE
+475,Gallade,Mt. Silver Cave,"Morning, Day, Night",,GALLADE
+475,Gallade,Route 1,"Morning, Day, Night",Headbutt,GALLADE
+476,Probopass,Bell Tower,"Morning, Day, Night",,PROBOPASS
+476,Probopass,Route 21,"Morning, Day, Night",,PROBOPASS
+477,Dusknoir,Victory Road,"Morning, Day, Night",,DUSKNOIR
+478,Froslass,Mt. Silver Cave,"Morning, Day, Night",,FROSLASS
+478,Froslass,Seafoam Islands,"Morning, Day, Night",,FROSLASS
+478,Froslass,Whirl Islands,"Morning, Day, Night",,FROSLASS
+479,Rotom,Ice Path,"Morning, Day, Night",,ROTOM
+479,Rotom,Route 13,"Morning, Day, Night",,ROTOM
+479,Rotom,Route 26,"Morning, Day, Night",,ROTOM
+479,Rotom,Tohjo Falls,"Morning, Day, Night",,ROTOM
+479,Rotom,Union Cave,"Morning, Day, Night",,ROTOM
+495,Snivy,Violet City,"Morning, Day, Night",,SNIVY
+496,Servine,Violet City,,Headbutt,SERVINE
+497,Serperior,Route 21,"Morning, Day, Night",,SERPERIOR
+498,Tepig,Azalea Town,"Morning, Day, Night",,TEPIG
+499,Pignite,Azalea Town,,Headbutt,PIGNITE
+500,Emboar,Mt. Silver Cave,"Morning, Day, Night",,EMBOAR
+500,Emboar,Route 19,"Morning, Day, Night",,EMBOAR
+501,Oshawott,Cherrygrove City,"Morning, Day, Night",,OSHAWOTT
+502,Dewott,Cherrygrove City,,Headbutt,DEWOTT
+503,Samurott,Cherrygrove City,"Morning, Day, Night",,SAMUROTT
+503,Samurott,Route 13,"Morning, Day, Night",Headbutt,SAMUROTT
+503,Samurott,Route 19,"Morning, Day, Night",,SAMUROTT
+503,Samurott,Route 27,"Morning, Day, Night",,SAMUROTT
+503,Samurott,Route 32,"Morning, Day, Night",,SAMUROTT
+504,Patrat,Route 34,"Morning, Day, Night",,PATRAT
+505,Watchog,Route 42,"Morning, Day, Night",Headbutt,WATCHOG
+505,Watchog,Route 6,"Morning, Day, Night",,WATCHOG
+506,Lillipup,Route 30,"Morning, Day, Night",Headbutt,LILLIPUP
+507,Herdier,Mt. Mortar,"Morning, Day, Night",,HERDIER
+508,Stoutland,Route 3,"Morning, Day, Night",,STOUTLAND
+508,Stoutland,Route 44,"Morning, Day, Night",Headbutt,STOUTLAND
+509,Purrloin,Sprout Tower,"Morning, Day, Night",,PURRLOIN
+510,Liepard,Route 35,"Morning, Day, Night",,LIEPARD
+510,Liepard,Route 7,"Morning, Day, Night",Headbutt,LIEPARD
+511,Pansage,Route 29,"Morning, Day, Night",Headbutt,PANSAGE
+512,Simisage,Blackthorn City,"Morning, Day, Night",,SIMISAGE
+512,Simisage,Viridian Forest,"Morning, Day, Night",Headbutt,SIMISAGE
+513,Pansear,Burned Tower,"Morning, Day, Night",,PANSEAR
+514,Simisear,Blackthorn City,"Morning, Day, Night",,SIMISEAR
+514,Simisear,Cinnabar Island,"Morning, Day, Night",,SIMISEAR
+515,Panpour,New Bark Town,"Morning, Day, Night",,PANPOUR
+515,Panpour,Olivine City,"Morning, Day, Night",,PANPOUR
+516,Simipour,Cerulean City,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Cliff Edge Gate,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Route 12,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Route 22,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Route 26,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Route 28,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Route 32,"Morning, Day, Night",,SIMIPOUR
+516,Simipour,Slowpoke Well,"Morning, Day, Night",,SIMIPOUR
+517,Munna,Sprout Tower,"Morning, Day, Night",,MUNNA
+518,Musharna,Bell Tower,"Morning, Day, Night",,MUSHARNA
+518,Musharna,Route 14,"Morning, Day, Night",Headbutt,MUSHARNA
+519,Pidove,Route 30,"Morning, Day, Night",Headbutt,PIDOVE
+520,Tranquill,Ecruteak City,"Morning, Day, Night",Headbutt,TRANQUILL
+521,Unfezant,Route 17,"Morning, Day, Night",,UNFEZANT
+521,Unfezant,Route 42,"Morning, Day, Night",Headbutt,UNFEZANT
+522,Blitzle,Route 36,"Morning, Day, Night",Headbutt,BLITZLE
+523,Zebstrika,Lake of Rage,"Morning, Day, Night",Headbutt,ZEBSTRIKA
+523,Zebstrika,Route 2 (north),"Morning, Day, Night",Headbutt,ZEBSTRIKA
+524,Roggenrola,Dark Cave,"Morning, Day, Night",,ROGGENROLA
+525,Boldore,Cliff Cave,"Morning, Day, Night",,BOLDORE
+526,Gigalith,Tohjo Falls,"Morning, Day, Night",,GIGALITH
+526,Gigalith,Vermilion City,"Morning, Day, Night",,GIGALITH
+527,Woobat,Sprout Tower,"Morning, Day, Night",,WOOBAT
+528,Swoobat,Mt. Mortar,"Morning, Day, Night",,SWOOBAT
+528,Swoobat,Route 17,"Morning, Day, Night",,SWOOBAT
+529,Drilbur,Slowpoke Well,"Morning, Day, Night",,DRILBUR
+530,Excadrill,Mt. Mortar,"Morning, Day, Night",,EXCADRILL
+530,Excadrill,Mt. Silver Cave,"Morning, Day, Night",,EXCADRILL
+530,Excadrill,Route 3,"Morning, Day, Night",,EXCADRILL
+530,Excadrill,Seafoam Islands,"Morning, Day, Night",,EXCADRILL
+531,Audino,Mt. Silver,"Morning, Day, Night",Headbutt,AUDINO
+531,Audino,Route 13,"Morning, Day, Night",Headbutt,AUDINO
+531,Audino,Slowpoke Well,"Morning, Day, Night",,AUDINO
+532,Timburr,Slowpoke Well,"Morning, Day, Night",,TIMBURR
+533,Gurdurr,Whirl Islands,"Morning, Day, Night",,GURDURR
+534,Conkeldurr,Route 1,"Morning, Day, Night",Headbutt,CONKELDURR
+534,Conkeldurr,Whirl Islands,"Morning, Day, Night",,CONKELDURR
+535,Tympole,Ecruteak City,"Morning, Day, Night",,TYMPOLE
+535,Tympole,Route 30,Night,,TYMPOLE
+535,Tympole,Union Cave,"Morning, Day, Night",,TYMPOLE
+536,Palpitoad,Olivine City,"Morning, Day, Night",,PALPITOAD
+536,Palpitoad,Route 42,"Morning, Day, Night",,PALPITOAD
+536,Palpitoad,Route 44,"Morning, Day, Night",,PALPITOAD
+536,Palpitoad,Route 45,"Morning, Day, Night",,PALPITOAD
+536,Palpitoad,Violet City,"Morning, Day, Night",,PALPITOAD
+537,Seismitoad,Blackthorn City,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Cerulean City,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Cianwood City,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Dark Cave,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Dragon’s Den,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Lake of Rage,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Route 10,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Route 20,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Route 21,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Route 26,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Route 47,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Ruins of Alph,"Morning, Day, Night",,SEISMITOAD
+537,Seismitoad,Viridian City,"Morning, Day, Night",,SEISMITOAD
+538,Throh,Route 7,"Morning, Day, Night",,THROH
+538,Throh,Whirl Islands,"Morning, Day, Night",,THROH
+539,Sawk,Route 7,"Morning, Day, Night",Headbutt,SAWK
+539,Sawk,Whirl Islands,"Morning, Day, Night",,SAWK
+540,Sewaddle,Route 29,"Morning, Day, Night",Headbutt,SEWADDLE
+541,Swadloon,National Park,"Morning, Day, Night",,SWADLOON
+542,Leavanny,Bell Tower,"Morning, Day, Night",,LEAVANNY
+542,Leavanny,Viridian Forest,"Morning, Day, Night",,LEAVANNY
+543,Venipede,Dark Cave,"Morning, Day, Night",,VENIPEDE
+544,Whirlipede,Union Cave,"Morning, Day, Night",,WHIRLIPEDE
+545,Scolipede,Mt. Silver Cave,"Morning, Day, Night",Headbutt,SCOLIPEDE
+545,Scolipede,Route 16 (new grass),"Morning, Day, Night",Headbutt,SCOLIPEDE
+545,Scolipede,Whirl Islands,"Morning, Day, Night",,SCOLIPEDE
+546,Cottonee,Route 34,"Morning, Day, Night",Headbutt,COTTONEE
+547,Whimsicott,Route 16,"Morning, Day, Night",Headbutt,WHIMSICOTT
+547,Whimsicott,Route 43,"Morning, Day, Night",Headbutt,WHIMSICOTT
+548,Petilil,Route 35,"Morning, Day, Night",Headbutt,PETILIL
+549,Lilligant,Cerulean City,"Morning, Day, Night",Headbutt,LILLIGANT
+549,Lilligant,Route 48,"Morning, Day, Night",Headbutt,LILLIGANT
+550,Basculin,Cerulean Cave,"Morning, Day, Night",,BASCULIN
+550,Basculin,Cherrygrove City,"Morning, Day, Night",,BASCULIN
+550,Basculin,Fuchsia City,"Morning, Day, Night",,BASCULIN
+550,Basculin,Lake of Rage,"Morning, Day, Night",,BASCULIN
+550,Basculin,Mt. Moon,"Morning, Day, Night",,BASCULIN
+550,Basculin,Mt. Mortar,"Morning, Day, Night",,BASCULIN
+550,Basculin,New Bark Town,"Morning, Day, Night",,BASCULIN
+550,Basculin,Olivine City,Night,,BASCULIN
+550,Basculin,Route 10,Night,,BASCULIN
+550,Basculin,Route 12,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 20,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 22,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 24,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 25,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 41,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 43,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 44,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 6,"Morning, Day, Night",,BASCULIN
+550,Basculin,Route 9,"Morning, Day, Night",,BASCULIN
+550,Basculin,Ruins of Alph,"Morning, Day, Night",,BASCULIN
+550,Basculin,Tohjo Falls,"Morning, Day, Night",,BASCULIN
+550,Basculin,Union Cave,"Morning, Day, Night",,BASCULIN
+550,Basculin,Vermilion City,"Morning, Day, Night",,BASCULIN
+550,Basculin,Viridian City,"Morning, Day, Night",,BASCULIN
+550,Basculin,Whirl Islands,"Morning, Day, Night",,BASCULIN
+551,Sandile,Slowpoke Well,"Morning, Day, Night",,SANDILE
+552,Krokorok,Mt. Mortar,"Morning, Day, Night",,KROKOROK
+553,Krookodile,Route 19,"Morning, Day, Night",,KROOKODILE
+553,Krookodile,Whirl Islands,"Morning, Day, Night",,KROOKODILE
+554,Darumaka,Burned Tower,"Morning, Day, Night",,DARUMAKA
+554,Darumaka,Ice Path,"Morning, Day, Night",,DARUMAKA
+555,Darmanitan,Seafoam Islands,"Morning, Day, Night",,DARMANITAN
+555,Darmanitan,Whirl Islands,"Morning, Day, Night",,DARMANITAN
+556,Maractus,Mahogany Town,"Morning, Day, Night",,MARACTUS
+556,Maractus,Route 16 (new grass),"Morning, Day, Night",,MARACTUS
+558,Crustle,Rock Tunnel,"Morning, Day, Night",,CRUSTLE
+558,Crustle,Whirl Islands,"Morning, Day, Night",,CRUSTLE
+559,Scraggy,Union Cave,"Morning, Day, Night",,SCRAGGY
+560,Scrafty,Mt. Silver Cave,"Morning, Day, Night",,SCRAFTY
+560,Scrafty,Route 15,"Morning, Day, Night",Headbutt,SCRAFTY
+560,Scrafty,Whirl Islands,"Morning, Day, Night",,SCRAFTY
+561,Sigilyph,Bell Tower,"Morning, Day, Night",,SIGILYPH
+561,Sigilyph,Route 2 (north),"Morning, Day, Night",Headbutt,SIGILYPH
+562,Yamask,Ruins of Alph,"Morning, Day, Night",,YAMASK
+563,Cofagrigus,Dark Cave,"Morning, Day, Night",,COFAGRIGUS
+563,Cofagrigus,Mt. Moon,"Morning, Day, Night",,COFAGRIGUS
+564,Tirtouga,Ilex Forest,"Morning, Day, Night",,TIRTOUGA
+564,Tirtouga,Route 44,"Morning, Day, Night",,TIRTOUGA
+565,Carracosta,Cerulean Cave,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Cerulean City,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Cianwood City,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Dark Cave,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Ecruteak City,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Mt. Mortar,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Pallet Town,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 13,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 25,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 27,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 32,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 42,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Route 47,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Seafoam Islands,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Tohjo Falls,"Morning, Day, Night",,CARRACOSTA
+565,Carracosta,Whirl Islands,"Morning, Day, Night",,CARRACOSTA
+566,Archen,Mahogany Town,"Morning, Day, Night",,ARCHEN
+566,Archen,Ruins of Alph,"Morning, Day, Night",,ARCHEN
+567,Archeops,Mt. Moon,"Morning, Day, Night",,ARCHEOPS
+567,Archeops,Rock Tunnel,"Morning, Day, Night",,ARCHEOPS
+567,Archeops,Route 45,"Morning, Day, Night",,ARCHEOPS
+568,Trubbish,Route 34,"Morning, Day, Night",,TRUBBISH
+569,Garbodor,Route 11,"Morning, Day, Night",Headbutt,GARBODOR
+569,Garbodor,Tohjo Falls,"Morning, Day, Night",,GARBODOR
+570,Zorua,Union Cave,"Morning, Day, Night",,ZORUA
+571,Zoroark,Route 44,"Morning, Day, Night",Headbutt,ZOROARK
+571,Zoroark,Viridian City,"Morning, Day, Night",,ZOROARK
+572,Minccino,Route 34,"Morning, Day, Night",Headbutt,MINCCINO
+573,Cinccino,Route 44,"Morning, Day, Night",,CINCCINO
+573,Cinccino,Route 5,"Morning, Day, Night",Headbutt,CINCCINO
+574,Gothita,Sprout Tower,"Morning, Day, Night",,GOTHITA
+575,Gothorita,Lake of Rage,"Morning, Day, Night",Headbutt,GOTHORITA
+576,Gothitelle,Bell Tower,"Morning, Day, Night",,GOTHITELLE
+576,Gothitelle,Fuchsia City,"Morning, Day, Night",Headbutt,GOTHITELLE
+577,Solosis,Ruins of Alph,"Morning, Day, Night",,SOLOSIS
+578,Duosion,Ice Path,"Morning, Day, Night",,DUOSION
+579,Reuniclus,Bell Tower,"Morning, Day, Night",,REUNICLUS
+579,Reuniclus,Fuchsia City,"Morning, Day, Night",Headbutt,REUNICLUS
+580,Ducklett,Route 35,"Morning, Day, Night",,DUCKLETT
+580,Ducklett,Route 40,"Morning, Day, Night",,DUCKLETT
+581,Swanna,Celadon City,"Morning, Day, Night",,SWANNA
+581,Swanna,Cherrygrove City,"Morning, Day, Night",,SWANNA
+581,Swanna,Fuchsia City,"Morning, Day, Night",,SWANNA
+581,Swanna,Pallet Town,"Morning, Day, Night",,SWANNA
+581,Swanna,Route 13,"Morning, Day, Night",,SWANNA
+581,Swanna,Route 19,"Morning, Day, Night",,SWANNA
+581,Swanna,Route 24,"Morning, Day, Night",,SWANNA
+581,Swanna,Route 35,"Morning, Day, Night",,SWANNA
+581,Swanna,Route 4,"Morning, Day, Night",,SWANNA
+582,Vanillite,Route 37,"Morning, Day, Night",Headbutt,VANILLITE
+583,Vanillish,Ice Path,"Morning, Day, Night",,VANILLISH
+584,Vanilluxe,Ice Path,"Morning, Day, Night",,VANILLUXE
+584,Vanilluxe,Seafoam Islands,"Morning, Day, Night",,VANILLUXE
+585,Deerling,National Park,"Morning, Day, Night",,DEERLING
+586,Sawsbuck,Mahogany Town,"Morning, Day, Night",,SAWSBUCK
+586,Sawsbuck,Route 14,"Morning, Day, Night",,SAWSBUCK
+586,Sawsbuck,Route 43,"Morning, Day, Night",,SAWSBUCK
+586,Sawsbuck,Route 44,"Morning, Day, Night",,SAWSBUCK
+587,Emolga,Route 24,"Morning, Day, Night",,EMOLGA
+587,Emolga,Route 47,"Morning, Day, Night",Headbutt,EMOLGA
+588,Karrablast,Ilex Forest,"Morning, Day, Night",Headbutt,KARRABLAST
+589,Escavalier,Bell Tower,"Morning, Day, Night",,ESCAVALIER
+589,Escavalier,Route 18,"Morning, Day, Night",Headbutt,ESCAVALIER
+590,Foongus,Route 38,"Morning, Day, Night",Headbutt,FOONGUS
+591,Amoonguss,Route 11,"Morning, Day, Night",Headbutt,AMOONGUSS
+591,Amoonguss,Route 45,"Morning, Day, Night",,AMOONGUSS
+592,Frillish,Lake of Rage,"Morning, Day, Night",,FRILLISH
+592,Frillish,Olivine City,"Morning, Day, Night",,FRILLISH
+592,Frillish,Route 34,"Morning, Day, Night",,FRILLISH
+592,Frillish,Route 42,"Morning, Day, Night",,FRILLISH
+592,Frillish,Ruins of Alph,"Morning, Day, Night",,FRILLISH
+592,Frillish,Union Cave,"Morning, Day, Night",,FRILLISH
+593,Jellicent,Blackthorn City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Cerulean Cave,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Cerulean City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Cianwood City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Mt. Moon,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Mt. Mortar,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Mt. Silver Cave,Night,,JELLICENT
+593,Jellicent,New Bark Town,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Pallet Town,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 13,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 20,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 21,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 24,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 25,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 26,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 31,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 4,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 40,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 45,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Route 9,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Union Cave,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Vermilion City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Violet City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Viridian City,"Morning, Day, Night",,JELLICENT
+593,Jellicent,Whirl Islands,"Morning, Day, Night",,JELLICENT
+594,Alomomola,Cerulean City,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Dark Cave,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 22,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 25,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 26,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 41,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 44,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Route 9,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Slowpoke Well,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Tohjo Falls,"Morning, Day, Night",,ALOMOMOLA
+594,Alomomola,Viridian City,"Morning, Day, Night",,ALOMOMOLA
+595,Joltik,Ruins of Alph,"Morning, Day, Night",,JOLTIK
+596,Galvantula,Bell Tower,"Morning, Day, Night",,GALVANTULA
+596,Galvantula,Route 10,"Morning, Day, Night",,GALVANTULA
+597,Ferroseed,Mt. Mortar,"Morning, Day, Night",,FERROSEED
+598,Ferrothorn,Route 11,"Morning, Day, Night",Headbutt,FERROTHORN
+598,Ferrothorn,Tohjo Falls,"Morning, Day, Night",,FERROTHORN
+599,Klink,Ecruteak City,"Morning, Day, Night",Headbutt,KLINK
+600,Klang,Route 44,"Morning, Day, Night",Headbutt,KLANG
+601,Klinklang,Route 19,"Morning, Day, Night",,KLINKLANG
+601,Klinklang,Whirl Islands,"Morning, Day, Night",,KLINKLANG
+602,Tynamo,Route 47,"Morning, Day, Night",,TYNAMO
+602,Tynamo,Ruins of Alph,"Morning, Day, Night",,TYNAMO
+602,Tynamo,Union Cave,"Morning, Day, Night",,TYNAMO
+603,Eelektrik,Blackthorn City,"Morning, Day, Night",,EELEKTRIK
+603,Eelektrik,Cianwood City,"Morning, Day, Night",,EELEKTRIK
+603,Eelektrik,Dark Cave,"Morning, Day, Night",,EELEKTRIK
+603,Eelektrik,Mt. Mortar,"Morning, Day, Night",,EELEKTRIK
+603,Eelektrik,Olivine City,"Morning, Day, Night",,EELEKTRIK
+603,Eelektrik,Route 42,"Morning, Day, Night",,EELEKTRIK
+604,Eelektross,Bell Tower,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Cerulean Cave,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Cianwood City,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Dark Cave,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Mt. Moon,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Mt. Mortar,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Mt. Silver Cave,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Route 43,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Seafoam Islands,"Morning, Day, Night",,EELEKTROSS
+604,Eelektross,Tohjo Falls,"Morning, Day, Night",,EELEKTROSS
+605,Elgyem,Ruins of Alph,"Morning, Day, Night",,ELGYEM
+606,Beheeyem,Bell Tower,"Morning, Day, Night",,BEHEEYEM
+606,Beheeyem,Route 2 (south),"Morning, Day, Night",Headbutt,BEHEEYEM
+607,Litwick,Ruins of Alph,"Morning, Day, Night",,LITWICK
+608,Lampent,Route 44,"Morning, Day, Night",Headbutt,LAMPENT
+609,Chandelure,Bell Tower,"Morning, Day, Night",,CHANDELURE
+609,Chandelure,Mt. Silver Cave,"Morning, Day, Night",,CHANDELURE
+609,Chandelure,Seafoam Islands,"Morning, Day, Night",,CHANDELURE
+610,Axew,Burned Tower,"Morning, Day, Night",,AXEW
+610,Axew,New Bark Town,,Headbutt,AXEW
+611,Fraxure,Dragon’s Den,"Morning, Day, Night",,FRAXURE
+612,Haxorus,Cerulean Cave,"Morning, Day, Night",,HAXORUS
+612,Haxorus,Victory Road,"Morning, Day, Night",,HAXORUS
+613,Cubchoo,Ice Path,"Morning, Day, Night",,CUBCHOO
+614,Beartic,Ice Path,"Morning, Day, Night",,BEARTIC
+614,Beartic,Seafoam Islands,"Morning, Day, Night",,BEARTIC
+615,Cryogonal,Ice Path,"Morning, Day, Night",,CRYOGONAL
+615,Cryogonal,Seafoam Islands,"Morning, Day, Night",,CRYOGONAL
+616,Shelmet,Ilex Forest,"Morning, Day, Night",Headbutt,SHELMET
+617,Accelgor,Bell Tower,"Morning, Day, Night",,ACCELGOR
+617,Accelgor,Route 18,"Morning, Day, Night",Headbutt,ACCELGOR
+618,Stunfisk,Fuchsia City,"Morning, Day, Night",Headbutt,STUNFISK
+618,Stunfisk,Whirl Islands,"Morning, Day, Night",,STUNFISK
+619,Mienfoo,Mt. Mortar,"Morning, Day, Night",,MIENFOO
+620,Mienshao,Seafoam Islands,"Morning, Day, Night",,MIENSHAO
+620,Mienshao,Whirl Islands,"Morning, Day, Night",,MIENSHAO
+621,Druddigon,Mt. Mortar,"Morning, Day, Night",,DRUDDIGON
+621,Druddigon,Seafoam Islands,"Morning, Day, Night",,DRUDDIGON
+622,Golett,Mt. Mortar,"Morning, Day, Night",,GOLETT
+623,Golurk,Mt. Silver Cave,"Morning, Day, Night",,GOLURK
+623,Golurk,Victory Road,"Morning, Day, Night",,GOLURK
+624,Pawniard,Ruins of Alph,"Morning, Day, Night",,PAWNIARD
+625,Bisharp,Route 45,"Morning, Day, Night",Headbutt,BISHARP
+626,Bouffalant,Cianwood City,"Morning, Day, Night",,BOUFFALANT
+626,Bouffalant,Route 2 (south),"Morning, Day, Night",Headbutt,BOUFFALANT
+627,Rufflet,Bell Tower,"Morning, Day, Night",,RUFFLET
+628,Braviary,Bell Tower,"Morning, Day, Night",,BRAVIARY
+628,Braviary,Route 4,"Morning, Day, Night",Headbutt,BRAVIARY
+629,Vullaby,Bell Tower,"Morning, Day, Night",,VULLABY
+630,Mandibuzz,Bell Tower,"Morning, Day, Night",,MANDIBUZZ
+630,Mandibuzz,Route 3,"Morning, Day, Night",Headbutt,MANDIBUZZ
+631,Heatmor,Pewter City,"Morning, Day, Night",Headbutt,HEATMOR
+631,Heatmor,Whirl Islands,"Morning, Day, Night",,HEATMOR
+632,Durant,Viridian Forest,"Morning, Day, Night",Headbutt,DURANT
+632,Durant,Whirl Islands,"Morning, Day, Night",,DURANT
+633,Deino,Burned Tower,"Morning, Day, Night",,DEINO
+633,Deino,New Bark Town,,Headbutt,DEINO
+634,Zweilous,Dragon’s Den,"Morning, Day, Night",,ZWEILOUS
+635,Hydreigon,Cerulean Cave,"Morning, Day, Night",,HYDREIGON
+635,Hydreigon,Victory Road,"Morning, Day, Night",,HYDREIGON
+636,Larvesta,Burned Tower,"Morning, Day, Night",,LARVESTA
+637,Volcarona,Cerulean Cave,"Morning, Day, Night",,VOLCARONA
+650,Chespin,Violet City,"Morning, Day, Night",,CHESPIN
+651,Quilladin,Violet City,,Headbutt,QUILLADIN
+652,Chesnaught,Mt. Silver Cave,"Morning, Day, Night",,CHESNAUGHT
+652,Chesnaught,Route 21,"Morning, Day, Night",Headbutt,CHESNAUGHT
+653,Fennekin,Azalea Town,"Morning, Day, Night",,FENNEKIN
+654,Braixen,Azalea Town,,Headbutt,BRAIXEN
+655,Delphox,Mt. Silver Cave,"Morning, Day, Night",,DELPHOX
+655,Delphox,Route 21,"Morning, Day, Night",,DELPHOX
+656,Froakie,Cherrygrove City,"Morning, Day, Night",,FROAKIE
+657,Frogadier,Cherrygrove City,,Headbutt,FROGADIER
+658,Greninja,Cerulean Cave,"Morning, Day, Night",,GRENINJA
+658,Greninja,Mt. Silver Cave,"Morning, Day, Night",,GRENINJA
+658,Greninja,Route 28,"Morning, Day, Night",,GRENINJA
+659,Bunnelby,Ruins of Alph,"Morning, Day, Night",,BUNNELBY
+660,Diggersby,Route 10,"Morning, Day, Night",,DIGGERSBY
+660,Diggersby,Slowpoke Well,"Morning, Day, Night",,DIGGERSBY
+661,Fletchling,Route 32,"Morning, Day, Night",Headbutt,FLETCHLING
+662,Flechinder,Burned Tower,"Morning, Day, Night",,FLETCHINDER
+663,Talonflame,Route 12,"Morning, Day, Night",,TALONFLAME
+663,Talonflame,Route 27,"Morning, Day, Night",Headbutt,TALONFLAME
+664,Scatterbug,Route 29,"Morning, Day, Night",Headbutt,SCATTERBUG
+665,Spewpa,Route 33,"Morning, Day, Night",,SPEWPA
+666,Vivillon,Route 33,"Morning, Day, Night",,VIVILLON
+666,Vivillon,Vermilion City,"Morning, Day, Night",Headbutt,VIVILLON
+667,Litleo,Burned Tower,"Morning, Day, Night",,LITLEO
+668,Pyroar,Cinnabar Island,"Morning, Day, Night",,PYROAR
+668,Pyroar,Dark Cave,"Morning, Day, Night",,PYROAR
+668,Pyroar,Mt. Silver Cave,"Morning, Day, Night",,PYROAR
+669,Flabébé,Route 35,"Morning, Day, Night",Headbutt,FLABEBE
+670,Floette,Mt. Silver Cave,"Morning, Day, Night",,FLOETTE
+670,Floette,Route 43,"Morning, Day, Night",Headbutt,FLOETTE
+671,Florges,Route 28,"Morning, Day, Night",Headbutt,FLORGES
+671,Florges,Route 43,"Morning, Day, Night",,FLORGES
+672,Skiddo,Route 34,"Morning, Day, Night",Headbutt,SKIDDO
+673,Gogoat,Route 22,"Morning, Day, Night",,GOGOAT
+673,Gogoat,Route 43,"Morning, Day, Night",Headbutt,GOGOAT
+674,Pancham,Slowpoke Well,"Morning, Day, Night",,PANCHAM
+675,Pangoro,Pewter City,"Morning, Day, Night",Headbutt,PANGORO
+675,Pangoro,Whirl Islands,"Morning, Day, Night",,PANGORO
+676,Furfrou,Mahogany Town,"Morning, Day, Night",,FURFROU
+676,Furfrou,Route 14,"Morning, Day, Night",Headbutt,FURFROU
+677,Espurr,Sprout Tower,"Morning, Day, Night",,ESPURR
+678,Meowstic,Bell Tower,"Morning, Day, Night",,MEOWSTIC
+678,Meowstic,Mt. Silver Cave,"Morning, Day, Night",,MEOWSTIC
+678,Meowstic,Route 13,"Morning, Day, Night",Headbutt,MEOWSTIC
+679,Honedge,Mt. Mortar,"Morning, Day, Night",,HONEDGE
+680,Doublade,Bell Tower,"Morning, Day, Night",,DOUBLADE
+681,Aegislash,Bell Tower,"Morning, Day, Night",,AEGISLASH
+681,Aegislash,Route 3,"Morning, Day, Night",Headbutt,AEGISLASH
+682,Spritzee,Ecruteak City,"Morning, Day, Night",,SPRITZEE
+683,Aromatisse,Blackthorn City,"Morning, Day, Night",,AROMATISSE
+683,Aromatisse,Route 16 (new grass),"Morning, Day, Night",,AROMATISSE
+684,Swirlix,Ecruteak City,"Morning, Day, Night",,SWIRLIX
+685,Slurpuff,Mt. Mortar,"Morning, Day, Night",,SLURPUFF
+685,Slurpuff,Route 18,"Morning, Day, Night",,SLURPUFF
+686,Inkay,Cherrygrove City,"Morning, Day, Night",,INKAY
+686,Inkay,Dark Cave,"Morning, Day, Night",,INKAY
+686,Inkay,Ruins of Alph,"Morning, Day, Night",,INKAY
+687,Malamar,Celadon City,"Morning, Day, Night",,MALAMAR
+687,Malamar,Dark Cave,"Morning, Day, Night",,MALAMAR
+687,Malamar,Dragon’s Den,"Morning, Day, Night",,MALAMAR
+687,Malamar,Mt. Moon,"Morning, Day, Night",,MALAMAR
+687,Malamar,Mt. Silver Cave,"Morning, Day, Night",,MALAMAR
+687,Malamar,Olivine City,"Morning, Day, Night",,MALAMAR
+687,Malamar,Route 12,"Morning, Day, Night",Headbutt,MALAMAR
+687,Malamar,Route 19,"Morning, Day, Night",,MALAMAR
+687,Malamar,Route 22,"Morning, Day, Night",,MALAMAR
+687,Malamar,Route 40,"Morning, Day, Night",,MALAMAR
+687,Malamar,Route 47,"Morning, Day, Night",,MALAMAR
+687,Malamar,Ruins of Alph,"Morning, Day, Night",,MALAMAR
+687,Malamar,Union Cave,"Morning, Day, Night",,MALAMAR
+688,Binacle,Mt. Mortar,"Morning, Day, Night",,BINACLE
+688,Binacle,Mt. Silver Cave,"Morning, Day, Night",,BINACLE
+688,Binacle,Slowpoke Well,"Morning, Day, Night",,BINACLE
+689,Barbaracle,Celadon City,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Cerulean Cave,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Cianwood City,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Cinnabar Island,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Fuchsia City,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Mt. Silver,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Mt. Silver Cave,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,New Bark Town,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Olivine City,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Pallet Town,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Route 10,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Route 24,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Route 27,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Route 43,"Morning, Day, Night",,BARBARACLE
+689,Barbaracle,Union Cave,"Morning, Day, Night",,BARBARACLE
+690,Skrelp,Cliff Edge Gate,"Morning, Day, Night",,SKRELP
+690,Skrelp,Union Cave,"Morning, Day, Night",,SKRELP
+690,Skrelp,Violet City,"Morning, Day, Night",,SKRELP
+690,Skrelp,Whirl Islands,"Morning, Day, Night",,SKRELP
+691,Dragalge,Blackthorn City,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Cianwood City,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Dark Cave,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Dragon’s Den,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Mt. Moon,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Mt. Mortar,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Mt. Silver,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Route 12,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Route 19,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Route 26,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Route 9,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Ruins of Alph,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Seafoam Islands,"Morning, Day, Night",,DRAGALGE
+691,Dragalge,Whirl Islands,"Morning, Day, Night",,DRAGALGE
+692,Clauncher,Mt. Mortar,"Morning, Day, Night",,CLAUNCHER
+692,Clauncher,Route 40,"Morning, Day, Night",,CLAUNCHER
+692,Clauncher,Union Cave,"Morning, Day, Night",,CLAUNCHER
+693,Clawitzer,Celadon City,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Cerulean Cave,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Fuchsia City,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Mt. Mortar,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Mt. Silver Cave,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Olivine City,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 10,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 12,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 24,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 30,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 31,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 42,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 45,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Route 6,"Morning, Day, Night",,CLAWITZER
+693,Clawitzer,Whirl Islands,"Morning, Day, Night",,CLAWITZER
+694,Helioptile,Route 37,"Morning, Day, Night",,HELIOPTILE
+695,Heliolisk,Cliff Cave,"Morning, Day, Night",,HELIOLISK
+695,Heliolisk,Route 10,"Morning, Day, Night",,HELIOLISK
+696,Tyrunt,Ruins of Alph,"Morning, Day, Night",,TYRUNT
+697,Tyrantrum,Mt. Mortar,"Morning, Day, Night",,TYRANTRUM
+697,Tyrantrum,Route 21,"Morning, Day, Night",,TYRANTRUM
+698,Amaura,Ice Path,"Morning, Day, Night",,AMAURA
+699,Aurorus,Ice Path,"Morning, Day, Night",,AURORUS
+699,Aurorus,Route 19,"Morning, Day, Night",,AURORUS
+699,Aurorus,Seafoam Islands,"Morning, Day, Night",,AURORUS
+700,Sylveon,Route 1,"Morning, Day, Night",,SYLVEON
+701,Hawlucha,Bell Tower,"Morning, Day, Night",,HAWLUCHA
+701,Hawlucha,Mt. Silver Cave,"Morning, Day, Night",,HAWLUCHA
+702,Dedenne,Cerulean City,"Morning, Day, Night",Headbutt,DEDENNE
+702,Dedenne,Slowpoke Well,"Morning, Day, Night",,DEDENNE
+703,Carbink,Ice Path,"Morning, Day, Night",,CARBINK
+703,Carbink,Seafoam Islands,"Morning, Day, Night",,CARBINK
+704,Goomy,Route 34,"Morning, Day, Night",Headbutt,GOOMY
+705,Sliggoo,Dragon’s Den,"Morning, Day, Night",,SLIGGOO
+706,Goodra,Cerulean Cave,"Morning, Day, Night",,GOODRA
+706,Goodra,Victory Road,"Morning, Day, Night",,GOODRA
+707,Klefki,Mahogany Town,"Morning, Day, Night",,KLEFKI
+707,Klefki,Route 9,"Morning, Day, Night",,KLEFKI
+708,Phantump,Ruins of Alph,"Morning, Day, Night",,PHANTUMP
+709,Trevenant,Route 15,"Morning, Day, Night",,TREVENANT
+709,Trevenant,Route 45,"Morning, Day, Night",,TREVENANT
+710,Pumpkaboo,Ruins of Alph,"Morning, Day, Night",,PUMPKABOO
+711,Gourgeist,Route 15,"Morning, Day, Night",Headbutt,GOURGEIST
+711,Gourgeist,Route 45,"Morning, Day, Night",,GOURGEIST
+712,Bergmite,Ice Path,"Morning, Day, Night",,BERGMITE
+713,Avalugg,Ice Path,"Morning, Day, Night",,AVALUGG
+713,Avalugg,Seafoam Islands,"Morning, Day, Night",,AVALUGG
+714,Noibat,Ruins of Alph,"Morning, Day, Night",,NOIBAT
+715,Noivern,Dragon’s Den,"Morning, Day, Night",,NOIVERN
+715,Noivern,Route 28,"Morning, Day, Night",Headbutt,NOIVERN
+722,Rowlet,Violet City,"Morning, Day, Night",Radio,ROWLET
+723,Dartrix,Violet City,,Headbutt,DARTRIX
+724,Decidueye,Route 22,"Morning, Day, Night",Headbutt,DECIDUEYE
+724,Decidueye,Route 27,"Morning, Day, Night",,DECIDUEYE
+725,Litten,Azalea Town,"Morning, Day, Night",,LITTEN
+726,Torracat,Azalea Town,,Headbutt,TORRACAT
+727,Incineroar,Route 21,"Morning, Day, Night",Headbutt,INCINEROAR
+728,Popplio,Cherrygrove City,"Morning, Day, Night",,POPPLIO
+729,Brionne,Cherrygrove City,,Headbutt,BRIONNE
+730,Primarina,Route 28,"Morning, Day, Night",,PRIMARINA
+730,Primarina,Route 8,"Morning, Day, Night",,PRIMARINA
+731,Pikipek,Route 30,"Morning, Day, Night",,PIKIPEK
+732,Trumbeak,Ecruteak City,"Morning, Day, Night",,TRUMBEAK
+733,Toucannon,Route 2 (north),"Morning, Day, Night",Headbutt,TOUCANNON
+733,Toucannon,Route 47,"Morning, Day, Night",,TOUCANNON
+734,Yungoos,Union Cave,"Morning, Day, Night",,YUNGOOS
+735,Gumshoos,Route 38,"Morning, Day, Night",Headbutt,GUMSHOOS
+735,Gumshoos,Route 6,"Morning, Day, Night",,GUMSHOOS
+736,Grubbin,Union Cave,"Morning, Day, Night",,GRUBBIN
+738,Vikavolt,Route 12,"Morning, Day, Night",Headbutt,VIKAVOLT
+738,Vikavolt,Route 27,"Morning, Day, Night",,VIKAVOLT
+739,Crabrawler,Mt. Mortar,"Morning, Day, Night",,CRABRAWLER
+739,Crabrawler,Route 32,"Morning, Day, Night",,CRABRAWLER
+740,Crabomnabl,Mt. Silver Cave,"Morning, Day, Night",,CRABOMINABLE
+740,Crabomnabl,Pewter City,"Morning, Day, Night",,CRABOMINABLE
+740,Crabomnabl,Route 12,"Morning, Day, Night",Headbutt,CRABOMINABLE
+740,Crabomnabl,Whirl Islands,"Morning, Day, Night",,CRABOMINABLE
+741,Oricorio,Bell Tower,"Morning, Day, Night",,ORICORIO
+741,Oricorio,Route 17,"Morning, Day, Night",,ORICORIO
+742,Cutiefly,Sprout Tower,"Morning, Day, Night",,CUTIEFLY
+743,Ribombee,Route 16 (new grass),"Morning, Day, Night",Headbutt,RIBOMBEE
+743,Ribombee,Route 43,"Morning, Day, Night",Headbutt,RIBOMBEE
+744,Rockruff,Cianwood City,"Morning, Day, Night",,ROCKRUFF
+744,Rockruff,Dark Cave,"Morning, Day, Night",,ROCKRUFF
+745,Lycanroc,Cianwood City,"Morning, Day, Night",,LYCANROC
+745,Lycanroc,Dark Cave,"Morning, Day, Night",,LYCANROC
+745,Lycanroc,Rock Tunnel,"Morning, Day, Night",,LYCANROC
+745,Lycanroc,Whirl Islands,"Morning, Day, Night",,LYCANROC
+746,Wishiwashi,Cerulean Cave,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Cerulean City,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Dark Cave,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Mt. Moon,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Mt. Silver Cave,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 13,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 24,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 34,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 4,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 41,"Morning, Day, Night",,WISHIWASHI
+746,Wishiwashi,Route 45,"Morning, Day, Night",,WISHIWASHI
+747,Mareanie,Mt. Mortar,"Morning, Day, Night",,MAREANIE
+747,Mareanie,Route 31,"Morning, Day, Night",,MAREANIE
+747,Mareanie,Route 45,"Morning, Day, Night",,MAREANIE
+747,Mareanie,Union Cave,"Morning, Day, Night",,MAREANIE
+748,Toxapex,Celadon City,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Cianwood City,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Pallet Town,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 10,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 19,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 22,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 25,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 34,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 4,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 42,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 43,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Route 47,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Vermilion City,"Morning, Day, Night",,TOXAPEX
+748,Toxapex,Violet City,"Morning, Day, Night",,TOXAPEX
+749,Mudbray,Ruins of Alph,"Morning, Day, Night",,MUDBRAY
+750,Mudsdale,Diglett’s Cave,"Morning, Day, Night",,MUDSDALE
+750,Mudsdale,Whirl Islands,"Morning, Day, Night",,MUDSDALE
+751,Dewpider,Route 30,"Morning, Day, Night",,DEWPIDER
+751,Dewpider,Ruins of Alph,"Morning, Day, Night",,DEWPIDER
+752,Araquanid,Cerulean City,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Cherrygrove City,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Cliff Edge Gate,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 10,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 20,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 24,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 30,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 43,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Route 6,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Slowpoke Well,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Union Cave,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Viridian City,"Morning, Day, Night",,ARAQUANID
+752,Araquanid,Whirl Islands,"Morning, Day, Night",,ARAQUANID
+753,Fomantis,Route 37,"Morning, Day, Night",,FOMANTIS
+754,Lurantis,Route 16,"Morning, Day, Night",Headbutt,LURANTIS
+754,Lurantis,Route 45,"Morning, Day, Night",Headbutt,LURANTIS
+755,Morelull,Route 31,"Morning, Day, Night",Headbutt,MORELULL
+756,Shiinotic,Route 48,"Morning, Day, Night",Headbutt,SHIINOTIC
+756,Shiinotic,Route 6,"Morning, Day, Night",,SHIINOTIC
+757,Salandit,Burned Tower,"Morning, Day, Night",,SALANDIT
+758,Salazzle,Pewter City,"Morning, Day, Night",,SALAZZLE
+758,Salazzle,Whirl Islands,"Morning, Day, Night",,SALAZZLE
+759,Stufful,Route 36,"Morning, Day, Night",Headbutt,STUFFUL
+760,Bewear,Bell Tower,"Day, Night",,BEWEAR
+760,Bewear,Mt. Mortar,"Morning, Day, Night",,BEWEAR
+761,Bounsweet,Route 31,"Morning, Day, Night",Headbutt,BOUNSWEET
+762,Steenee,National Park,"Morning, Day, Night",,STEENEE
+763,Tsareena,Bell Tower,"Morning, Day, Night",,TSAREENA
+763,Tsareena,Route 2 (south),"Morning, Day, Night",Headbutt,TSAREENA
+764,Comfey,Bell Tower,"Morning, Day, Night",,COMFEY
+764,Comfey,Route 14,"Morning, Day, Night",Headbutt,COMFEY
+765,Oranguru,Bell Tower,"Morning, Day, Night",,ORANGURU
+765,Oranguru,Route 4,"Morning, Day, Night",Headbutt,ORANGURU
+766,Passimian,Bell Tower,"Morning, Day, Night",,PASSIMIAN
+767,Wimpod,Cliff Edge Gate,"Morning, Day, Night",,WIMPOD
+767,Wimpod,Ilex Forest,"Morning, Day, Night",Headbutt,WIMPOD
+767,Wimpod,New Bark Town,"Morning, Day, Night",,WIMPOD
+767,Wimpod,Route 31,"Morning, Day, Night",,WIMPOD
+767,Wimpod,Union Cave,"Morning, Day, Night",,WIMPOD
+768,Golisopod,Cerulean Cave,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Cianwood City,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Dark Cave,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Ilex Forest,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Mt. Moon,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Mt. Mortar,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Mt. Silver Cave,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 13,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 25,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 26,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 31,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 41,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Route 47,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Union Cave,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Vermilion City,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Viridian City,"Morning, Day, Night",,GOLISOPOD
+768,Golisopod,Whirl Islands,"Morning, Day, Night",,GOLISOPOD
+769,Sandygast,Ruins of Alph,"Morning, Day, Night",,SANDYGAST
+770,Palossand,Whirl Islands,"Morning, Day, Night",,PALOSSAND
+771,Pyukumuku,Celadon City,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Cliff Edge Gate,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Dragon’s Den,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Pallet Town,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Route 13,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Route 20,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Route 4,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Route 47,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Slowpoke Well,"Morning, Day, Night",,PYUKUMUKU
+771,Pyukumuku,Vermilion City,"Morning, Day, Night",,PYUKUMUKU
+774,Minior,Mt. Mortar,"Morning, Day, Night",,MINIOR
+774,Minior,Rock Tunnel,"Morning, Day, Night",,MINIOR
+775,Komala,Bell Tower,"Morning, Day, Night",,KOMALA
+775,Komala,Route 14,"Morning, Day, Night",Headbutt,KOMALA
+776,Turtonator,Cinnabar Island,"Morning, Day, Night",,TURTONATOR
+776,Turtonator,Whirl Islands,"Morning, Day, Night",,TURTONATOR
+777,Togedemaru,Mahogany Town,"Morning, Day, Night",,TOGEDEMARU
+777,Togedemaru,Route 24,"Morning, Day, Night",,TOGEDEMARU
+778,Mimikyu,Bell Tower,"Morning, Day, Night",,MIMIKYU
+778,Mimikyu,Cerulean City,"Morning, Day, Night",Headbutt,MIMIKYU
+779,Bruxish,Celadon City,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Cinnabar Island,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Dark Cave,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Mt. Moon,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Mt. Mortar,"Morning, Day, Night",,BRUXISH
+779,Bruxish,New Bark Town,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Route 19,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Route 20,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Route 43,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Route 45,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Slowpoke Well,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Vermilion City,"Morning, Day, Night",,BRUXISH
+779,Bruxish,Whirl Islands,"Morning, Day, Night",,BRUXISH
+780,Drampa,Dragon’s Den,"Morning, Day, Night",,DRAMPA
+780,Drampa,Mt. Silver Cave,"Morning, Day, Night",,DRAMPA
+780,Drampa,Route 25,"Morning, Day, Night",Headbutt,DRAMPA
+781,Dhelmise,Dark Cave,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Dragon’s Den,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Mt. Moon,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Route 19,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Route 26,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Route 41,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Seafoam Islands,"Morning, Day, Night",,DHELMISE
+781,Dhelmise,Union Cave,"Morning, Day, Night",,DHELMISE
+782,Jangmo-o,New Bark Town,,Headbutt,JANGMO_O
+782,Jangmo-o,Sprout Tower,"Morning, Day, Night",,JANGMO_O
+783,Hakamo-o,Dragon’s Den,"Morning, Day, Night",,HAKAMO_O
+784,Kommo-o,Cerulean Cave,"Morning, Day, Night",,KOMMO_O
+784,Kommo-o,Victory Road,"Morning, Day, Night",,KOMMO_O
+810,Grookey,Violet City,"Morning, Day, Night",Radio,GROOKEY
+811,Thwackey,Violet City,,Headbutt,THWACKEY
+812,Rillaboom,Route 1,"Morning, Day, Night",Headbutt,RILLABOOM
+813,Scorbunny,Azalea Town,"Morning, Day, Night",,SCORBUNNY
+814,Raboot,Azalea Town,,Headbutt,RABOOT
+815,Cinderace,Route 1,"Morning, Day, Night",Headbutt,CINDERACE
+816,Sobble,Cherrygrove City,"Morning, Day, Night",,SOBBLE
+817,Drizzile,Cherrygrove City,,Headbutt,DRIZZILE
+818,Inteleon,Route 28,"Morning, Day, Night",,INTELEON
+819,Skwovet,Ilex Forest,"Morning, Day, Night",,SKWOVET
+820,Greedent,Route 48,"Morning, Day, Night",Headbutt,GREEDENT
+820,Greedent,Route 5,"Morning, Day, Night",Headbutt,GREEDENT
+821,Rookidee,Route 32,"Morning, Day, Night",Headbutt,ROOKIDEE
+822,Corvsquire,Olivine City,"Morning, Day, Night",,CORVISQUIRE
+823,Corviknite,Bell Tower,"Morning, Day, Night",,CORVIKNIGHT
+823,Corviknite,Route 2 (north),"Morning, Day, Night",Headbutt,CORVIKNIGHT
+824,Blipbug,Route 46,"Morning, Day, Night",,BLIPBUG
+825,Dottler,Route 46,,Headbutt,DOTTLER
+826,Orbeetle,Bell Tower,"Morning, Day, Night",,ORBEETLE
+826,Orbeetle,Viridian Forest,"Morning, Day, Night",,ORBEETLE
+827,Nickit,Ruins of Alph,"Morning, Day, Night",,NICKIT
+828,Thievul,Route 24,"Morning, Day, Night",,THIEVUL
+828,Thievul,Route 35,"Morning, Day, Night",,THIEVUL
+829,Gossifleur,Route 46,"Morning, Day, Night",Headbutt,GOSSIFLEUR
+830,Eldegoss,Celadon City,"Morning, Day, Night",Headbutt,ELDEGOSS
+830,Eldegoss,Olivine City,"Morning, Day, Night",,ELDEGOSS
+831,Wooloo,Route 36,"Morning, Day, Night",,WOOLOO
+832,Dubwool,Cianwood City,"Morning, Day, Night",,DUBWOOL
+832,Dubwool,Route 2 (south),"Morning, Day, Night",Headbutt,DUBWOOL
+833,Chewtle,Ilex Forest,"Morning, Day, Night",,CHEWTLE
+833,Chewtle,Route 34,"Morning, Day, Night",,CHEWTLE
+833,Chewtle,Route 41,Night,,CHEWTLE
+833,Chewtle,Slowpoke Well,Night,,CHEWTLE
+834,Drednaw,Blackthorn City,Night,,DREDNAW
+834,Drednaw,Cianwood City,Night,,DREDNAW
+834,Drednaw,Cinnabar Island,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Cliff Edge Gate,Night,,DREDNAW
+834,Drednaw,Dark Cave,Night,,DREDNAW
+834,Drednaw,Mt. Moon,Night,,DREDNAW
+834,Drednaw,Mt. Mortar,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Mt. Silver,Night,,DREDNAW
+834,Drednaw,Mt. Silver Cave,Night,,DREDNAW
+834,Drednaw,Route 12,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Route 21,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Route 26,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Route 31,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Route 9,"Morning, Day, Night",,DREDNAW
+834,Drednaw,Ruins of Alph,Night,,DREDNAW
+834,Drednaw,Tohjo Falls,Night,,DREDNAW
+834,Drednaw,Violet City,"Morning, Day, Night",,DREDNAW
+835,Yamper,Union Cave,"Morning, Day, Night",,YAMPER
+836,Boltund,Route 10,"Morning, Day, Night",,BOLTUND
+836,Boltund,Route 43,"Morning, Day, Night",,BOLTUND
+837,Rolycoly,Dark Cave,"Morning, Day, Night",,ROLYCOLY
+838,Carkol,Mt. Mortar,"Morning, Day, Night",,CARKOL
+839,Coalossal,Mt. Mortar,"Morning, Day, Night",,COALOSSAL
+839,Coalossal,Rock Tunnel,"Morning, Day, Night",,COALOSSAL
+840,Applin,Route 29,"Morning, Day, Night",Headbutt,APPLIN
+841,Flapple,Route 26,"Morning, Day, Night",,FLAPPLE
+841,Flapple,Route 6,"Morning, Day, Night",Headbutt,FLAPPLE
+842,Appletun,Route 26,"Morning, Day, Night",Headbutt,APPLETUN
+842,Appletun,Route 6,"Morning, Day, Night",Headbutt,APPLETUN
+843,Silicobra,Ruins of Alph,"Morning, Day, Night",,SILICOBRA
+844,Sandaconda,Route 45,"Morning, Day, Night",,SANDACONDA
+844,Sandaconda,Seafoam Islands,"Morning, Day, Night",,SANDACONDA
+845,Cramorant,Cianwood City,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 12,"Morning, Day, Night",Headbutt,CRAMORANT
+845,Cramorant,Route 13,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 25,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 27,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 31,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 4,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Route 40,"Morning, Day, Night",,CRAMORANT
+845,Cramorant,Viridian City,"Morning, Day, Night",,CRAMORANT
+846,Arrokuda,Route 30,"Morning, Day, Night",,ARROKUDA
+846,Arrokuda,Route 40,"Morning, Day, Night",,ARROKUDA
+846,Arrokuda,Union Cave,"Morning, Day, Night",,ARROKUDA
+847,Baraskewda,Cerulean City,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Cherrygrove City,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Mt. Silver Cave,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Pallet Town,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Route 10,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Route 20,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Route 35,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Route 47,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Seafoam Islands,"Morning, Day, Night",,BARRASKEWDA
+847,Baraskewda,Whirl Islands,"Morning, Day, Night",,BARRASKEWDA
+848,Toxel,New Bark Town,,Headbutt,TOXEL
+848,Toxel,Union Cave,"Morning, Day, Night",,TOXEL
+849,Toxtricity,Mt. Mortar,"Morning, Day, Night",,TOXTRICITY
+849,Toxtricity,Route 3,"Morning, Day, Night",Headbutt,TOXTRICITY
+850,Sizzlipede,Ilex Forest,"Morning, Day, Night",Headbutt,SIZZLIPEDE
+851,Centskorch,Burned Tower,"Morning, Day, Night",,CENTISKORCH
+851,Centskorch,Cinnabar Island,"Morning, Day, Night",,CENTISKORCH
+852,Clobbopus,Ilex Forest,"Morning, Day, Night",,CLOBBOPUS
+852,Clobbopus,Route 34,"Morning, Day, Night",,CLOBBOPUS
+852,Clobbopus,Route 35,"Morning, Day, Night",,CLOBBOPUS
+852,Clobbopus,Tohjo Falls,"Morning, Day, Night",,CLOBBOPUS
+852,Clobbopus,Union Cave,"Morning, Day, Night",,CLOBBOPUS
+853,Grapploct,Cinnabar Island,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Dark Cave,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Mt. Moon,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Mt. Mortar,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Route 12,"Morning, Day, Night",Headbutt,GRAPPLOCT
+853,Grapploct,Route 19,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Route 21,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Route 26,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Route 9,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Union Cave,"Morning, Day, Night",,GRAPPLOCT
+853,Grapploct,Whirl Islands,"Morning, Day, Night",,GRAPPLOCT
+854,Sinistea,Slowpoke Well,"Morning, Day, Night",,SINISTEA
+855,Poltegeist,Bell Tower,"Morning, Day, Night",,POLTEAGEIST
+855,Poltegeist,Route 2 (south),"Morning, Day, Night",,POLTEAGEIST
+856,Hatenna,Sprout Tower,"Morning, Day, Night",,HATENNA
+857,Hattrem,Bell Tower,"Morning, Day, Night",,HATTREM
+858,Hatterene,Bell Tower,"Morning, Day, Night",,HATTERENE
+858,Hatterene,Route 1,"Morning, Day, Night",,HATTERENE
+859,Impidimp,Union Cave,"Morning, Day, Night",,IMPIDIMP
+860,Morgrem,Mt. Mortar,"Morning, Day, Night",,MORGREM
+861,Grimmsnarl,Bell Tower,"Morning, Day, Night",,GRIMMSNARL
+861,Grimmsnarl,Route 1,"Morning, Day, Night",,GRIMMSNARL
+862,Obstagoon,Bell Tower,"Morning, Day, Night",,OBSTAGOON
+862,Obstagoon,Route 19,"Morning, Day, Night",,OBSTAGOON
+863,Perrserker,Mahogany Town,"Morning, Day, Night",,PERRSERKER
+863,Perrserker,Route 5,"Morning, Day, Night",Headbutt,PERRSERKER
+864,Cursola,Bell Tower,"Morning, Day, Night",,CURSOLA
+864,Cursola,Seafoam Islands,"Morning, Day, Night",,CURSOLA
+865,Sirfetch’d,Fuchsia City,"Morning, Day, Night",,SIRFETCHD
+865,Sirfetch’d,Mt. Mortar,"Morning, Day, Night",,SIRFETCHD
+866,Mr. Rime,Ice Path,"Morning, Day, Night",,MR_RIME
+866,Mr. Rime,Seafoam Islands,"Morning, Day, Night",,MR_RIME
+867,Runerigus,Dark Cave,"Morning, Day, Night",,RUNERIGUS
+867,Runerigus,Mt. Moon,"Morning, Day, Night",,RUNERIGUS
+868,Milcery,Sprout Tower,"Morning, Day, Night",,MILCERY
+869,Alcremie,Bell Tower,"Morning, Day, Night",,ALCREMIE
+869,Alcremie,Route 2 (north),"Morning, Day, Night",,ALCREMIE
+870,Falinks,Ice Path,"Morning, Day, Night",,FALINKS
+870,Falinks,Mt. Silver Cave,"Morning, Day, Night",Headbutt,FALINKS
+870,Falinks,Route 13,"Morning, Day, Night",Headbutt,FALINKS
+871,Pincurchin,Blackthorn City,"Morning, Day, Night",,PINCURCHIN
+871,Pincurchin,Route 7,"Morning, Day, Night",Headbutt,PINCURCHIN
+872,Snom,Route 33,"Morning, Day, Night",Headbutt,SNOM
+873,Frosmoth,Ice Path,"Morning, Day, Night",,FROSMOTH
+873,Frosmoth,Route 16,"Morning, Day, Night",,FROSMOTH
+874,Stonjorner,Cliff Cave,"Morning, Day, Night",,STONJOURNER
+874,Stonjorner,Rock Tunnel,"Morning, Day, Night",,STONJOURNER
+875,Eiscue,Ice Path,"Morning, Day, Night",,EISCUE
+875,Eiscue,Seafoam Islands,"Morning, Day, Night",,EISCUE
+876,Indeedee,Bell Tower,"Morning, Day, Night",,INDEEDEE
+876,Indeedee,Route 25,"Morning, Day, Night",Headbutt,INDEEDEE
+877,Morpeko,Route 10,"Morning, Day, Night",,MORPEKO
+877,Morpeko,Route 37,"Morning, Day, Night",Headbutt,MORPEKO
+878,Cufant,Ruins of Alph,"Morning, Day, Night",,CUFANT
+879,Copperajah,Route 19,"Morning, Day, Night",,COPPERAJAH
+879,Copperajah,Whirl Islands,"Morning, Day, Night",,COPPERAJAH
+880,Dracozolt,Dragon’s Den,"Morning, Day, Night",,DRACOZOLT
+880,Dracozolt,Seafoam Islands,"Morning, Day, Night",,DRACOZOLT
+881,Arctozolt,Ice Path,"Morning, Day, Night",,ARCTOZOLT
+881,Arctozolt,Seafoam Islands,"Morning, Day, Night",,ARCTOZOLT
+882,Dracovish,Celadon City,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Cerulean City,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Cinnabar Island,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Dark Cave,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Mt. Mortar,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Pallet Town,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Route 19,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Route 28,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Route 40,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Route 43,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Route 45,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Seafoam Islands,"Morning, Day, Night",,DRACOVISH
+882,Dracovish,Union Cave,"Morning, Day, Night",,DRACOVISH
+883,Arctovish,Cinnabar Island,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Mt. Mortar,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 10,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 28,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 31,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 4,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 41,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Route 44,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Seafoam Islands,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Union Cave,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Vermilion City,"Morning, Day, Night",,ARCTOVISH
+883,Arctovish,Viridian City,"Morning, Day, Night",,ARCTOVISH
+884,Duraludon,Ice Path,"Morning, Day, Night",,DURALUDON
+885,Dreepy,Cliff Edge Gate,"Morning, Day, Night",,DREEPY
+885,Dreepy,Dragon’s Den,"Morning, Day, Night",,DREEPY
+885,Dreepy,Mt. Mortar,"Morning, Day, Night",,DREEPY
+885,Dreepy,Olivine City,"Morning, Day, Night",,DREEPY
+885,Dreepy,Ruins of Alph,"Morning, Day, Night",,DREEPY
+886,Drakloak,Bell Tower,"Morning, Day, Night",,DRAKLOAK
+887,Dragapult,Cerulean Cave,"Morning, Day, Night",,DRAGAPULT
+887,Dragapult,Victory Road,"Morning, Day, Night",,DRAGAPULT
+899,Wyrdeer,Bell Tower,"Morning, Day, Night",,WYRDEER
+899,Wyrdeer,Route 22,"Morning, Day, Night",,WYRDEER
+900,Kleavor,Cliff Cave,"Morning, Day, Night",,KLEAVOR
+900,Kleavor,Rock Tunnel,"Morning, Day, Night",,KLEAVOR
+900,Kleavor,Route 19,"Morning, Day, Night",,KLEAVOR
+901,Ursaluna,Cerulean Cave,"Morning, Day, Night",,URSALUNA
+901,Ursaluna,Victory Road,"Morning, Day, Night",,URSALUNA
+902,Basclegion,Cerulean City,Night,,BASCULEGION
+902,Basclegion,Cianwood City,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Ecruteak City,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Lake of Rage,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Mt. Moon,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Mt. Silver Cave,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 19,Night,,BASCULEGION
+902,Basclegion,Route 20,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 26,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 27,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 44,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 45,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Route 47,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Ruins of Alph,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Seafoam Islands,"Morning, Day, Night",,BASCULEGION
+902,Basclegion,Viridian City,Night,,BASCULEGION
+903,Sneasler,Bell Tower,"Morning, Day, Night",,SNEASLER
+903,Sneasler,Seafoam Islands,"Morning, Day, Night",,SNEASLER
+904,Overqwil,Cliff Edge Gate,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Dark Cave,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Mt. Moon,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Mt. Mortar,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 12,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 19,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 21,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 28,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 43,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Route 6,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Seafoam Islands,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Union Cave,"Morning, Day, Night",,OVERQWIL
+904,Overqwil,Whirl Islands,"Morning, Day, Night",,OVERQWIL
+906,Sprigatito,Violet City,"Morning, Day, Night",,SPRIGATITO
+907,Floragato,Violet City,,Headbutt,FLORAGATO
+908,Mewscarada,Route 21,"Morning, Day, Night",Headbutt,MEOWSCARADA
+909,Fuecoco,Azalea Town,"Morning, Day, Night",,FUECOCO
+910,Crocalor,Azalea Town,,Headbutt,CROCALOR
+911,Skeledirge,Cinnabar Island,"Morning, Day, Night",,SKELEDIRGE
+912,Quaxly,Cherrygrove City,"Morning, Day, Night",,QUAXLY
+913,Quaxwell,Cherrygrove City,,Headbutt,QUAXWELL
+915,Lechonk,Sprout Tower,"Morning, Day, Night",,LECHONK
+916,Oinkologne,Route 15,"Morning, Day, Night",Headbutt,OINKOLOGNE
+916,Oinkologne,Route 37,"Morning, Day, Night",,OINKOLOGNE
+917,Tarountula,Route 33,"Morning, Day, Night",,TAROUNTULA
+918,Spidops,Route 33,"Morning, Day, Night",,SPIDOPS
+918,Spidops,Route 6,"Morning, Day, Night",,SPIDOPS
+919,Nymble,Ruins of Alph,"Morning, Day, Night",,NYMBLE
+920,Lokix,Celadon City,"Morning, Day, Night",,LOKIX
+920,Lokix,Route 38,"Morning, Day, Night",,LOKIX
+921,Pawmi,Union Cave,"Morning, Day, Night",,PAWMI
+922,Pawmo,Route 45,,Headbutt,PAWMO
+922,Pawmo,Union Cave,"Morning, Day, Night",,PAWMO
+923,Pawmot,Bell Tower,"Morning, Day, Night",,PAWMOT
+923,Pawmot,Route 10,"Morning, Day, Night",,PAWMOT
+924,Tandemaus,Route 34,"Morning, Day, Night",Headbutt,TANDEMAUS
+925,Maushold,Bell Tower,"Morning, Day, Night",,MAUSHOLD
+925,Maushold,Cerulean City,"Morning, Day, Night",,MAUSHOLD
+926,Fidough,Ilex Forest,"Morning, Day, Night",,FIDOUGH
+927,Dachsbun,Mt. Mortar,"Morning, Day, Night",,DACHSBUN
+927,Dachsbun,Route 16,"Morning, Day, Night",,DACHSBUN
+928,Smoliv,Route 35,"Morning, Day, Night",Headbutt,SMOLIV
+929,Dolliv,Cianwood City,"Morning, Day, Night",,DOLLIV
+930,Arboliva,Route 26,"Morning, Day, Night",Headbutt,ARBOLIVA
+931,Squawkbily,Cianwood City,"Morning, Day, Night",,SQUAWKABILLY
+931,Squawkbily,Route 25,"Morning, Day, Night",,SQUAWKABILLY
+932,Nacli,Ruins of Alph,"Morning, Day, Night",,NACLI
+933,Naclstack,Tohjo Falls,"Morning, Day, Night",,NACLSTACK
+934,Garganacl,Rock Tunnel,"Morning, Day, Night",,GARGANACL
+934,Garganacl,Whirl Islands,"Morning, Day, Night",,GARGANACL
+935,Charcadet,Burned Tower,"Morning, Day, Night",,CHARCADET
+936,Armarouge,Bell Tower,"Morning, Day, Night",,ARMAROUGE
+936,Armarouge,Cinnabar Island,"Morning, Day, Night",,ARMAROUGE
+937,Ceruledge,Bell Tower,"Morning, Day, Night",,CERULEDGE
+937,Ceruledge,Cinnabar Island,"Morning, Day, Night",,CERULEDGE
+938,Tadbulb,Route 36,"Morning, Day, Night",,TADBULB
+939,Bellibolt,Route 36,"Morning, Day, Night",,BELLIBOLT
+939,Bellibolt,Viridian City,"Morning, Day, Night",Headbutt,BELLIBOLT
+940,Wattrel,Route 30,"Morning, Day, Night",Headbutt,WATTREL
+941,Kilowatrel,Cianwood City,"Morning, Day, Night",,KILOWATTREL
+941,Kilowatrel,Route 10,"Morning, Day, Night",,KILOWATTREL
+942,Maschiff,Route 34,"Morning, Day, Night",,MASCHIFF
+943,Mabosstiff,Bell Tower,"Morning, Day, Night",,MABOSSTIFF
+943,Mabosstiff,Viridian City,"Morning, Day, Night",,MABOSSTIFF
+944,Shroodle,Sprout Tower,"Morning, Day, Night",,SHROODLE
+945,Grafaiai,Cliff Cave,"Morning, Day, Night",,GRAFAIAI
+945,Grafaiai,Route 2 (north),"Morning, Day, Night",,GRAFAIAI
+946,Bramblin,Route 35,"Morning, Day, Night",Headbutt,BRAMBLIN
+947,Bramblgast,Route 2 (north),"Morning, Day, Night",Headbutt,BRAMBLEGHAST
+947,Bramblgast,Route 45,"Morning, Day, Night",,BRAMBLEGHAST
+948,Toedscool,Ruins of Alph,"Morning, Day, Night",,TOEDSCOOL
+949,Toedscruel,Lake of Rage,"Morning, Day, Night",Headbutt,TOEDSCRUEL
+949,Toedscruel,Seafoam Islands,"Morning, Day, Night",,TOEDSCRUEL
+950,Klawf,Route 12,"Morning, Day, Night",,KLAWF
+950,Klawf,Whirl Islands,"Morning, Day, Night",,KLAWF
+951,Capsakid,Ilex Forest,"Morning, Day, Night",Headbutt,CAPSAKID
+952,Scovillain,Mt. Silver,"Morning, Day, Night",,SCOVILLAIN
+952,Scovillain,Route 16,"Morning, Day, Night",Headbutt,SCOVILLAIN
+952,Scovillain,Route 43,"Morning, Day, Night",Headbutt,SCOVILLAIN
+953,Rellor,Slowpoke Well,"Morning, Day, Night",,RELLOR
+954,Rabsca,Bell Tower,"Morning, Day, Night",,RABSCA
+954,Rabsca,Route 14,"Morning, Day, Night",,RABSCA
+955,Flittle,Dark Cave,"Morning, Day, Night",,FLITTLE
+956,Espathra,Bell Tower,"Morning, Day, Night",,ESPATHRA
+956,Espathra,Route 18,"Morning, Day, Night",Headbutt,ESPATHRA
+957,Tinkatink,National Park,,Headbutt,TINKATINK
+958,Tinkatuff,National Park,"Morning, Day, Night",Headbutt,TINKATUFF
+959,Tinkaton,Bell Tower,"Morning, Day, Night",,TINKATON
+959,Tinkaton,Fuchsia City,"Morning, Day, Night",Headbutt,TINKATON
+960,Wiglett,Route 32,Night,,WIGLETT
+960,Wiglett,Route 34,"Morning, Day, Night",,WIGLETT
+960,Wiglett,Route 35,"Morning, Day, Night",,WIGLETT
+960,Wiglett,Route 40,Night,,WIGLETT
+960,Wiglett,Route 42,Night,,WIGLETT
+960,Wiglett,Union Cave,Night,,WIGLETT
+960,Wiglett,Whirl Islands,Night,,WIGLETT
+961,Wugtrio,Cerulean Cave,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Cerulean City,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,New Bark Town,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Olivine City,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 12,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 22,Night,,WUGTRIO
+961,Wugtrio,Route 24,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 27,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 31,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 4,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 41,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 42,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Route 9,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Slowpoke Well,"Morning, Day, Night",,WUGTRIO
+961,Wugtrio,Tohjo Falls,"Morning, Day, Night",,WUGTRIO
+962,Bombirdier,Bell Tower,"Morning, Day, Night",,BOMBIRDIER
+962,Bombirdier,Route 2 (south),"Morning, Day, Night",Headbutt,BOMBIRDIER
+963,Finizen,Cherrygrove City,"Morning, Day, Night",,FINIZEN
+963,Finizen,Mt. Silver Cave,"Morning, Day, Night",,FINIZEN
+963,Finizen,Route 40,"Morning, Day, Night",,FINIZEN
+964,Palafin,Cerulean Cave,"Morning, Day, Night",,PALAFIN
+964,Palafin,Lake of Rage,"Morning, Day, Night",,PALAFIN
+964,Palafin,Mt. Silver Cave,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 12,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 25,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 27,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 34,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 40,"Morning, Day, Night",,PALAFIN
+964,Palafin,Route 9,"Morning, Day, Night",,PALAFIN
+964,Palafin,Tohjo Falls,"Morning, Day, Night",,PALAFIN
+964,Palafin,Vermilion City,"Morning, Day, Night",,PALAFIN
+965,Varoom,Ecruteak City,"Morning, Day, Night",Headbutt,VAROOM
+966,Revavroom,Blackthorn City,"Morning, Day, Night",,REVAVROOM
+966,Revavroom,Route 28,"Morning, Day, Night",,REVAVROOM
+967,Cyclizar,Route 24,"Morning, Day, Night",,CYCLIZAR
+967,Cyclizar,Whirl Islands,"Morning, Day, Night",,CYCLIZAR
+968,Orthworm,Cliff Cave,"Morning, Day, Night",,ORTHWORM
+968,Orthworm,Diglett’s Cave,"Morning, Day, Night",,ORTHWORM
+969,Glimmet,Ecruteak City,"Morning, Day, Night",Headbutt,GLIMMET
+970,Glimmora,Blackthorn City,"Morning, Day, Night",,GLIMMORA
+970,Glimmora,Mt. Silver Cave,"Morning, Day, Night",,GLIMMORA
+970,Glimmora,Route 21,"Morning, Day, Night",,GLIMMORA
+971,Greavard,Sprout Tower,"Morning, Day, Night",,GREAVARD
+972,Houndstone,Bell Tower,"Morning, Day, Night",,HOUNDSTONE
+972,Houndstone,Pewter City,"Morning, Day, Night",Headbutt,HOUNDSTONE
+973,Flamigo,Bell Tower,"Morning, Day, Night",,FLAMIGO
+973,Flamigo,Viridian City,"Morning, Day, Night",Headbutt,FLAMIGO
+974,Cetoddle,Ice Path,"Morning, Day, Night",,CETODDLE
+975,Cetitan,Seafoam Islands,"Morning, Day, Night",,CETITAN
+975,Cetitan,Whirl Islands,"Morning, Day, Night",,CETITAN
+976,Veluza,Dark Cave,"Morning, Day, Night",,VELUZA
+976,Veluza,Fuchsia City,"Morning, Day, Night",,VELUZA
+976,Veluza,Route 10,"Morning, Day, Night",,VELUZA
+976,Veluza,Route 12,"Morning, Day, Night",,VELUZA
+976,Veluza,Route 21,"Morning, Day, Night",,VELUZA
+976,Veluza,Route 27,"Morning, Day, Night",,VELUZA
+976,Veluza,Route 45,"Morning, Day, Night",,VELUZA
+976,Veluza,Seafoam Islands,"Morning, Day, Night",,VELUZA
+976,Veluza,Union Cave,"Morning, Day, Night",,VELUZA
+977,Dondozo,Blackthorn City,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Dark Cave,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Mt. Mortar,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Pallet Town,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 21,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 26,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 28,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 41,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 45,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Route 9,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Union Cave,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Vermilion City,"Morning, Day, Night",,DONDOZO
+977,Dondozo,Whirl Islands,"Morning, Day, Night",,DONDOZO
+978,Tatsugiri,Cerulean Cave,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Dark Cave,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Dragon’s Den,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Mt. Mortar,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Mt. Silver,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Olivine City,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Route 13,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Route 25,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Route 42,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Route 45,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Route 6,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Union Cave,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Vermilion City,"Morning, Day, Night",,TATSUGIRI
+978,Tatsugiri,Viridian City,"Morning, Day, Night",,TATSUGIRI
+979,Annihilape,Bell Tower,"Morning, Day, Night",,ANNIHILAPE
+979,Annihilape,Route 8,"Morning, Day, Night",,ANNIHILAPE
+980,Clodsire,Celadon City,"Morning, Day, Night",,CLODSIRE
+980,Clodsire,Cherrygrove City,"Morning, Day, Night",,CLODSIRE
+980,Clodsire,New Bark Town,"Morning, Day, Night",,CLODSIRE
+980,Clodsire,Route 12,"Morning, Day, Night",Headbutt,CLODSIRE
+980,Clodsire,Route 35,"Morning, Day, Night",,CLODSIRE
+980,Clodsire,Union Cave,"Morning, Day, Night",,CLODSIRE
+981,Farigiraf,Bell Tower,"Morning, Day, Night",,FARIGIRAF
+981,Farigiraf,Route 19,"Morning, Day, Night",,FARIGIRAF
+982,Dudunspars,Bell Tower,"Morning, Day, Night",,DUDUNSPARCE
+982,Dudunspars,Route 19,"Morning, Day, Night",,DUDUNSPARCE
+983,Kingambit,Cerulean Cave,"Morning, Day, Night",,KINGAMBIT
+983,Kingambit,Victory Road,"Morning, Day, Night",,KINGAMBIT
+984,Great Tusk,Mt. Mortar,"Morning, Day, Night",,GREAT_TUSK
+984,Great Tusk,Route 28,"Morning, Day, Night",Headbutt,GREAT_TUSK
+985,ScreamTail,Bell Tower,"Morning, Day, Night",,SCREAM_TAIL
+985,ScreamTail,Victory Road,"Morning, Day, Night",,SCREAM_TAIL
+986,BruteBonet,Cerulean Cave,"Morning, Day, Night",,BRUTE_BONNET
+986,BruteBonet,Route 27,"Morning, Day, Night",Headbutt,BRUTE_BONNET
+987,FluttrMane,Bell Tower,"Morning, Day, Night",,FLUTTER_MANE
+987,FluttrMane,Victory Road,"Morning, Day, Night",,FLUTTER_MANE
+988,SlithrWing,Cerulean Cave,"Morning, Day, Night",,SLITHER_WING
+988,SlithrWing,Route 27,"Morning, Day, Night",,SLITHER_WING
+989,SandyShock,Mt. Mortar,"Morning, Day, Night",,SANDY_SHOCKS
+989,SandyShock,Route 28,"Morning, Day, Night",,SANDY_SHOCKS
+990,IronTreads,Mt. Mortar,"Morning, Day, Night",,IRON_TREADS
+990,IronTreads,Route 28,"Morning, Day, Night",Headbutt,IRON_TREADS
+991,IronBundle,Fuchsia City,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Ice Path,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Mt. Moon,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Route 13,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Route 22,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Route 25,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Route 26,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Route 6,"Morning, Day, Night",,IRON_BUNDLE
+991,IronBundle,Viridian City,"Morning, Day, Night",,IRON_BUNDLE
+992,Iron Hands,Cerulean Cave,"Morning, Day, Night",,IRON_HANDS
+992,Iron Hands,Victory Road,"Morning, Day, Night",,IRON_HANDS
+993,Iron Neck,Cerulean Cave,"Morning, Day, Night",,IRON_JUGULIS
+993,Iron Neck,Victory Road,"Morning, Day, Night",,IRON_JUGULIS
+994,Iron Moth,Cerulean Cave,"Morning, Day, Night",,IRON_MOTH
+994,Iron Moth,Victory Road,"Morning, Day, Night",,IRON_MOTH
+995,IronThorns,Cerulean Cave,"Morning, Day, Night",,IRON_THORNS
+995,IronThorns,Victory Road,"Morning, Day, Night",,IRON_THORNS
+996,Frigibax,Route 37,"Morning, Day, Night",Headbutt,FRIGIBAX
+997,Arctibax,Ice Path,"Morning, Day, Night",,ARCTIBAX
+998,Baxcalibur,Mt. Silver Cave,"Morning, Day, Night",,BAXCALIBUR
+998,Baxcalibur,Victory Road,"Morning, Day, Night",,BAXCALIBUR
+999,Gimmighoul,Mahogany Town,"Morning, Day, Night",,GIMMIGHOUL
+1000,Gholdengo,Bell Tower,"Morning, Day, Night",,GHOLDENGO
+1000,Gholdengo,Cerulean Cave,"Morning, Day, Night",,GHOLDENGO
+1005,RoarinMoon,Cerulean Cave,"Morning, Day, Night",,ROARING_MOON
+1005,RoarinMoon,Victory Road,"Morning, Day, Night",,ROARING_MOON
+1006,Iron Valor,Bell Tower,"Morning, Day, Night",,IRON_VALIANT
+1006,Iron Valor,Cerulean Cave,"Morning, Day, Night",,IRON_VALIANT
+1011,Dipplin,Route 26,"Morning, Day, Night",Headbutt,DIPPLIN
+1012,Polchgeist,Slowpoke Well,"Morning, Day, Night",,POLTCHAGEIST
+1013,Sinistcha,Bell Tower,"Morning, Day, Night",,SINISTCHA
+1013,Sinistcha,Route 2 (south),"Morning, Day, Night",,SINISTCHA
+1018,Archaludon,Cerulean Cave,"Morning, Day, Night",,ARCHALUDON
+1018,Archaludon,Victory Road,"Morning, Day, Night",,ARCHALUDON
+1019,Hydrapple,Cerulean Cave,"Morning, Day, Night",,HYDRAPPLE
+1019,Hydrapple,Route 27,"Morning, Day, Night",Headbutt,HYDRAPPLE
